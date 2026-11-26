@@ -54,3 +54,36 @@ AI Agent'ı Figma ile konuşturan MCP — tasarım → kod. Synaptiq Studio UI g
 ## 13 Kasım 2026 — Safari sekmelerinden eklenenler
 
 - [axe-core](https://github.com/dequelabs/axe-core) — Otomatik web erişilebilirlik (a11y) test motoru. ⭐7815 · **Kullanım:** RoboCheckIn güvenlik taramasına a11y raporu; KredimPlus/B2BLife WCAG kontrolü
+
+---
+## rivvian "Full Web Studio" Stacks (Nov 2026 — 900K+ stars)
+
+Aşağıdaki 15 repo Claude Fable 5.2 / Opus 5.5 ile "fikir → uygulama" akışı için valide edildi.
+
+### Runtime & Build
+- [bun](https://github.com/oven-sh/bun) ★78K — Node alternatifi, test+bundle+çalıştır tek araç; Groq servislerimizde Node yerine dene
+- [vite](https://github.com/vitejs/vite) ★73K — Anlık HMR build aracı (zaten KredimPlus/TSA'da kullanıyoruz)
+- [biome](https://github.com/biomejs/biome) ★18K — ESLint+Prettier yerine tek geçiş format+lint; CI hızlandırır
+
+### UI Frameworks
+- [svelte](https://github.com/sveltejs/svelte) ★82K — Derleme zamanı reaktivite, sıfır runtime; lightweight SaaS için ideal
+- [solid](https://github.com/solidjs/solid) ★33K — Signal tabanlı reaktif UI, React'ten hızlı
+- [vue](https://github.com/vuejs/core) ★49K — Aşamalı framework; KredimPlus migrasyonu için aday
+
+### Content & Static
+- [astro](https://github.com/withastro/astro) ★49K — İçerik siteleri için SSG/SSR; How2TakeOff landing için değerlendir
+
+### State & Data
+- [zustand](https://github.com/pmndrs/zustand) ★52K — Redux'tan hafif state yönetimi; TSA frontend'e ekle
+- [tanstack-query](https://github.com/TanStack/query) ★44K — Server state, cache, refetch; B2BLife dashboard için
+- [zod](https://github.com/colinhacks/zod) ★37K — TypeScript şema doğrulama (zaten bazı servislerde var)
+- [trpc](https://github.com/trpc/trpc) ★35K — End-to-end type-safe API; NativeScript StockPulse için
+
+### Backend & Server
+- [hono](https://github.com/honojs/hono) ★23K — Minimaçist web sunucu, her yerde çalışır; microservice sarmalayıcı
+- [appwrite](https://github.com/appwrite/appwrite) ★47K — Self-host auth+DB+storage (Hetzner'da çalışır, Supabase yasak → bu alternatif)
+
+### Mobile
+- [expo](https://github.com/expo/expo) ★38K — LayoverKit/StockPulse için iOS+Android tek codebase (zaten kullanıyoruz)
+- [tauri](https://github.com/tauri-apps/tauri) ★89K — Web tech ile güvenli masaüstü uygulama; GlobalKariyerim desktop versiyonu için
+

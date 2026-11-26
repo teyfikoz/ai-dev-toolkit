@@ -106,3 +106,6 @@ Raylib tabanlı C# 2D oyun motoru — data-oriented. How2TakeOff simülasyon mot
 - [PhoneNumberKit](https://github.com/marmelroy/PhoneNumberKit) — A Swift framework for parsing, formatting and validating international phone numbers. Inspired by Google's libphonenumber. ⭐5403
 
 - [GheychiApp](https://github.com/MahdiyarGHD/GheychiApp) — A privacy-first, open-source Android SMS app with on-device AI spam detection, built with Avalonia ⭐96
+
+| 16 | **tauri** | 89,000 | Web teknolojisiyle güvenli masaüstü uygulaması — Rust backend, HTML/CSS/JS frontend; GlobalKariyerim desktop versiyonu için ideal | [link](https://github.com/tauri-apps/tauri) |
+| 17 | **expo** | 38,000 | React Native'e dayalı iOS+Android tek codebase framework; LayoverKit ve StockPulse altyapısı | [link](https://github.com/expo/expo) |
