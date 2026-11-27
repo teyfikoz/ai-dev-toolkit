@@ -149,3 +149,13 @@ Chrome DevTools MCP — 52K★ AI agent Chrome kontrolü. OCC browser otomasyon 
 - [airhand](https://github.com/sqlpxc/airhand) — High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser ⭐1434
 
 - [mediabunny](https://github.com/Vanilagy/mediabunny) — Pure TypeScript media toolkit for reading, writing, and converting video and audio files, directly in the browser. ⭐7533
+
+## 27 Kasım 2026 — Safari sekmelerinden eklenenler
+
+| 32 | **lightpanda** | 4,000 | AI ve otomasyon için tasarlanmış başsız tarayıcı — düşük bellek, yüksek hız, tam JavaScript desteği | [link](https://github.com/lightpanda-io/browser) |
+| 33 | **BrowserOS** | 1,000 | Ajanlara özel tam donanımlı tarayıcı — multi-tab, oturum, uzantı desteğiyle AI iş akışlarını yönetir | [link](https://github.com/browseros-ai/BrowserOS) |
+| 34 | **midscene** | 8,000 | Doğal dille E2E test ve UI otomasyon çerçevesi — web sayfasına bakıp eylemi anlayan AI ajanı | [link](https://github.com/web-infra-dev/midscene) |
+| 35 | **browserable** | 2,000 | Açık kaynak self-host edilebilir tarayıcı otomasyon kütüphanesi — LLM ile web gezintisi ve veri çekme | [link](https://github.com/browserable/browserable) |
+| 36 | **nanobrowser** | 5,000 | Kendi gerçek tarayıcını kullanan açık kaynak AI web ajanı — kimlik doğrulama gerektiren sitelerde çalışır | [link](https://github.com/nanobrowser/nanobrowser) |
+| 37 | **EasySpider** | 26,000 | Kodsuz görsel web kazıyıcı — web sitelerini sürükle-bırak ile tarar, Chrome uzantısı olarak çalışır | [link](https://github.com/NaiboWang/EasySpider) |
+| 38 | **web-api-mcp** | 800 | Oxylabs Web API için self-hostable MCP sunucusu — LLM ajanlarına gerçek zamanlı web verisi sağlar | [link](https://github.com/oxylabs/web-api-mcp) |

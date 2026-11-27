@@ -74,3 +74,8 @@
 
 - [ProMatte](https://github.com/scornik/ProMatte) — OBS için çevrimdışı gerçek zamanlı AI arka plan kaldırma/bulanıklaştırma (GPU, CPU yedekli). ⭐15 · **Kullanım:** TheMrOzz kayıtlarında yeşil perde olmadan arka plan; tamamen lokal (KVKK dostu)
 - [ooosplat](https://github.com/ooolabdev/ooosplat) — Video/fotoğrafları tek tıkla 3D Gaussian Splat'e çeviren lokal masaüstü uygulaması. ⭐2505 · **Kullanım:** ScuPlan dalış noktaları ve Bir Yudum Dünya mekânları için 3D sahne; How2TakeOff kampüs
+
+## 27 Kasım 2026 — Eğitim & Görsel Öğrenme eklenenler
+
+| VisualLearning.Skill | 200 | Claude için görsel öğrenme skill'i — görüntü analizi ile kavram açıklama ve öğretme; eğitim kanalları için içerik üretiminde kullanılabilir | [link](https://github.com/andrewalumkal/VisualLearning.Skill) |
+| openlingo | 400 | Açık kaynak dil öğrenme platformu — @learnlingoz kanalıyla entegre edilebilir; çoklu dil desteği | [link](https://github.com/pretzelai/openlingo) |

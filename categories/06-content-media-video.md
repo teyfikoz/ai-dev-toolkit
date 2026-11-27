@@ -680,3 +680,9 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 - [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) — Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required. ⭐10921
 
 - [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) —  GUI for a Vocal Remover that uses Deep Neural Networks. ⭐27293
+
+## 27 Kasım 2026 — Safari sekmelerinden eklenenler
+
+| 56 | **VideoAgent** | 1,000 | AI destekli video anlama ajanı — uzun videolardan sahne, olay ve bilgi çıkarımı; YouTube içerik analizinde kullanılabilir | [link](https://github.com/HKUDS/VideoAgent) |
+| 57 | **context-free** | 2,000 | Context Free Art: matematiksel algoritmayla parametrik görsel sanat üretimi — kanallar için sonsuz benzersiz görsel arka plan | [link](https://github.com/MtnViewJohn/context-free) |
+| 58 | **StoryCraft** | 300 | AI destekli çocuk resimli kitap üreticisi (3-5 yaş) — hikaye + görsel otomatik oluşturma; @enumaapp içeriği için ideal | [link](https://github.com/cn-vhql/StoryCraft) |
