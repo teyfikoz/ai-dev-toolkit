@@ -686,3 +686,24 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | 56 | **VideoAgent** | 1,000 | AI destekli video anlama ajanı — uzun videolardan sahne, olay ve bilgi çıkarımı; YouTube içerik analizinde kullanılabilir | [link](https://github.com/HKUDS/VideoAgent) |
 | 57 | **context-free** | 2,000 | Context Free Art: matematiksel algoritmayla parametrik görsel sanat üretimi — kanallar için sonsuz benzersiz görsel arka plan | [link](https://github.com/MtnViewJohn/context-free) |
 | 58 | **StoryCraft** | 300 | AI destekli çocuk resimli kitap üreticisi (3-5 yaş) — hikaye + görsel otomatik oluşturma; @enumaapp içeriği için ideal | [link](https://github.com/cn-vhql/StoryCraft) |
+
+## YouTube & Instagram İçerik Üretim Pipeline'ları (29 Kasım 2026 Eklendi)
+
+| Repo | Stars | Açıklama |
+|------|-------|----------|
+| [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | — | Claude ile animasyonlu Shorts pipeline |
+| [claude-shorts](https://github.com/AgriciDaniel/claude-shorts) | ★599 | Claude API tam otomasyon Shorts |
+| [claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator) | ★412 | Yüzsüz Shorts — script+PIL+TTS+upload |
+| [youtube-shorts-pipeline](https://github.com/rushindrasinha/youtube-shorts-pipeline) | — | Shorts tam pipeline |
+| [caveman](https://github.com/JuliusBrussee/caveman) | — | Minimal sahne tabanlı video framework |
+| [MotionClone](https://github.com/LPengYang/MotionClone) | ★624 | Video hareket klonlama transfer |
+| [ghost-editor](https://github.com/kurbaitaev/ghost-editor) | ★913 | CLI video kesim/birleştirme |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | — | 1000+ platform video indirici |
+| [cinecode](https://github.com/sarpstar/cinecode) | — | Kod ile sinematik video render |
+| [every-frame-is-code](https://github.com/kiselas/every-frame-is-code) | ★76 | Generative art video framework |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | ★23374 | Video çekim tasarım/kompozisyon |
+| [marketing-videos](https://github.com/sub-level/marketing-videos) | ★46 | Marketing video otomasyon şablonları |
+| [cinematic-video-skill](https://github.com/mylxsw/cinematic-video-skill) | ★27 | Sinematik kamera+geçiş efektleri |
+| [video-motion-craft](https://github.com/vibegameengine/video-motion-craft) | ★23 | Oyun motoru tabanlı video animasyon |
+| [motion-lab](https://github.com/berlinify/motion-lab) | ★23 | Motion grafikleri laboratuvarı |
+| [escapement](https://github.com/Leonxlnx/escapement) | ★219 | Generative video animasyon framework |
