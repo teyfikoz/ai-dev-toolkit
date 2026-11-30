@@ -1,7 +1,7 @@
 """What If Lab Scope Shorts renderer: procedural space/physics illustrations + local TTS (reuses the Selfix engine)."""
 import sys, math, random, shutil
 from pathlib import Path
-sys.path.insert(0, '/Users/teyfikoz/Desktop/Selfix_Viral_20261119/production')
+sys.path.insert(0, '/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Viral_20261119/production')
 import selfix_viral as v
 from PIL import Image, ImageDraw, ImageFilter
 from multiprocessing import Pool
@@ -9,7 +9,7 @@ from whatif_content import TOPICS
 
 ROOT = Path(__file__).resolve().parents[1]
 for d in ('videos', 'covers', 'production/tts_cache', 'production/beds'): (ROOT / d).mkdir(parents=True, exist_ok=True)
-if not (ROOT / 'fonts').exists(): shutil.copytree('/Users/teyfikoz/Desktop/Selfix_Viral_20261119/fonts', ROOT / 'fonts')
+if not (ROOT / 'fonts').exists(): shutil.copytree('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Viral_20261119/fonts', ROOT / 'fonts')
 v.ROOT = ROOT; v.OUT = ROOT / 'videos'; v.CACHE = ROOT / 'production' / 'tts_cache'
 ORANGE = (255, 156, 66); CYAN = (90, 210, 255); WHITE = v.WHITE; MUT = (140, 150, 185)
 random.seed(7); STARS = [(random.randint(0, 1079), random.randint(0, 1919), random.random()) for _ in range(260)]

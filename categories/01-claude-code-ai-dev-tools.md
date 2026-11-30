@@ -432,3 +432,17 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 
 - [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — Kod ajanını güncel web best practice'leriyle besleyen rehber/skill paketi. ⭐10434 · **Kullanım:** Claude Code/Codex ile web projelerinde (KredimPlus, TSA, B2BLife frontend) kalite kapısı
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Agent skill'lerini kalite kapıları, örtüşme tespiti, sentetik veri ve canlı ajan testiyle değerlendirme çerçevesi. ⭐1092 · **Kullanım:** ~/.claude/skills altındaki skill'lerin (cinecode, portfolio-operator) kalite denetimi
+
+## 30 Kasım 2026 — Skill Sistemleri & Hafıza Modelleri
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Addy Osmani (Google Chrome ekibi) tarafından yazılmış agent skill pattern koleksiyonu. Skill yapısı, context yönetimi ve agent koordinasyonu için referans. Mevcut Wave1-3 skill'leri revize için incelenecek.
+
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Matt Pocock (TypeScript topluluk figürü) gerçek mühendislik skill'leri. `.claude/skills/` formatı için best practice referansı. ★3100
+
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Obsidian (bilgi yönetimi aracı) için Claude skills. Bilgi tabanı ve not yönetimi pattern'ları. Memory sistemi ile entegrasyon için ilham.
+
+- [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Google'ın uzun dönem (fil/elephant) ve kısa dönem (goldfish) hafıza modeli araştırması. OCC agent hafıza mimarisi ve Astra trading desk için uygulanabilir hafıza katmanlama pattern'ı.
+
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Multi-agent orkestrasyon framework. Astra Council v2 ve OCC agent koordinasyonu için referans mimari.
+
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Kullanıcı tercihini öğrenen skill sistemi. Claude'un kişiselleştirilmiş öneriler üretmesi için tercih modelleme pattern'ı.

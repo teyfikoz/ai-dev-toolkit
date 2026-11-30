@@ -707,3 +707,17 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [video-motion-craft](https://github.com/vibegameengine/video-motion-craft) | ★23 | Oyun motoru tabanlı video animasyon |
 | [motion-lab](https://github.com/berlinify/motion-lab) | ★23 | Motion grafikleri laboratuvarı |
 | [escapement](https://github.com/Leonxlnx/escapement) | ★219 | Generative video animasyon framework |
+
+## 30 Kasım 2026 — Animasyon & Sanat Motion Repoları
+
+| Repo | Ne İşe Yarar? |
+|------|--------------|
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ★22K+ Matematiksel animasyon kütüphanesi (3Blue1Brown kullanır). Python ile programatik video — grafik, geometri, veri görselleştirme. Mevcut pipeline'da kullanılıyor. |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | Line art SVG animasyon — çizgi efekti, stroke animasyonu. İçerik kanalları için minimalist intro |
+| [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Çin mürekkep sanatı (花树) animasyon — geleneksel fırça stili AI motion |
+| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | Huashu motion — Çin sanat stili hareket efektleri |
+| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | Anime sakuga tarzı VFX efektleri — yüksek kaliteli aksiyon animasyon efektleri |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | Görsel efekt kütüphanesi — sahne geçişleri ve sinematik efektler |
+| [XiaoyeCodes/code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) | Kod animasyonu için hazır prompt koleksiyonu — animasyon senaryoları ve kamera direktifleri |
+| [Leonxlnx/shanshui](https://github.com/Leonxlnx/shanshui) | ★ Çin manzara resmi (山水) AI stil — geleneksel suluboya efekti |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | ★ HTML/GSAP → MP4 render motoru. `npx hyperframes render`. Mevcut pipeline'da KULLANILIYOR |

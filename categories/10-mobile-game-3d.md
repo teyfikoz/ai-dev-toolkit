@@ -109,3 +109,9 @@ Raylib tabanlı C# 2D oyun motoru — data-oriented. How2TakeOff simülasyon mot
 
 | 16 | **tauri** | 89,000 | Web teknolojisiyle güvenli masaüstü uygulaması — Rust backend, HTML/CSS/JS frontend; GlobalKariyerim desktop versiyonu için ideal | [link](https://github.com/tauri-apps/tauri) |
 | 17 | **expo** | 38,000 | React Native'e dayalı iOS+Android tek codebase framework; LayoverKit ve StockPulse altyapısı | [link](https://github.com/expo/expo) |
+
+## 30 Kasım 2026 — Oyun & MCP Entegrasyonu
+
+- [NPGameDev/godot-mcp-toolkit](https://github.com/NPGameDev/godot-mcp-toolkit) — Godot oyun motoru için MCP toolkit. Claude Code'dan Godot sahnelerini, nesneleri ve script'leri doğrudan yönetme. Oyun geliştirme + AI ajan entegrasyonu.
+
+- [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) — Blender için alternatif MCP implementasyonu. 3D modelleme, sahne yönetimi ve render operasyonlarını LLM üzerinden tetikle. Mevcut `mcp__blender__*` araçlarından farklı yaklaşım.

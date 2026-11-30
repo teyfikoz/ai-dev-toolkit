@@ -6,9 +6,9 @@ ROOT = Path(__file__).resolve().parent
 Q = ROOT / 'queue.json'
 AB = Path.home() / 'Library/Mobile Documents/com~apple~CloudDocs/Ariabella_Instagram'
 PLAN = AB / 'KASIM_GUNLUK_YAPILACAKLAR.md'
-SV = Path('/Users/teyfikoz/Desktop/Selfix_Viral_20261119')
-OLD = Path('/Users/teyfikoz/Desktop/Selfix_Original_20261117')
-OLDR = Path('/Users/teyfikoz/Desktop/Shorts_100M_Lab_2026-11-14/selfix_research')
+SV = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Viral_20261119')
+OLD = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Original_20261117')
+OLDR = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Shorts_100M_Lab_2026-11-14/selfix_research')
 FIRST_COMMENT = 'Full video + more looks on YouTube 👉 link in bio'
 
 def iso(d, hm): return f"{d.isoformat()}T{hm}:00+03:00"

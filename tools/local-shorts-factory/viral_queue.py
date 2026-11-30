@@ -11,8 +11,8 @@ import argparse, fcntl, hashlib, json, sys, time
 
 ROOT = Path(__file__).resolve().parent
 PLAN = ROOT / 'plan.json'; STATE = ROOT / 'receipts.json'
-GRIM = Path('/Users/teyfikoz/Desktop/Grimfiles_2026-11-16')
-OLD = Path('/Users/teyfikoz/Desktop/Selfix_Original_20261117')
+GRIM = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Grimfiles_2026-11-16')
+OLD = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Original_20261117')
 TOKEN = Path('/Users/teyfikoz/Projects/content/youtube/scripts/token_selfixxapp.json')
 EXPECTED = 'UCsPhsanizD_dZUJGMj-TdKQ'
 PT = ZoneInfo('America/Los_Angeles')

@@ -11,7 +11,7 @@ from content import SKITS, NARRATED, LONG
 
 IST = ZoneInfo('Europe/Istanbul')
 CH = 'UCsPhsanizD_dZUJGMj-TdKQ'
-OLD = Path('/Users/teyfikoz/Desktop/Shorts_100M_Lab_2026-11-14/selfix_research')
+OLD = Path('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Shorts_100M_Lab_2026-11-14/selfix_research')
 IOS = 'https://apps.apple.com/app/id6760978989'
 AND = 'https://play.google.com/store/apps/details?id=com.teyfikoz.personalite'
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()

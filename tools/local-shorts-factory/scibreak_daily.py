@@ -5,7 +5,7 @@ Script is templated from the data (no LLM), so every number is traceable. Render
 import sys, json, math, urllib.request, datetime as dt, shutil, hashlib
 from pathlib import Path
 from zoneinfo import ZoneInfo
-sys.path.insert(0, '/Users/teyfikoz/Desktop/WhatIfLab_Viral_20261120/production')
+sys.path.insert(0, '/Users/teyfikoz/Desktop/01_Aktif_Uretim/WhatIfLab_Viral_20261120/production')
 import whatif_viral as w
 v = w.v
 from PIL import ImageDraw
@@ -15,7 +15,7 @@ IST = ZoneInfo('Europe/Istanbul'); TODAY = dt.datetime.now(IST).date()
 DAY = BASE / TODAY.isoformat(); DAY.mkdir(exist_ok=True)
 v.ROOT = BASE; v.OUT = DAY; v.CACHE = BASE / 'tts_cache'; v.CACHE.mkdir(exist_ok=True)
 for d in ('covers', 'production/beds'): (BASE / d).mkdir(parents=True, exist_ok=True)
-if not (BASE / 'fonts').exists(): shutil.copytree('/Users/teyfikoz/Desktop/Selfix_Viral_20261119/fonts', BASE / 'fonts')
+if not (BASE / 'fonts').exists(): shutil.copytree('/Users/teyfikoz/Desktop/01_Aktif_Uretim/Selfix_Viral_20261119/fonts', BASE / 'fonts')
 CYAN = (80, 200, 255)
 
 def get(url):

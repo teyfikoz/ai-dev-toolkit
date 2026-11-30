@@ -100,3 +100,13 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 - [dspy](https://github.com/stanfordnlp/dspy) — DSPy: The framework for programming—not prompting—language models ⭐39163
 
 - [opencomputer](https://github.com/diggerhq/opencomputer) — An open-source, faster Devin alternative ⭐967
+
+## 30 Kasım 2026 — Animasyon & 3D Kütüphaneler
+
+- [greensock/GSAP](https://github.com/greensock/GSAP) — ★21K+ Altın standart JS animasyon kütüphanesi. Timeline, ScrollTrigger, MorphSVG. claude-video-studio ve HyperFrames pipeline'ında kullanılıyor. Web artifact animasyonları için standart.
+
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) — ★103K+ Web için 3D grafik kütüphanesi. WebGL üstünde çalışır. cinecode + artifact 3D görselleştirme için temel.
+
+- [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) — Three.js için yüksek performanslı particle system kütüphanesi. 3D efektler, duman, ateş, parçacık animasyonları.
+
+- [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) — ★14K+ WebGL sıvı simülasyonu. İnteraktif arka plan efekti. Artifact landing page için görsel etki.
