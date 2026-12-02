@@ -446,3 +446,10 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Multi-agent orkestrasyon framework. Astra Council v2 ve OCC agent koordinasyonu için referans mimari.
 
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Kullanıcı tercihini öğrenen skill sistemi. Claude'un kişiselleştirilmiş öneriler üretmesi için tercih modelleme pattern'ı.
+
+
+## RefoundAI/lenny-skills ⭐1601
+**URL:** https://github.com/RefoundAI/lenny-skills
+**Dil:** Markdown | **Lisans:** MIT
+**Açıklama:** 76 ürün yönetimi skill — Lenny's Podcast (597 bölüm) ve Newsletter'dan damıtılmış, 4019 kaynaklı insight. PRD yazma, pricing, PMF ölçümü, roadmap önceliklendirme, hiring, growth, launch planning, user research ve daha fazlası. Claude Code ile direkt entegrasyon.
+**Portföy:** B2BLife/RoboCheckIn/TSA ürün kararları, SaaS pricing stratejisi, feature önceliklendirme, hiring süreçleri

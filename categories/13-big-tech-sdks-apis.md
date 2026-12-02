@@ -54,3 +54,10 @@ xAI'ın resmi Grok uygulama geliştirme araç takımı — Grok Bot kurulumu, mu
 ## 13 Kasım 2026 — Safari sekmelerinden eklenenler
 
 - [apps-sdk-ui](https://github.com/openai/apps-sdk-ui) — ChatGPT Apps SDK için UI bileşen kütüphanesi. ⭐992 · **Kullanım:** B2BLife/RoboCheckIn ChatGPT uygulaması olarak yayın denemesi
+
+
+## googlemaps/js-api-loader ⭐451
+**URL:** https://github.com/googlemaps/js-api-loader
+**Dil:** TypeScript | **Lisans:** Apache-2.0
+**Açıklama:** Google Maps JavaScript API'yi dinamik olarak yükler. Promise tabanlı, TypeScript desteği, script injection yönetimi.
+**Portföy:** LayoverKit harita özelliği, TakeYourLounge lounge konum gösterimi, How2TakeOff havalimanı haritaları
