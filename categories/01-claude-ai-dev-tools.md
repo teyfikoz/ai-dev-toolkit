@@ -64,3 +64,28 @@ xAI'ın resmi Grok sistem prompt'ları ve prompt mühendisliği örnekleri. Grok
 - [motion2code](https://github.com/lovisdotio/motion2code) — Skills for coding agents: rebuild a motion design video as looping SVG + GSAP code, checked frame by frame against the source ⭐359
 
 - [cutaway](https://github.com/Nyxera0x/cutaway) — A Claude Code skill that turns one picture into a 3D object that takes itself apart: built in three.js from code, checked against the picture, filmed at 60 fps with a synced score. ⭐389
+
+## Agent Skills & Frameworks (Aralık 2026 — Kritik)
+
+| Repo | Açıklama |
+|------|----------|
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ★★★ **KURULU** — 26 skill, define→plan→build→verify→review→ship. 70+ agent desteği (Claude Code, Cursor, Codex) |
+| [google/skills](https://github.com/google/skills) | ★★ 300+ Google Cloud skill — npx skills add google/skills. GCP, DB, security, app dev |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch UI design/build/utilities skill bundle. MCP server entegrasyonu |
+| [google/adk-python](https://github.com/google/adk-python) | ★★ ADK 2.0 — graph-based AI agent framework. Fan-out/fan-in, loops, state mgmt |
+| [google/adk-recipes](https://github.com/google/adk-recipes) | ADK runnable examples — company intelligence, monitoring agent şablonları |
+| [google/ax](https://github.com/google/ax) | Declarative agentic workload orchestrator — sandboxed, scalable batch runs |
+| [google/agents-cli](https://github.com/google/agents-cli) | Enterprise agent CLI — scaffold, enhance, infra cicd. Cloud Run + Gemini deploy |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | ★★ Gemini terminal agent — büyük codebase analizi, multimodal, MCP entegrasyonu |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Gemini API kodu için skill — %87→%96 doğruluk artışı |
+| [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | Stateless CLI — metin+medya üretimi, shell-scriptable, içerik pipeline'a girer |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | ★ Gemini API tutorial'ları — ses, video, real-time, TTS, müzik, agent örnekleri |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | ★★ Dual-pass critique pattern — elephant (deep context) + goldfish (fresh eye). B2BLife/TSA kararları için |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | ★★ Unified LLM framework — Groq+HF+Ollama+Anthropic tek API. iOS/Android SDK |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | Local-first AI worker — approval gates, audit trail. Astra Trading HITL için |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | ★ Streaming UI generation — 67% daha az token. Claude Code Agent Skill dahil |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | ★★★ **KRİTİK** — OSS secret vault. Hetzner'a kur → tüm .env'leri migrate et. KVKK/GDPR |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ★★ **MCP kuruldu** — Chrome DevTools MCP. Otomatik frontend test, performance analizi |
+| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | ★★ **MCP kuruldu** — Hetzner PostgreSQL'e direkt Claude Code erişimi |
+| [google/langextract](https://github.com/google/langextract) | Structured LLM extraction + source grounding — B2BLife company scraping için |
+| [google/mantis](https://github.com/google/mantis) | ★★ AI security scanner — 20+ dil grammar, threat modeling + CVE, deploy öncesi zorunlu |

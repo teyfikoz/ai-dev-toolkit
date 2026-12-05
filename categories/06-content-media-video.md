@@ -721,3 +721,19 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [XiaoyeCodes/code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) | Kod animasyonu için hazır prompt koleksiyonu — animasyon senaryoları ve kamera direktifleri |
 | [Leonxlnx/shanshui](https://github.com/Leonxlnx/shanshui) | ★ Çin manzara resmi (山水) AI stil — geleneksel suluboya efekti |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | ★ HTML/GSAP → MP4 render motoru. `npx hyperframes render`. Mevcut pipeline'da KULLANILIYOR |
+
+## Claude Opus 5.5 / AI Video Generation (Aralık 2026)
+
+| Repo | Açıklama |
+|------|----------|
+| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | ★★ 418+ viral animasyon — her birinin orijinal promtu ile. Canvas, SVG, Three.js, GLSL, GSAP, Web Audio etiketli |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | ★★★ **Claude Code plugin** — 99 stil, zero stock footage, 1920×1080 @24fps MP4. Pixabay/Pexels kalıcı yedeği |
+| [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) | ★★ Kelime senkronlu karaoke pipeline — Demucs ses analizi + CTC forced alignment + headless Chrome+FFmpeg |
+| [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | p5.js+p5.brush müzik videosu — Claude Code ile tam oluşturuldu |
+| [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | ★★ 15 motion design stili + Python audio synthesis (103 enstrüman) — MusicGen CPU yedeği |
+| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | ★★ Karakter animasyon başlangıç kiti — Ariabella/Luna için. p5.js+headless Chrome+FFmpeg |
+| [athemeroy/awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | ★★ 597 vaka, model benchmark: Haiku 5.5 (batch), Sonnet 5.5 (standart), Fable 5.2 (3D) |
+| [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | 18 prompt, 54 vaka, $1-200/video maliyet analizi. Remotion $2/klip hedef |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | ★★ TypeScript generator-based animasyon — eğitim kanalları için deterministik sahne üretimi |
+| [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | ★★ Web Audio framework — MusicGen CPU yedeği. Headless Node.js, GPU gerekmez |
+| [katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) | ★ Ses dalga formu görselleştirme — Shorts'ta audio-reactive animasyon |

@@ -202,3 +202,11 @@ AI ajan altyapıları için saldırı güvenlik framework'ü. MCP, A2A, gateway 
 ---
 
 | 7 | **gods-eye-view** | 62,904 | Tarayıcıda gerçek zamanlı uydu takibi — ISS, Starlink, askeri uydular, fotorealistik 3D küre üzerinde canlı. TLE verisi (CelesTrak/NORAD) + WebGL renders. SciBreak için: her objetin konumunu API ile çekip "Bu anda uzayda ne var?" Shorts üretimi. How2TakeOff airspace katmanı referans mimarisi. | [link](https://github.com/bilawalsidhu/gods-eye-view) |
+
+## AI-Powered Security (Aralık 2026)
+
+| Repo | Açıklama |
+|------|----------|
+| [google/mantis](https://github.com/google/mantis) | ★★★ AI güvenlik tarayıcısı — 20+ dil, threat modeling, CVE analizi, otomatik patch önerisi |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | ★★★ OSS secret management — Agent Vault (AI için güvenli credential), dynamic secret rotation |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome MCP — network izleme, güvenlik başlık analizi, CSP kontrol |
