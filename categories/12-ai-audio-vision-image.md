@@ -19,6 +19,11 @@
 | 15 | **OmniVoice** | ? | 600+ dil için ses üretimi ve ses klonlama — LearnLingOz çoklu dil genişletmesi için | [link](https://github.com/k2-fsa/OmniVoice) |
 | 16 | **Open-Source-Face-Recognition-SDK** | 1000 | Windows ve Linux için tamamen ücretsiz açık kaynak yüz tanıma SDK'sı. CPU'da çalışır, GPU gerektirmez. Yüz tespiti, landmark analizi, özellik vektörü çıkarımı, iki yüz arasında benzerlik karşılaştırma. On-premise — dışarıya veri gönderilmez. Python 3.9+, Android/iOS/React/Flutter için ayrı paketler mevcut. | [link](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK) |
 | 17 | **WhisperLiveKit** | 10,666 | Gerçek zamanlı konuşma-metin dönüşümü + konuşmacı ayrıştırma (speaker diarization). WebSocket tabanlı, yerel çalışır, OCC Ses Stüdyosu STT bileşeni için ideal | [link](https://github.com/QuentinFuxa/WhisperLiveKit) |
+| 18 | **ableton-mcp** | 3,532 | Herhangi LLM ile Ableton Live kontrolü — track oluşturma, clip düzenleme, müzik bestesi. MCP server. MIT | [link](https://github.com/ahujasid/ableton-mcp) |
+| 19 | **logic-pro-mcp** | 243 | Logic Pro için stateful MCP server — fail-closed kontrol, canlı proje okuma. MIT | [link](https://github.com/MongLong0214/logic-pro-mcp) |
+| 20 | **MMAudio** | 2,386 | CVPR 2025 — multimodal video-to-audio sentezi. Video+metin'den yüksek kaliteli ses üretimi. MIT lisanslı | [link](https://github.com/hkchengrex/MMAudio) |
+| 21 | **yovoice** | 2,507 | macOS/Windows yerel AI ses stüdyosu — TTS, ses klonlama, sözlü şarkı, çok parçalı partitur. 100% offline, sıfır API ücreti. Apache-2.0 | [link](https://github.com/leemysw/yovoice) |
+| 22 | **soundbox** | 308 | ElevenLabs+Suno ücretsiz alternatifi — AI ses efektleri, sözlü müzik, TTS, ses klonlama. Desktop app + HTTP API + 27 araçlı MCP server (Claude Code skill dahil). MIT | [link](https://github.com/HamSanders/soundbox) |
 
 ### VoiceStudio (debpalash)
 - **Repo:** https://github.com/debpalash/VoiceStudio
@@ -79,3 +84,8 @@
 
 | VisualLearning.Skill | 200 | Claude için görsel öğrenme skill'i — görüntü analizi ile kavram açıklama ve öğretme; eğitim kanalları için içerik üretiminde kullanılabilir | [link](https://github.com/andrewalumkal/VisualLearning.Skill) |
 | openlingo | 400 | Açık kaynak dil öğrenme platformu — @learnlingoz kanalıyla entegre edilebilir; çoklu dil desteği | [link](https://github.com/pretzelai/openlingo) |
+
+
+## 8 Aralık 2026 — Bilgisayarlı Görü Temel Kütüphanesi
+
+- [opencv/opencv](https://github.com/opencv/opencv) — Endüstri standardı açık kaynak bilgisayarlı görü ve görüntü işleme kütüphanesi (2500+ gerçek zamanlı algoritma, C++ ve Python arayüzü). (Lisans: `Apache-2.0`) ⭐91906 · **Kullanım:** Robotik kamera algısı, video kare analizi ve YouTube Shorts görsel kalite doğrulama boru hatları (Apache-2.0).

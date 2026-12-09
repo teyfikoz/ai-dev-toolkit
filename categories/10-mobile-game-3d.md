@@ -16,6 +16,8 @@
 | 12 | **lingbot-map** | 800 | Akim videodan gercek zamanli 3D sahne yeniden olusturma. AR/VR ve robotik icin; YouTube'da benzersiz 3D gorsellestirme icerigi uretmek icin potansiyel | [link](https://github.com/Robbyant/lingbot-map) |
 | 13 | **kimodo** | 2,200 | Metin komutlarından 3D insan ve robot haraketleri uretir. NVIDIA akademik projesi. YouTube icin AI-generated hareket animasyonlari icerigi uretmede kullanilabilir | [link](https://github.com/nv-tlabs/kimodo) |
 | 14 | **LiveContainer** | 22000 | iOS uygulamalarini yuklemeden calistir — jailbreak gerektirmez, sandbox container | [link](https://github.com/LiveContainer/LiveContainer) |
+| 15 | **cadcraft** | 8,874 | Pure Rust ile sıfırdan yazılmış açık kaynak CAD uygulaması — B-rep modelleme, clean-room implementasyonu. Apache-2.0 | [link](https://github.com/storytold/cadcraft) |
+| 16 | **sculta** | 13,698 | 1.2MB pure-Rust 3D modelleme motoru AI agent için — Blender headless alternatifi: B-rep modelleme, CLI ve MCP server. GPL-3.0 | [link](https://github.com/wrong-nebula/sculta) |
 
 ## liriliri/aya ⭐5,378
 **URL:** https://github.com/liriliri/aya

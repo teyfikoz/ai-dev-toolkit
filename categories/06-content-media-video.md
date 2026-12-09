@@ -43,6 +43,15 @@
 | 36 | **youtube_thumbnail_generator_with_AIs** | 180 | Gemini/Claude/GPT ile YouTube thumbnail — yuz algilama + goruntu uretimi | [link](https://github.com/jordicor/youtube_thumbnail_generator_with_AIs) |
 | 37 | **AiCMO-Marketing-Prompt-Collection** | 149 | AI CMO prompts koleksiyonu ve bilgi tabani | [link](https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection) |
 | 38 | **flowkit** | 469 | AI ajani sizden daha iyi video icerik olusturabilir — Google Flow ile | [link](https://github.com/crisng95/flowkit) |
+| 39 | **hyperframes** | 97,473 | HeyGen açık kaynak AI video editör — kendi çekim veya herhangi video, HTML yaz MP4 üret. Claude Code/Codex ile çalışır. Apache-2.0 | [link](https://github.com/heygen-com/hyperframes) |
+| 40 | **hypit** | 32,829 | Viral videoları AI agent ile klonla — yüz+ses+B-roll değiştir, 100 varyant tek komutla. Faceless kanal büyütme için güçlü | [link](https://github.com/hypit-ai/hypit) |
+| 41 | **openmotion** | 19,200 | Açık kaynak CapCut/Motion alternatifi — referans videodan markalı motion graphics, YouTube/Reels/TikTok için MP4 export, 300+ Motion.md rehberi, 22 agent desteği (Claude/Codex/Gemini) | [link](https://github.com/nexu-io/openmotion) |
+| 42 | **openfilm** | 10,563 | Açık kaynak AI video agent — herhangi coding agent'ı video agent'a dönüştürür, editörler ile üretilen içerik değiştirilebilir. MIT lisanslı | [link](https://github.com/openfilm/openfilm) |
+| 43 | **baocut** | 1,962 | AI video agent + düzenlenebilir timeline — transkripsyon, altyazı, çeviri, dublaj, kesim, animasyon | [link](https://github.com/JimLiu/baocut) |
+| 44 | **bang-motion** | 3,610 | Tarayıcı motion graphics skill — opener/promo/bumper/kinetik tipografi/5 explainer stili, tek index.html çıktı, Claude Code/Codex/Gemini CLI/Cursor uyumlu | [link](https://github.com/bangtutorial/bang-motion) |
+| 45 | **ReelCue** | 182 | AI skill: referans video bazlı puanlama, senkronize ses efektleri ve diyalog-aware mix | [link](https://github.com/bmz404/ReelCue) |
+| 46 | **Vidu-S3** | 797 | Vidu S3 açık kaynak repo — gerçek zamanlı interaksiyon, düzenleme, kod-odaklı oyun, Shengshu AI | [link](https://github.com/shengshu-ai/Vidu-S3) |
+| 47 | **filmcraft** | 19,672 | Sıfırdan pure Rust ile yazılmış açık kaynak doğrusal olmayan video editör. Apache-2.0 | [link](https://github.com/storytold/filmcraft) |
 | 39 | **seedance-2.0** | 1140 | Seedance 2.0 için dörtlü modal AI film yapımı üretim pipeline'ı | [link](https://github.com/Emily2040/seedance-2.0) |
 | 40 | **AI-Youtube-Shorts-Generator** | ? | AutoShorts AI: Gemini 2.0 Flash senaryo (Hook→Context→Mechanism→Twist) + Bark TTS + Pexels çift klip + FFmpeg + avatar enjeksiyonu ile tam otomatik faceless YouTube Shorts üretimi | [link](https://github.com/SaarD00/AI-Youtube-Shorts-Generator) |
 | 41 | **ppt-master** | 34300 | AI ile herhangi bir belgeden gerçek düzenlenebilir PowerPoint (.pptx) üretir. Görüntü slaytı değil — native DrawingML şekiller ve animasyonlar. Swiss grid, glassmorphism, Memphis pop, editorial magazine şablonları. PDF/DOCX/HTML/Jupyter input. Speaker notes'tan sesli anlatı üretimi. Claude Code, Cursor, VS Code ile uyumlu MCP/agent modu. | [link](https://github.com/hugohe3/ppt-master) |
@@ -737,3 +746,21 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | ★★ TypeScript generator-based animasyon — eğitim kanalları için deterministik sahne üretimi |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | ★★ Web Audio framework — MusicGen CPU yedeği. Headless Node.js, GPU gerekmez |
 | [katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) | ★ Ses dalga formu görselleştirme — Shorts'ta audio-reactive animasyon |
+
+## 7 Aralık 2026 — Animasyon & Video Toolkit Genişlemesi
+
+| Repo | Not |
+|------|-----|
+| [theatre-js/theatre](https://github.com/theatre-js/theatre) | ★★★ Timeline animasyon sekansı. GSAP alternatifi, visual editor. **Kullanım:** @themindstack kinetic video timeline |
+| [vercel/satori](https://github.com/vercel/satori) | ★★★ HTML/CSS → SVG/PNG → Thumbnail üretimi. PIL alternatifi. **Kullanım:** Tüm kanallarda thumbnail otomasyonu |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | ★★★ faster-whisper + word-level timestamp. 10x hız. **Kullanım:** GrimFilesTV/VerdictRoom SRT üretimi |
+| [fand/vfx-js](https://github.com/fand/vfx-js) | ★★ WebGL VFX efektler: glitch, RGB split, pixel sort. **Kullanım:** @themindstack intro efektleri |
+| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | ★★ Three.js partikül sistemi — ateş, duman, patlama. **Kullanım:** cartoon-3d-short skill altında |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | ★★ React Three Fiber post-processing efektleri. **Kullanım:** @puffyworld 3D render efektleri |
+| [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) | ★ Piksel art → animasyon pipeline. **Kullanım:** @robozoojr alternatif animasyon motoru |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | ★★ Lottie animasyon skill (kurulu: `motion-design`). **Kullanım:** UI micro-interaction, logo animasyonları |
+| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | ★ Motion Division AI animasyon toolkit. **Kullanım:** @themindstack yüksek kalite animasyon |
+| [librosa/librosa](https://github.com/librosa/librosa) | ★★★ Müzik analiz + beat detection. **Kullanım:** Librosa beat → FFmpeg kesme noktaları (antigravity-ops) |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | ★ Open source Shorts üretim pipeline. **Kullanım:** Yeni format araştırması |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | ★ YouTube/sosyal medya trend analizi. **Kullanım:** İçerik fikri üretimi |
+| [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | ★★ Scenario Blender plugin (kurulu: scenario-blender). **Kullanım:** Blender üzerinde AI üretim |

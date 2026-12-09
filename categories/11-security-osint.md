@@ -97,3 +97,23 @@ WiFi ağlarını tarayıp gizli kamera ve gözetim cihazlarını tespit eder (ot
 ## 13 Kasım 2026 — Safari sekmelerinden eklenenler
 
 - [sherlock](https://github.com/sherlock-project/sherlock) — Kullanıcı adının sosyal ağlarda varlığını tarar (OSINT). ⭐111014 · **Kullanım:** Yalnız kendi marka adlarımızın (Enuma, LayoverKit, ScuPlan) handle müsaitliği; üçüncü kişileri profilleme YASAK (KVKK)
+
+## 4 Aralık 2026 — Reverse Engineering & API Arsenal (CorpBridge entegre)
+
+| # | Repo | Stars | Ne İşe Yarar? | GitHub |
+|---|------|-------|--------------|--------|
+| 17 | **reverse-api-engineer** | 2,600+ | Site'yi tarayıcıda gezer, arkadaki trafiği okur, Python/TS/Go API client yazar. Claude Code + Cursor skill. **KURULU: ~/.local/bin/reverse-api-engineer** | [link](https://github.com/kalil0321/reverse-api-engineer) |
+| 18 | **mitmproxy2swagger** | 3,200+ | mitmproxy/HAR trafiği → OpenAPI/Swagger spec dönüştürücü. Undocumented API'leri resmi spec'e çevirir. **KURULU: ~/.local/bin/mitmproxy2swagger** | [link](https://github.com/alufers/mitmproxy2swagger) |
+| 19 | **ghidra** | 56,000 | NSA'nın açık kaynak reverse engineering framework'ü. Binary analiz, decompiler, disassembler. **ghidra-mcp ile Claude entegrasyonu mümkün.** | [link](https://github.com/NationalSecurityAgency/ghidra) |
+| 20 | **ghidra-mcp** | — | Ghidra → MCP server. Claude Code'dan Ghidra komutları çalıştır, binary analiz et. CorpBridge binary RE için. | [link](https://github.com/bethington/ghidra-mcp) |
+| 21 | **ida-pro-mcp** | — | IDA Pro → MCP server. IDA'dan Claude'a function/struct/xref aktarır. mrexodia tarafından. | [link](https://github.com/mrexodia/ida-pro-mcp) |
+| 22 | **Reverse-Engineering** | 7,500+ | Kapsamlı tersine mühendislik rehberi — x86/x64 assembly, debugging, anti-RE teknikler, tools. | [link](https://github.com/mytechnotalent/Reverse-Engineering) |
+| 23 | **rea** | — | Reverse Engineering Assistant — LLM + statik analiz entegrasyonu. Binary fonksiyon açıklama. | [link](https://github.com/morluto/rea) |
+| 24 | **ChatGPT (reverse)** | 28,000+ | ChatGPT web API'sini tersine mühendislikle çözdü. Teknik referans — undocumented endpoint keşfi metodolojisi. | [link](https://github.com/acheong08/ChatGPT) |
+| 25 | **Gemini-API (reverse)** | 1,800+ | Gemini web API'sini tersine mühendislikle çözdü. HanaokaYuzu. Python async istemci. | [link](https://github.com/HanaokaYuzu/Gemini-API) |
+| 26 | **poe-api (reverse)** | 7,000+ | Poe.com API'sini tersine mühendislikle çözdü. ading2210. WebSocket + GraphQL yöntemi. | [link](https://github.com/ading2210/poe-api) |
+| 27 | **xiaohongshu-cli** | — | Xiaohongshu (Red/小红书) CLI — platform scraping ve otomasyon. jackwener. | [link](https://github.com/jackwener/xiaohongshu-cli) |
+| 28 | **mcpfs (OpenAI)** | — | OpenAI'nin filesystem MCP server'ı. Yerel dosya sistemi erişimini MCP protokolü üzerinden sağlar. | [link](https://github.com/openai/mcpfs) |
+| 29 | **ohmygame** | — | WhiteTowerAI oyun AI aracı. | [link](https://github.com/WhiteTowerAI/ohmygame) |
+
+**CorpBridge entegrasyon notu:** reverse-api-engineer + mitmproxy2swagger + CorpBridge network_intel = kurumsal undocumented API'leri tam tersine mühendislik zinciri.

@@ -87,3 +87,18 @@ Aşağıdaki 15 repo Claude Fable 5.2 / Opus 5.5 ile "fikir → uygulama" akış
 - [expo](https://github.com/expo/expo) ★38K — LayoverKit/StockPulse için iOS+Android tek codebase (zaten kullanıyoruz)
 - [tauri](https://github.com/tauri-apps/tauri) ★89K — Web tech ile güvenli masaüstü uygulama; GlobalKariyerim desktop versiyonu için
 
+
+## 7 Aralık 2026 — Geliştirici Araçlar
+
+| Repo | Not |
+|------|-----|
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | El yazısı tanıma ve dönüşüm. **Kullanım:** Sketch → kod otomasyonu |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | AI slop tespiti ve kalite kontrolü. **Kullanım:** Üretilen içerik kalite gate |
+
+
+## 8 Aralık 2026 — Gömülü Sistemler & Mikrodenetleyici Geliştirme (Arduino / ESP32 / MicroPython)
+
+- [arduino/arduino-ide](https://github.com/arduino/arduino-ide) — Arduino IDE 2.x — Eclipse Theia tabanlı modern gömülü sistem IDE'si; otomatik tamamlama, canlı hata ayıklama (debugger) ve seri çizici içerir. (Lisans: `AGPL-3.0`) ⭐3414 · **Kullanım:** Gömülü sistem prototipleme ve donanım içerikleri; AGPL-3.0 lisansı nedeniyle ticari SaaS içine gömülmez, geliştirme aracı olarak kullanılır.
+- [jrowberg/i2cdevlib](https://github.com/jrowberg/i2cdevlib) — AVR, Arduino ve C++ tabanlı mikrodenetleyiciler için MPU6050 IMU başta olmak üzere geniş kapsamlı I2C sensör sürücü kütüphanesi koleksiyonu. (Lisans: `NOASSERTION`) ⭐4291 · **Kullanım:** IMU/sensör okuma ve robotik denge prototipleri için endüstri klasiği sürücü arşivi (son commit Ağu 2025, olgun referans).
+- [micropython/micropython](https://github.com/micropython/micropython) — Mikrodenetleyiciler (ESP32, RP2040, STM32) ve kısıtlı gömülü sistemler için yalın ve yüksek verimli Python 3 uygulaması. (Lisans: `NOASSERTION`) ⭐22282 · **Kullanım:** Python ile hızlı IoT, sensör okuma ve uç (edge) otomasyon prototipleme; C yazmadan donanım kontrolü.
+- [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — Espressif ESP32 SoC ailesi (Wi-Fi, BLE, ESP32-S3 kamera/AI) için resmi Arduino çekirdeği ve donanım soyutlama kütüphanesi. (Lisans: `LGPL-2.1`) ⭐17896 · **Kullanım:** Kablosuz IoT düğümleri, lokal kamera/ses uç cihazları ve akıllı donanım prototipleri (LGPL-2.1).

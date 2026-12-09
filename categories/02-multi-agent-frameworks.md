@@ -45,6 +45,9 @@
 | 41 | **claude-agent-sdk-python** | 7400 | Anthropic resmi Python Agent SDK — paralel subagent fan-out, orchestrator pattern | [link](https://github.com/anthropics/claude-agent-sdk-python) |
 | 42 | **SkillOpt** | 14995 | LLM agent skilllerini (markdown prompt) ağırlıklara dokunmadan ML-style optimize eder — epoch/batch/lr ile eğitim, validation gate ile güncelleme, best_skill.md artifact olarak deploy. +23.5 puan doğruluk artışı direkt chat'te, +19.1 Claude Code içinde. | [link](https://github.com/microsoft/SkillOpt) |
 | 43 | **QwenPaw** | 27855 | LLM'siz lokal AI asistan — QwenPaw-Flash 2B/4B/9B modellerle API key gerektirmeden çalışır, multi-agent, MCP, browser control, 3 katmanlı bellek | [link](https://github.com/agentscope-ai/QwenPaw) |
+| 44 | **kandev** ⭐ | 1,257 | AI Kanban + Geliştirme Ortamı — çoklu agent orkestrasyon, değişiklikleri incele, PR aç. **Multi-provider, automode, self-hostable, telemetri yok.** AGPL-3.0. Kullanıcı notu: "bütün modelleri bir arada + automode özelliği" | [link](https://github.com/kdlbs/kandev) |
+| 45 | **serena** | 32,059 | Coding için güçlü MCP toolkit — semantik retrieval ve düzenleme, agent için IDE. Dil sunucusu protokolü tabanlı. Claude Code/Codex ile entegre | [link](https://github.com/oraios/serena) |
+| 46 | **SuperClaude_Framework** | 23,991 | Claude Code'u uzmanlaşmış komutlar, bilişsel kişilikler ve geliştirme metodolojileriyle geliştiren konfigürasyon çerçevesi. MIT | [link](https://github.com/SuperClaude-Org/SuperClaude_Framework) |
 | 44 | **Qwen-Agent** | 16851 | Qwen≥3.0 üzerine kurulu agent framework — Function Calling, MCP, Code Interpreter, RAG, Chrome extension. pip install qwen-agent | [link](https://github.com/QwenLM/Qwen-Agent) |
 | 45 | **chrome-devtools-mcp** | 47830 | Chrome DevTools for coding agents | [link](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | 46 | **TencentDB-Agent-Memory** | 10800 | AI agent'lar için veritabanı tabanlı uzun süreli bellek yönetimi — bilgi grafiği ve retrieval sistemi (10,800★) | [link](https://github.com/TencentCloud/TencentDB-Agent-Memory) |
@@ -262,3 +265,25 @@ RTX 3090 üzerinde yerelde Jev çalıştırma — açık kaynak Jev alternatifi.
 ## 13 Kasım 2026 — Safari sekmelerinden eklenenler
 
 - [LoopForge](https://github.com/Tencent/LoopForge) — Kod ajanı teslimatı için self-hosted iş akışları: Claude Code/Codex/CodeBuddy'yi script ve insan onay kapılarıyla yönetir. ⭐665 · **Kullanım:** Claude koordinatör + Codex uygulayıcı modeline onay kapılı SOP; model_router ile uyumlu
+
+## 7 Aralık 2026 — Ajan Framework'leri
+
+| Repo | Not |
+|------|-----|
+| [reason-machines/reason-network](https://github.com/reason-machines/reason-network) | Reasoning networks — multi-step akıl yürütme zinciri. **Kullanım:** B2BLife agent reasoning |
+| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | AWS CLI tabanlı ajan orkestrasyonu. **Kullanım:** Claude+Codex+Gemini koordinasyonu |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Agency pattern multi-agent. **Kullanım:** Sosyal medya içerik ajanları |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Ajan erişim ve iletişim framework. **Kullanım:** Kanal ajanları arası mesaj |
+
+
+## 8 Aralık 2026 — Autoresearch & Öz-Gelişen (Self-Improving) Ajan Döngüleri
+
+- [karpathy/autoresearch](https://github.com/karpathy/autoresearch) — Andrej Karpathy'nin otonom araştırma döngüsü — hedef dosya, kilitli değerlendirici ve kural dosyasıyla hipotezleri test eder, kazananları tutup kayıpları geri alır. (Lisans: `NOASSERTION`) ⭐101675 · **Kullanım:** Astra strateji testi, Shorts hook optimizasyonu ve Gemini 4 Neon 3-dosyalık öz-gelişim (ratchet) döngülerinin ana referansı.
+- [evo-hq/evo](https://github.com/evo-hq/evo) — Herhangi bir kod tabanını iki komutla autoresearch döngüsüne çevirir; ölçülecek metriği keşfeder, benchmark kurar ve paralel alt ajanlarla ağaç araması yapar. (Lisans: `Apache-2.0`) ⭐1527 · **Kullanım:** Mevcut SaaS servislerinde (B2BLife, TSA, KredimPlus) performans ve gecikme darboğazlarını otomatik iyileştirme (Apache-2.0).
+- [Human-Agent-Society/CORAL](https://github.com/Human-Agent-Society/CORAL) — COLM 2026 kabulü alan çok ajanlı açık kaynak autoresearch çerçevesi — Claude Code, Codex ve OpenCode ajanlarını kilitli puanlama ve ortak bilgiyle paralel evrimleştirir. (Lisans: `Apache-2.0`) ⭐1184 · **Kullanım:** Claude + Codex + Gemini çok modelli yapımızda ajanların hilesiz skor ve paylaşılan bulgu panosuyla paralel çalışması için doğrudan uyarlanabilir.
+- [facebookresearch/HyperAgents](https://github.com/facebookresearch/HyperAgents) — Meta Research'ün öz-göndergeli (self-referential) kendini geliştiren ajan mimarisi — yalnızca görev çözümünü değil, kendi iyileştirme sürecini de yeniden yazar. (Lisans: `NOASSERTION`) ⭐2961 · **Kullanım:** İleri seviye meta-ajan araştırması; lisans alanı NOASSERTION olduğundan ticari ürüne gömülmez, mimari referans olarak tutulur.
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) — Google DeepMind AlphaEvolve mimarisinin açık kaynak uygulaması — LLM toplulukları ve dağıtık evrimsel algoritmalarla kod/algoritma nesilleri üretir. (Lisans: `Apache-2.0`) ⭐7978 · **Kullanım:** Astra kantitatif sinyal/risk formülleri ve karmaşık veri işleme algoritmalarının evrimsel keşfi (Apache-2.0).
+- [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) — Sakana AI'ın örneklem-verimli (sample-efficient) açık uçlu program evrimi motoru — çok daha az denemede yerel optimumdan çıkıp güçlü algoritma sıçramaları yakalar. (Lisans: `Apache-2.0`) ⭐1588 · **Kullanım:** API/kota tüketimini minimize ederek az sayıda iterasyonda yüksek kaliteli kod ve strateji evrimi (Apache-2.0).
+- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) — Darwin Gödel Machine — kendi kurallarını ve araç kodunu yeniden yazıp yalnızca gerçek benchmark doğrulamasını geçen sürümleri soy ağacında tutan ajan sistemi. (Lisans: `Apache-2.0`) ⭐2591 · **Kullanım:** Öz-değiştirici ajan araştırması; kendi kodunu düzenlediği için yalnızca izole sandbox ortamında çalıştırılmalıdır (Apache-2.0).
+- [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) — 3.3K satırlık minimal çekirdekten kendi yetenek ağacını (skill tree) büyüten, tam bilgisayar/tarayıcı kontrolünü 6 kat daha az token harcayarak sağlayan ajan. (Lisans: `MIT`) ⭐14541 · **Kullanım:** Context şişmesini önleyen hiyerarşik skill-tree yükleme ve düşük maliyetli masaüstü otomasyonu referansı (MIT).
+- [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext) — Özyinelemeli kendini geliştiren ajan iskeleti — kazanan oyun planlarını (playbooks) koruyup çıkmaz sokakları eleyerek her yeni çalışmanın daha akıllı başlamasını sağlar. (Lisans: `Apache-2.0`) ⭐1341 · **Kullanım:** Günlük tekrarlayan araştırma ve yayın boru hatlarında birikimli playbook hafızası (Apache-2.0).

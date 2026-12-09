@@ -25,6 +25,15 @@
 | 21 | **skills** | 8242 | Tasarım mühendisleri için UI/animasyon beceri paketi — CSS geçişleri, easing kuralları ve arayüz tasarım kararları için Vercel/Linear deneyiminden damıtılmış agent-ready context. `npx skills@latest add` ile kurulur. | [link](https://github.com/emilkowalski/skills) |
 | 22 | **langfuse** | ? | Açik kaynak LLM mühendislik platformu — prompt, yanit, maliyet, hata ve ajan trace takibi (LangSmith alternatifi) | [link](https://github.com/langfuse/langfuse) |
 | 23 | **kimi-code** | 6797 | Kimi Code CLI — sonraki nesil kodlama ajanları için başlangıç noktası | [link](https://github.com/MoonshotAI/kimi-code) |
+| 24 | **anatomy** | 30,851 | Gerçek dünyadaki makinelerin ve karmaşık sistemlerin detaylı interaktif izometrik illüstrasyonları — SVG + isteğe bağlı WebGL shader ve 3D efektler. Agent skill olarak Claude/Gemini/Codex ile çalışır. MIT | [link](https://github.com/wheresryan22/anatomy) |
+| 25 | **logo-design-skill** | 8,887 | Claude/Gemini CLI/Codex için kapsamlı logo tasarım skill — prensipler, süreç, SVG zanaatı, test araçları ve 1,400+ logo referans kütüphanesi. MIT | [link](https://github.com/kaankiziltug/logo-design-skill) |
+| 26 | **hairline** | 4,680 | İşaretçiye tepki veren izometrik çizgi figürleri — React ve DOM ile çalışır (zaten skill olarak kurulu). MIT | [link](https://github.com/lucasmarkes/hairline) |
+| 27 | **tldraw** | 51,778 | React ile sonsuz canvas uygulamaları geliştirme SDK'sı — dünyada en iyi, agent önerileri #1 | [link](https://github.com/tldraw/tldraw) |
+| 28 | **oil-ui** | 4,457 | Claude Code/Codex için UI tasarım skill — farklı yönler keşfet, gerçek ekran görüntülerine göre karşılaştır ve iyileştir. MIT | [link](https://github.com/oil-oil/oil-ui) |
+| 29 | **awesome-design-md** | 137,393 | Popüler marka tasarım sistemlerinden DESIGN.md koleksiyonu — projeye bırak, coding agent eşleşen UI üretsin. MIT | [link](https://github.com/VoltAgent/awesome-design-md) |
+| 30 | **manim** | 97,494 | 3Blue1Brown'ın matematiksel açıklama videolarının animasyon motoru — Python ile matematik animasyonu. MIT | [link](https://github.com/3b1b/manim) |
+| 31 | **matter-js** | 18,742 | Web için 2D rigid body fizik motoru. MIT | [link](https://github.com/liabru/matter-js) |
+| 32 | **p5.js** | 24,504 | Sanatçılar/tasarımcılar için web'de yaratıcı kodlama — Processing'in JS versiyonu. LGPL-2.1 | [link](https://github.com/processing/p5.js) |
 
 ## stackblitz/bolt.new ⭐16,520
 **URL:** https://github.com/stackblitz/bolt.new

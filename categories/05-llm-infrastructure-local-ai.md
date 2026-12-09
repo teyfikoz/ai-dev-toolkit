@@ -310,3 +310,10 @@ Mixture-of-Experts modellerini dizüstü bilgisayarda çalıştırma; düşük b
 - [FreeVideo](https://github.com/FlashML-org/FreeVideo) — Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. ⭐4089
 
 - [goose](https://github.com/block/goose) — an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM ⭐56851
+
+
+## 8 Aralık 2026 — Lokal Autoresearch (MLX), RL Ajan Eğitimi & Kilitli Doğrulayıcılar (Verifiers)
+
+- [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) — Karpathy'nin autoresearch döngüsünün Apple Silicon (MLX) portu — PyTorch veya bulut GPU olmadan Mac üzerinde sıfır maliyetle yerel model/kod deneyleri yürütür. (Lisans: `MIT`) ⭐1908 · **Kullanım:** Mac üzerinde sıfır bulut faturasıyla lokal sınıflandırıcı, küçük dil modeli ve parametre optimizasyonu (MIT).
+- [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) — Microsoft Research'ün ajan eğitim çerçevesi — mevcut herhangi bir AI ajanını gerçek görev sonuçları ve pekiştirmeli öğrenme (RL / otomatik prompt optimizasyonu) ile güçlendirir. (Lisans: `MIT`) ⭐19050 · **Kullanım:** Üretimdeki ajanların gerçek çalışma izlerinden (traces) sistematik performans yükseltme altyapısı (MIT).
+- [PrimeIntellect-ai/verifiers](https://github.com/PrimeIntellect-ai/verifiers) — Prime Intellect'in RL ortamları ve katı değerlendirici (verifier/grader) kütüphanesi — ajanın testi kandırmasını (reward hacking) önleyen kilitli puanlama kontrolleri sunar. (Lisans: `MIT`) ⭐4845 · **Kullanım:** Autoresearch eval.py ve Neon Inc. bağımsız QA doğrulayıcılarını hileye karşı kilitlemek için temel doğrulama kütüphanesi (MIT).
