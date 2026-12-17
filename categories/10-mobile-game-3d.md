@@ -117,3 +117,36 @@ Raylib tabanlı C# 2D oyun motoru — data-oriented. How2TakeOff simülasyon mot
 - [NPGameDev/godot-mcp-toolkit](https://github.com/NPGameDev/godot-mcp-toolkit) — Godot oyun motoru için MCP toolkit. Claude Code'dan Godot sahnelerini, nesneleri ve script'leri doğrudan yönetme. Oyun geliştirme + AI ajan entegrasyonu.
 
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) — Blender için alternatif MCP implementasyonu. 3D modelleme, sahne yönetimi ve render operasyonlarını LLM üzerinden tetikle. Mevcut `mcp__blender__*` araçlarından farklı yaklaşım.
+
+## 17 Aralık 2026 — Claude ile oyun stüdyosu araçları (doğrulanmış tarama)
+
+Kaynak: sosyal medya listeleri + GitHub/HF API ile doğrulama. Karar: **KUR** = kullanıyoruz, **REF** = referans, **ATLA** = bizim yığına uymuyor (Unity 6 Quest, UE 5.9 macOS, three.js/WebXR PWA).
+
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — Claude Code marketplace, 12 plugin; hook/MCP yok. **KUR**: `unity`, `unreal`, `disciplines`. ⭐16.1k · Apache-2.0
+- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) — Claude ↔ Unity Editor. **KUR (temkinli)**: `execute_code` sandbox değil, varsayılan telemetri açık → `DISABLE_TELEMETRY=true`, sürüm sabitle. ⭐16.8k · MIT
+- [Unreal MCP (Epic, resmi)](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor) — UE 5.9'a gömülü, deneysel; kimlik doğrulama yok, yalnız 127.0.0.1. **KUR (UE projesi olduğunda)**
+- [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) — three.js oyun skill'leri. **KUR** (3d/image/audio-generator HARİÇ: `~/.zshrc` okuyup ücretli API çağırıyor). ⭐3.8k · MIT
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Tarayıcıyla kendi kendine test. **KUR**: `--browser webkit --isolated` (Chrome kullanmıyoruz). ⭐41k · Apache-2.0
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — 49 ajan. **REF**: 15+ bash hook + otomatik izinler kuruyor; `.claude/` klasörünü projeye kopyalama. ⭐43.5k · MIT
+- [htdt/godogen](https://github.com/htdt/godogen) — Godot/three.js; yalnız `threejs.md` rehberi işe yarar, varlık üretimi ücretli API. **REF** ⭐7.7k · MIT
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) — 25 hazır oyun HTML5/three.js (Unity/Unreal DEĞİL); telemetri: `DO_NOT_TRACK=1`. **REF** ⭐7.1k · Apache-2.0
+- [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) — Oyunu başka motorda kurup kare kare doğrulama; kural testini sahneden ayırma fikri. **REF**
+- [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) — Yerel müzik üretimi, Apple Silicon/MLX. **KUR (taslak müzik)** · MIT (ağırlık lisansını ayrıca kontrol et)
+- [effekseer/EffekseerForUnity](https://github.com/effekseer/EffekseerForUnity) — Patlama/vuruş efektleri, Unity UPM. **KUR (AeroStrike/Sniper VFX)** · MIT
+- [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) — 244 piksel-art efekt, PNG sprite sheet; Quest URP 3D'ye uymaz. **ATLA (VR)** ⭐13.1k · MIT
+- [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) — 2D sprite animasyonu. **ATLA** · Apache-2.0
+- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), godot-ai, Terrain3D, Voxel Tools — Godot projemiz yok. **ATLA**
+- coop-anything — mevcut PC oyunlarını Steam relay ile mod'luyor; kendi Unity/Quest oyunumuzda işe yaramaz. **ATLA**
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — Rust 3D modelleme + MCP; **GPL-3.0**, yıldız artışı şüpheli. **REF**
+- NVIDIA Audio2Face — yalnız Windows/Linux + NVIDIA GPU; macOS'ta çalışmaz. **ATLA**
+- Jolt Physics / Recast — Unity'de PhysX + NavMesh zaten var. **ATLA**
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) — Claude ile yapılmış 309 iş (ilham listesi). **REF** · CC0
+
+### İşitme / WebXR ses (HomeLab Kulak Lab için)
+- Web Audio `PannerNode` (HRTF) + three.js — ek bağımlılık olmadan 3B ses. **KUR**
+- [GoogleChrome/omnitone](https://github.com/GoogleChrome/omnitone) — ambisonic → binaural. **KUR (gerekirse)** · Apache-2.0
+- [jspsych/jsPsych](https://github.com/jspsych/jsPsych) / [psychopy/psychojs](https://github.com/psychopy/psychojs) — deney akışı ve staircase referansı. **REF** · MIT
+- [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) — offline TTS ile test uyaranı üretimi (rakamlar). **KUR** · Apache-2.0
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) — offline ASR/KWS (WASM + Unity/Android). **KUR (sonraki adım)** · Apache-2.0
+- Lisans tuzakları: Piper `tr_TR-dfki` **CC BY-NC-SA** (ticari değil), Z-Anatomy iç kulak **NC**, ESC-50 **NC**, DEMAND BY-SA, Sonniss AI-eğitim yasağı.
+- HELIX (Luna Wolf Studios) — kapalı kaynak Quest işitme oyunu (DIN, lokalizasyon); rakip/benchmark.
