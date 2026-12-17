@@ -465,3 +465,13 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 - [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) — Her AI ajanı için taşınabilir, local-first ve düz Markdown tabanlı öz-evrimsel hafıza katmanı; MCP üzerinden tüm araçlar ve iş akışları arasında kullanıcıya ait bellek taşır. (Lisans: `Apache-2.0`) ⭐14075 · **Kullanım:** Claude Code, Codex ve Antigravity arasında paylaşılan yerel Markdown hafıza katmanı için en güçlü aday (Apache-2.0).
 - [ViktorAxelsen/MemSkill](https://github.com/ViktorAxelsen/MemSkill) — NeurIPS 2026 makalesi — öz-evrimsel ajanlara neyi hatırlayacağını, neyi özetleyip sıkıştıracağını ve neyi unutacağını öğreten bellek yönetim yetenekleri. (Lisans: `Apache-2.0`) ⭐621 · **Kullanım:** Uzun soluklu ajanlarda (OCC, Astra) bellek şişmesini ve gereksiz bağlam gürültüsünü önleme deseni (Apache-2.0).
 - [ReflexioAI/reflexio](https://github.com/ReflexioAI/reflexio) — Kullanıcının gerçek etkileşimlerde yazdığı her düzeltmeyi yakalayıp ajanın bir daha unutmayacağı kalıcı kurallara dönüştüren öz-gelişim iskeleti. (Lisans: `Apache-2.0`) ⭐399 · **Kullanım:** AGENTS.md içindeki 'tekrarlanmayacak hatalar' listesini kullanıcı düzeltmelerinden otomatik güncelleme (Apache-2.0).
+
+## 2026-12-17 — Kullanıcının verdiği skill repoları (repo-skill-scout doğrulaması)
+
+| Repo | ⭐ | Lisans | Son push | Karar | Gerekçe |
+|---|---|---|---|---|---|
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 127.7K | Apache-2.0 | 17 Ara | **KUR** `~/.claude/skills/impeccable` | Tasarım critique/audit/polish/animate; scriptlerde curl\|sh yok |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 130.3K | MIT | 17 Ara | **KUR** `~/.claude/skills/taste-skill` | Anti-slop frontend; landing page'ler için |
+| [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | 16.1K | Apache-2.0 | 15 Ara | **KUR** skill + `npm i -g @playwright/cli@0.1.26` | Chrome yasak → `--browser webkit` ile kullan |
+| [delphi-ai/animate-skill](https://github.com/delphi-ai/animate-skill) | 209 | **YOK** | Oca 2026 | **ATLA** | Lisans dosyası yok (yeniden kullanım hakkı yok); aynı kaynak (Emil Kowalski) `emil-design-eng` zaten kurulu |
+| [garrytan/gstack](https://github.com/garrytan/gstack) ETHOS.md | 144.6K | MIT | 17 Ara | **REF** | "Boil the Ocean" ilkesi hafızaya ve CLAUDE.md/GEMINI.md'ye işlendi |

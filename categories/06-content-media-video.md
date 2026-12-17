@@ -764,3 +764,26 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | ★ Open source Shorts üretim pipeline. **Kullanım:** Yeni format araştırması |
 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | ★ YouTube/sosyal medya trend analizi. **Kullanım:** İçerik fikri üretimi |
 | [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | ★★ Scenario Blender plugin (kurulu: scenario-blender). **Kullanım:** Blender üzerinde AI üretim |
+
+## 2026-12-17 — Shorts v3 kalite taraması (repo-skill-scout)
+
+| Repo / Model | Ne işe yarar | Karar | Not |
+|---|---|---|---|
+| [thewh1teagle/kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) `model-files-v1.0` | Kokoro v1.0 ONNX (bm_george) | **KUR** | v0.19'a göre whisper eşleşme 0.939 vs 0.920, daha hızlı; `scripts/models/kokoro-v1.0.onnx` — v3 motorunda varsayılan |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) (kurulu) | Kelime zaman damgası | **KUR** (zaten vardı) | v3 kelime-senkron kinetik altyazı hizalaması |
+| [Blaizzy/mlx-video](https://github.com/Blaizzy/mlx-video) | LTX-2.3 MLX | **KULLANIMDA** | README yalnız LTX-2/2.3 destekliyor |
+| HF `mlx-community/ltx-2.5-mlx`, `dgrauet/ltx-2.3-mlx-q4` | LTX-2.5 / alternatif 2.3 MLX ağırlıkları | **REF** | mlx-video 2.5 desteklemiyor; ayrı runtime (Phosphene / dgrauet/ltx-2-mlx) ile izole bake-off gerekir |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX), [jianfch/stable-ts](https://github.com/jianfch/stable-ts) | Daha hassas hizalama | **REF** | faster-whisper yeterli çıktı; ihtiyaç olursa |
+| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | Üretim orkestrasyonu | **REF** | AGPL — entegrasyon öncesi lisans incelemesi (director prompt) |
+
+## 2026-12-17 — Kullanıcı listesi: 9 ücretli→OSS eşleşmesi (doğrulandı)
+
+| Ücretli | OSS | Repo | ⭐ | Lisans | Durum |
+|---|---|---|---|---|---|
+| Notion | AppFlowy | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80.6K | AGPL-3.0 | aktif (11 Ara) |
+| Calendly | Cal.com | `calcom/cal.com` → artık [calcom/cal.diy](https://github.com/calcom/cal.diy) yönleniyor | 50.9K | MIT | aktif; repo adı değişmiş, dikkat |
+| Intercom | Chatwoot | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41.6K | özel (NOASSERTION) | aktif |
+| Loom | Cap | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | 26.7K | özel (NOASSERTION) | aktif |
+| Asana | OpenProject | [opf/openproject](https://github.com/opf/openproject) | 18.4K | GPL-3.0 | aktif |
+| Wispr Flow | OpenWhispr | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13.6K | MIT | aktif |
+| Higgsfield / ElevenLabs / SEMrush | OpenGenAI / VoiceStudio / OpenSEO | bkz. `~/Desktop/OCC/OSS_ALTERNATIVES.md` | — | — | önceki kayıt |
