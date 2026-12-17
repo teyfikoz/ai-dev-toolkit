@@ -121,3 +121,19 @@ Finansal veri MCP server — hisse, gelir, bilanço. StockPulse + TSA FundPilot 
 - [CallShield](https://github.com/SysAdminDoc/CallShield) — Open-source spam call and text blocker for Android. GitHub-hosted spam database, no API keys, no subscriptions. ⭐82
 
 - [OpenCallShield](https://github.com/jhonsu01/OpenCallShield) — Open-source (MIT) Android app for blocking spam calls using the CallScreeningService API (Android 10+), featuring a local Room database, a detection rule engine, and synchronization with a public, collaborative database hosted on GitHub. ⭐6
+
+## 17 Aralık 2026 — AeroTrain/TMS + motion + audit taraması
+
+- [faker-js/faker](https://github.com/faker-js/faker) — deterministik (`faker.seed`) sahte eğitmen/kursiyer verisi — **REF (ana araç)**. ⭐15.579 · MIT
+- [brianc/node-pg-copy-streams](https://github.com/brianc/node-pg-copy-streams) — Faker→CSV stream→`COPY FROM STDIN`; 1M satır dakikalar içinde, mevcut pg@8 ile uyumlu — **REF (ana araç)**. ⭐357 · MIT
+- [supabase-community/seed](https://github.com/supabase-community/seed) — şemadan ilişkisel seed — **REF (dikkatli)**: telemetri varsayılan açık → `SNAPLET_DISABLE_TELEMETRY=1`; büyük hacimde yavaş. ⭐794 · MIT
+- [shuttle-hq/synth](https://github.com/shuttle-hq/synth) — deklaratif veri üretici — **ATLA** (2024-09'dan beri ölü). ⭐1.487 · Apache-2.0
+- [grafana/k6](https://github.com/grafana/k6) — HTTP yük testi — **REF** (harici CLI; kod kopyalanmaz → AGPL sorunu yok). ⭐32.570 · AGPL-3.0
+- [grafana/xk6-sql](https://github.com/grafana/xk6-sql) — k6'dan doğrudan SQL yükü — **REF**. ⭐193 · Apache-2.0
+- [gregs1104/pgbent](https://github.com/gregs1104/pgbent) — pgbench sonuç toolkit'i — **REF (opsiyonel)**. ⭐267 · Other
+- [dalibo/pev2](https://github.com/dalibo/pev2) — EXPLAIN görselleştirici (1M satır plan kontrolü) — **REF**. ⭐3.626 · PostgreSQL
+- [ankane/pghero](https://github.com/ankane/pghero) — Postgres performans paneli, eksik index — **REF**. ⭐8.965 · MIT
+- [pgpartman/pg_partman](https://github.com/pgpartman/pg_partman) — zaman bazlı partition — **REF (ileride)**, yalnızca log tabloları >50M olursa. ⭐2.863 · PostgreSQL-benzeri
+- [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) — keyset pagination için ek kütüphane gerekmez: `(created_at,id) < ($ts,$id)` + bileşik index — **REF (pattern)**. ⭐36.566 · Apache-2.0
+- [kysely-org/kysely](https://github.com/kysely-org/kysely) — **ATLA** (Drizzle varken ikinci katman). ⭐14.437 · MIT
+- [akopytov/sysbench](https://github.com/akopytov/sysbench) **ATLA** (pgbench yeterli, GPL-2.0) · [citusdata/citus](https://github.com/citusdata/citus) **ATLA** (1M kullanıcı tek node'da yeter, AGPL-3.0)

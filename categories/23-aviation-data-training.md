@@ -50,3 +50,11 @@
 | 42 | **penpact/penpact** | 3 | Open-source e-signature API for developers. Embed legally-binding electronic signatures in your app, self-hosted or cloud. The open DocuSign / DocuSeal / Documenso alternative, with a typed TypeScript SDK and AI field de Lisans metadata: AGPL-3.0. | [link](https://github.com/penpact/penpact) |
 | 43 | **minio/minio** | 61,252 | ARŞİVLENMİŞ; yeni kurulum önerilmez. MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. Lisans metadata: AGPL-3.0. | [link](https://github.com/minio/minio) |
 | 44 | **open-telemetry/opentelemetry-go** | 6,609 | OpenTelemetry Go API and SDK Lisans metadata: Apache-2.0. | [link](https://github.com/open-telemetry/opentelemetry-go) |
+
+## 17 Aralık 2026 — AeroTrain/TMS + motion + audit taraması
+
+- HF'de CBTA / pilot assessment / crew resource / flight simulator veri seti **bulunamadı** → yetkinlik verisi ICAO Doc 9995 çerçevesinden sentetik üretilmeli.
+- [elihoole/asrs-aviation-reports](https://huggingface.co/datasets/elihoole/asrs-aviation-reports) — NASA ASRS olay raporları; senaryo/debrief metin tohumu — **REF**. 1.237 indirme · Apache-2.0
+- [sakharamg/AviationQA](https://huggingface.co/datasets/sakharamg/AviationQA) — havacılık S-C; teori sınavı demo havuzu — **REF** (atıf zorunlu). 279 indirme · CC-BY-4.0
+- [himaxym/aviation-safety-occurrences](https://huggingface.co/datasets/himaxym/aviation-safety-occurrences) — emniyet olayları — **REF**. 463 indirme · CC-BY-4.0
+- Lookupjet ADS-B görüntü seti — **ATLA** (CC-BY-NC). claritystorm/ntsb-aviation-accidents, referencesource/flight-training-hour-minimums — **ATLA** (lisans "other", belirsiz)

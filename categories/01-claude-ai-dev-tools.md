@@ -89,3 +89,9 @@ xAI'ın resmi Grok sistem prompt'ları ve prompt mühendisliği örnekleri. Grok
 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | ★★ **MCP kuruldu** — Hetzner PostgreSQL'e direkt Claude Code erişimi |
 | [google/langextract](https://github.com/google/langextract) | Structured LLM extraction + source grounding — B2BLife company scraping için |
 | [google/mantis](https://github.com/google/mantis) | ★★ AI security scanner — 20+ dil grammar, threat modeling + CVE, deploy öncesi zorunlu |
+
+## 17 Aralık 2026 — AeroTrain/TMS + motion + audit taraması
+
+- Pitch deck: [anthropics/skills](https://github.com/anthropics/skills) pdf/pptx + pitch-agent zaten kurulu — **yeterli**. ⭐209.035
+- [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) — (kayıtlı) HTML slayt skill'i — **REF** (plugin+script içeriyor, kurulmadı). ⭐34.675 · MIT
+- amaklakov-droid/pitch-deck-skill ve benzeri 5 repo — **ATLA** (0–2 ⭐, doğrulama yok). marp-team/marp-cli — **ATLA** (PDF için Chromium). Skillry deck skill'leri — **ATLA** (ücretli SKILLRY_API_KEY + FAL)

@@ -102,3 +102,13 @@ Aşağıdaki 15 repo Claude Fable 5.2 / Opus 5.5 ile "fikir → uygulama" akış
 - [jrowberg/i2cdevlib](https://github.com/jrowberg/i2cdevlib) — AVR, Arduino ve C++ tabanlı mikrodenetleyiciler için MPU6050 IMU başta olmak üzere geniş kapsamlı I2C sensör sürücü kütüphanesi koleksiyonu. (Lisans: `NOASSERTION`) ⭐4291 · **Kullanım:** IMU/sensör okuma ve robotik denge prototipleri için endüstri klasiği sürücü arşivi (son commit Ağu 2025, olgun referans).
 - [micropython/micropython](https://github.com/micropython/micropython) — Mikrodenetleyiciler (ESP32, RP2040, STM32) ve kısıtlı gömülü sistemler için yalın ve yüksek verimli Python 3 uygulaması. (Lisans: `NOASSERTION`) ⭐22282 · **Kullanım:** Python ile hızlı IoT, sensör okuma ve uç (edge) otomasyon prototipleme; C yazmadan donanım kontrolü.
 - [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — Espressif ESP32 SoC ailesi (Wi-Fi, BLE, ESP32-S3 kamera/AI) için resmi Arduino çekirdeği ve donanım soyutlama kütüphanesi. (Lisans: `LGPL-2.1`) ⭐17896 · **Kullanım:** Kablosuz IoT düğümleri, lokal kamera/ses uç cihazları ve akıllı donanım prototipleri (LGPL-2.1).
+
+## 17 Aralık 2026 — AeroTrain/TMS + motion + audit taraması
+
+- [dequelabs/axe-core-npm](https://github.com/dequelabs/axe-core-npm) — `@axe-core/playwright`: WebKit sayfasında WCAG 2 A/AA taraması — **REF (ana araç)**. ⭐744 · MPL-2.0
+- [sitespeedio/browsertime](https://github.com/sitespeedio/browsertime) — macOS Safari (safaridriver) ile performans metrikleri — **REF**. ⭐653 · Apache-2.0
+- [sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io) — `-b safari` ile kapsamlı perf raporu (Lighthouse eklentisi kapalı) — **REF**. ⭐5.060 · MIT
+- [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals) — Safari'de FCP/LCP/INP/TTFB çalışır, CLS yalnızca Chromium — **REF (kısmi)**. ⭐8.725 · Apache-2.0
+- [lycheeverse/lychee](https://github.com/lycheeverse/lychee) — tarayıcısız kırık link tarayıcı — **REF**. ⭐4.214 · Apache-2.0
+- [html-validate/html-validate](https://github.com/html-validate/html-validate) — build çıktısı HTML/a11y lint — **REF**. ⭐20 (GitLab aynası) · MIT
+- GoogleChrome/lighthouse ⭐31.389, harlan-zw/unlighthouse ⭐5.004, pa11y/pa11y ⭐4.615, IBMa/equal-access ⭐790 — **ATLA** (Chrome/Chromium zorunlu → yasak)

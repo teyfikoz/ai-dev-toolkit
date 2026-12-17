@@ -119,3 +119,15 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 - [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) — Three.js için yüksek performanslı particle system kütüphanesi. 3D efektler, duman, ateş, parçacık animasyonları.
 
 - [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) — ★14K+ WebGL sıvı simülasyonu. İnteraktif arka plan efekti. Artifact landing page için görsel etki.
+
+## 17 Aralık 2026 — AeroTrain/TMS + motion + audit taraması
+
+- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — Resmî GSAP agent skill'leri (8 adet: core/timeline/scrolltrigger/plugins/react/frameworks/utils/performance) — **KUR** (~/.claude/skills/gsap-*; yalnızca SKILL.md, hook/telemetri yok). ⭐20.076 · MIT
+- [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) — 13 three.js skill (fundamentals, shaders, postprocessing, r3f, asset-pipeline) — **KUR** (yalnızca SKILL.md; tek dış komut yerel gltf-transform). ⭐5.365 · MIT
+- [yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills) — skillry.dev'in açık reposu: 24 CreatorMotion + 30 LaunchMotion GSAP B-roll sahnesi — **REF** (yerel Node script, ücretsiz; tek tek seçilerek kurulabilir). Deck/OG/video skill'leri **ATLA**: SKILLRY_API_KEY ücretli API + FAL; `.mcp.json` sabitlenmemiş MCP ekliyor; *-style-og marka taklidi. ⭐7 · MIT
+- skillry.dev/motion-skill — 505 motion shot; 20'si ücretsiz deneme, tam koleksiyon Skillry Pro (ücretli) — **REF** (yalnızca ücretsizler). Ticari
+- [FluxonLab/Skillry](https://github.com/FluxonLab/Skillry) — isim benzeri, skillry.dev ile ilgisiz — **ATLA** (lisans belirsiz). ⭐14 · Other
+- [magicuidesign/mcp](https://github.com/magicuidesign/mcp) — Magic UI resmî MCP (yalnızca magicui.design registry okur) — **REF** (MCP kurulmadı: `@latest` sabitlenmemiş; bileşenler `npx shadcn add` ile alınabilir). ⭐236 · MIT
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — kurulu kopya 8db3633, upstream'den 58 commit geride — **REF: güncelle** (`git -C ~/.claude/skills/ui-ux-pro-max pull --ff-only`). ⭐164.940 · MIT
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — kurulu v4.13.16 = upstream — **güncel**. ⭐127.709 · Apache-2.0
+- Doğrulandı (yeniden eklenmedi): heygen-com/hyperframes ⭐109.558 Apache-2.0 · LottieFiles/motion-design-skill ⭐4.672 MIT · DavidHDev/react-bits ⭐54.440 MIT+Commons Clause · magicuidesign/magicui ⭐24.280 MIT · 21st-dev/magic-mcp ⭐7.099 ISC · greensock/GSAP ⭐32.446 GSAP Standard (ücretsiz)
