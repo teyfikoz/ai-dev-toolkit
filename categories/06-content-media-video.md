@@ -793,3 +793,15 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | Repo | Ne işe yarar | Karar | Not |
 |---|---|---|---|
 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | ⭐24.5K · MIT · v0.6.0 (son commit 16 Ara 2026). Claude Code/Codex plugin: `/brag` projeyi/kodu okuyup 15–25 sn lansman videosu (plan + storyboard + HyperFrames render + poster + share copy) üretir; `/brag-slim` HyperFrames'siz, model her şeyi ffmpeg + headless tarayıcıyla kendisi kurar (Opus 5.5/Fable'da otomatik seçilir); `--voice` Kokoro anlatım (yalnız tam /brag). `--format vertical` = 1080×1920 yerleşik, Reels/Shorts güvenli bölge kuralı var | **KULLAN (kullanıcı kurar)** | Hook/telemetri/API key yok; plugin yalnız Markdown skill + müzik/SFX. Ağ: `npx hyperframes` (Apache-2.0, PostHog telemetrisi → `HYPERFRAMES_NO_TELEMETRY=1`/`DO_NOT_TRACK=1`). Müzik Sascha Ende CC BY 4.0 → atıf zorunlu; SFX Kenney CC0. Stok görüntü yok. Skill: `~/.claude/skills/brag-launch-video/` |
+
+## 2026-12-18 — Yerel ücretsiz üretim yığını (Apple Silicon, doğrulandı)
+
+| Repo | Ne işe yarar | Karar | Not |
+|---|---|---|---|
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) + [FastVideo FastWan2.2-TI2V-5B](https://huggingface.co/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers) | ⭐20K · Apache-2.0. Metin/görselden video. MLX dönüşümü `lBroth/FastWan2.2-TI2V-5B-MLX` | **KULLAN** | M4 Max 36GB: 40 adım ≈90 dk/plan (pratik değil); DMD 3 adım ≈10–15 dk/plan, LTX'ten belirgin daha dinamik. mlx-video'ya `FlowDMDScheduler` eklendi; son ~0.7 s çöküyor → fazla kare üret, kes |
+| [Blaizzy/mlx-video](https://github.com/Blaizzy/mlx-video) | ⭐343 · MIT. LTX-2 + Wan2.1/2.2 MLX çıkarımı | **KULLAN** | Kurulu sürüm: `mlx-video-with-audio` 0.1.37 (generate_wan dahil) |
+| [mflux-community/mflux](https://github.com/mflux-community/mflux) | ⭐2.7K · MIT. MLX görsel modelleri (Z-Image-Turbo, FLUX.2, Qwen-Image…) | **KULLAN** | Wan TI2V için ilk kare kontrolü; `mflux-generate-z-image-turbo --steps 8 -q 8` |
+| [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | ⭐8.4K · MIT. MLX TTS/STT (Kokoro, Chatterbox, Qwen3-TTS, Dia…) | **KULLAN** | Türkçe: `mlx-community/chatterbox-fp16 --lang_code tr` (multilingual-v3'te varsayılan ses yok) |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | ⭐16K · MIT. Yerel müzik üretimi | İZLE | v1 3.5B önbellekte; 1.5'e yükseltme adayı |
+| [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | ⭐2.4K · MIT. Video→senkron ses efekti | İZLE | MPS desteği doğrulanmadı |
+| [Tencent-Hunyuan/HunyuanVideo-Foley](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) | ⭐1.1K. Video→Foley | ATLA | Lisans "other", ağır |
