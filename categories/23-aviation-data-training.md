@@ -58,3 +58,6 @@
 - [sakharamg/AviationQA](https://huggingface.co/datasets/sakharamg/AviationQA) — havacılık S-C; teori sınavı demo havuzu — **REF** (atıf zorunlu). 279 indirme · CC-BY-4.0
 - [himaxym/aviation-safety-occurrences](https://huggingface.co/datasets/himaxym/aviation-safety-occurrences) — emniyet olayları — **REF**. 463 indirme · CC-BY-4.0
 - Lookupjet ADS-B görüntü seti — **ATLA** (CC-BY-NC). claritystorm/ntsb-aviation-accidents, referencesource/flight-training-hour-minimums — **ATLA** (lisans "other", belirsiz)
+
+## 18 Aralık 2026 — Uçak tip kodu kaynağı (AeroTrain)
+- [FAA Order JO 7360.1K Aircraft Type Designators](https://www.faa.gov/regulations_policies/orders_notices/) — 2.637 ICAO tip kodu (üretici, model, motor, WTC); ABD hükümeti belgesi, kamu malı — **KUR** (PDF → `pdftotext -layout` → `apps/aerotrain/scripts/import-faa-type-designators.mjs`, how2takeoff repo). ICAO Doc 8643 çevrimiçi DB'si lisans/kullanım şartları nedeniyle **ATLA**.
