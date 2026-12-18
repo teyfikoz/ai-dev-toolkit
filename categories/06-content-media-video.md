@@ -787,3 +787,9 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | Asana | OpenProject | [opf/openproject](https://github.com/opf/openproject) | 18.4K | GPL-3.0 | aktif |
 | Wispr Flow | OpenWhispr | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 13.6K | MIT | aktif |
 | Higgsfield / ElevenLabs / SEMrush | OpenGenAI / VoiceStudio / OpenSEO | bkz. `~/Desktop/OCC/OSS_ALTERNATIVES.md` | — | — | önceki kayıt |
+
+## 2026-12-18 — brag (lansman videosu skill/plugin) incelemesi
+
+| Repo | Ne işe yarar | Karar | Not |
+|---|---|---|---|
+| [latent-spaces/brag](https://github.com/latent-spaces/brag) | ⭐24.5K · MIT · v0.6.0 (son commit 16 Ara 2026). Claude Code/Codex plugin: `/brag` projeyi/kodu okuyup 15–25 sn lansman videosu (plan + storyboard + HyperFrames render + poster + share copy) üretir; `/brag-slim` HyperFrames'siz, model her şeyi ffmpeg + headless tarayıcıyla kendisi kurar (Opus 5.5/Fable'da otomatik seçilir); `--voice` Kokoro anlatım (yalnız tam /brag). `--format vertical` = 1080×1920 yerleşik, Reels/Shorts güvenli bölge kuralı var | **KULLAN (kullanıcı kurar)** | Hook/telemetri/API key yok; plugin yalnız Markdown skill + müzik/SFX. Ağ: `npx hyperframes` (Apache-2.0, PostHog telemetrisi → `HYPERFRAMES_NO_TELEMETRY=1`/`DO_NOT_TRACK=1`). Müzik Sascha Ende CC BY 4.0 → atıf zorunlu; SFX Kenney CC0. Stok görüntü yok. Skill: `~/.claude/skills/brag-launch-video/` |
