@@ -805,3 +805,18 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | ⭐16K · MIT. Yerel müzik üretimi | İZLE | v1 3.5B önbellekte; 1.5'e yükseltme adayı |
 | [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | ⭐2.4K · MIT. Video→senkron ses efekti | İZLE | MPS desteği doğrulanmadı |
 | [Tencent-Hunyuan/HunyuanVideo-Foley](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) | ⭐1.1K. Video→Foley | ATLA | Lisans "other", ağır |
+
+## 18 Aralık 2026 — Kullanıcı listesi: kodla video + ses efekti (klonlandı, denendi)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 132 hazır Three.js/Canvas video stili; 9:16 ve 16:9 MP4, metin taşma denetimi, edge-tts | **KUR** | 3.6K | MIT | WebKit yamasıyla çalıştı: 24 sn 1080×1920 video ≈51 sn'de (M4 Max), model indirmesi yok. Upstream SKILL.md ajana sponsor (Renoise/OpenSpeaker) önertiyor → bu bölümler ve ücretli TTS betiği çıkarıldı. 15 stil `ctx.filter` kullanıyor, WebKit desteklemiyor. Şablonu olduğu gibi yayınlama |
+| [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) | 320 ses efekti (WAV 48 kHz) + her ses için senkron noktası, seviye, kullanım verisi | **KUR** | 590 | CC0-1.0 | Salt veri, betik yok. `sync.at` ile kareye oturtma ve konuşma altında kısma ffmpeg ile denendi. Oyun/uygulama sesi olarak da kullanılabilir |
+| [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | RGBA katmanlardan 60 fps 2.5D paralaks video (6 kamera hareketi) | **KUR (yalnız render betiği)** | 1.4K | MIT | Katman ayırma Nano Banana 3/Antigravity ister; render kısmı tamamen yerel (OpenCV+ffmpeg). PIL ile çizilen 4 katmanla denendi: 6 sn 1080×1920@60 ≈31 sn (4 işçi) |
+| [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | 662 video skill'inin Çince dizini + referans video çözümleme betiği | **KUR (yalnız `reverse_video_probe.py`)** | 1.1K | MIT | Betik yalnız ffmpeg kullanır: çekim bölme, storyboard, ses ölçümü; denendi. Dizin kısmı başka bir awesome listesinin kopyası → REF |
+| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | LTX v0.9.x video modeli | **ATLA** | 11.8K | Apache-2.0 | README: geliştirme bitti, yerini LTX-2 deposu aldı |
+| [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack) | Uzun video için kare bağlamı sıkıştıran I2V | **ATLA** | 17.5K | Apache-2.0 | CUDA odaklı; son commit Eki 2025 |
+| [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) | Çok modelli üretim arayüzü (Wan, LTX, Hunyuan…) | **ATLA** | 13.3K | WanGP Community License 2.0 (özel) | NVIDIA odaklı; özel lisans. Mac'te MLX yığını zaten var |
+| [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | Açık T2V eğitim/çıkarım projesi | **ATLA** | 12.2K | MIT | Eğitim ölçeğinde CUDA/NPU işi |
+| [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) | SDXL/SVD referans kodu | **ATLA** | 27.4K | MIT | Son commit Ara 2025; daha yeni yerel modeller kullanılıyor |
+| [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | ComfyUI için Wan düğümleri | **REF** | 6.9K | Apache-2.0 | ComfyUI + CUDA kurulumunda değerli; MLX yolunda gereksiz |

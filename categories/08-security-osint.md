@@ -210,3 +210,9 @@ AI ajan altyapıları için saldırı güvenlik framework'ü. MCP, A2A, gateway 
 | [google/mantis](https://github.com/google/mantis) | ★★★ AI güvenlik tarayıcısı — 20+ dil, threat modeling, CVE analizi, otomatik patch önerisi |
 | [Infisical/infisical](https://github.com/Infisical/infisical) | ★★★ OSS secret management — Agent Vault (AI için güvenli credential), dynamic secret rotation |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome MCP — network izleme, güvenlik başlık analizi, CSP kontrol |
+
+## 18 Aralık 2026 — Kullanıcı listesi: ajan güvenlik tarayıcısı
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | MCP sunucusu ve skill'lerde prompt injection / zararlı içerik taraması | **ATLA** | 3.4K | Apache-2.0 | Yerel analiz kipi yok: `scan` için Snyk hesabı + `SNYK_TOKEN` gerekir; ajan uygulama bilgileri, MCP yapılandırma ve imzaları, araç adları/açıklamaları ve **skill dosya içerikleri** Snyk API'sine gider (gizli değerler önce maskelenir). `inspect` analiz istemez ama yalnız listeler ve MCP sunucularına bağlanır. Çalıştırılmadı |

@@ -150,3 +150,27 @@ Kaynak: sosyal medya listeleri + GitHub/HF API ile doğrulama. Karar: **KUR** = 
 - [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) — offline ASR/KWS (WASM + Unity/Android). **KUR (sonraki adım)** · Apache-2.0
 - Lisans tuzakları: Piper `tr_TR-dfki` **CC BY-NC-SA** (ticari değil), Z-Anatomy iç kulak **NC**, ESC-50 **NC**, DEMAND BY-SA, Sonniss AI-eğitim yasağı.
 - HELIX (Luna Wolf Studios) — kapalı kaynak Quest işitme oyunu (DIN, lokalizasyon); rakip/benchmark.
+
+## 18 Aralık 2026 — Kullanıcı listesi: 3B stüdyo ve oyun stüdyosu repoları
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) | Tam özellikli web oyun/render motoru, WebXR | **REF** | 26.7K | Apache-2.0 | WebXR'de three.js'e en ciddi alternatif |
+| [aframevr/aframe](https://github.com/aframevr/aframe) | HTML ile WebXR sahnesi | **REF** | 17.7K | MIT | Hızlı VR prototipi için |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | WebGPU/WebGL2 oyun motoru | **REF** | 17.5K | MIT | Gaussian splat desteği güçlü |
+| [playcanvas/supersplat](https://github.com/playcanvas/supersplat) | Tarayıcıda Gaussian splat düzenleyici | **REF** | 10.8K | MIT | Kurulum gerektirmez; splat temizleme/kırpma gerektiğinde kullan |
+| [graphdeco-inria/gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting) | 3DGS'in özgün uygulaması | **ATLA** | 24.7K | Inria/MPII özel lisansı | CUDA + ticari olmayan özel lisans |
+| [nerfstudio-project/gsplat](https://github.com/nerfstudio-project/gsplat) | Apache lisanslı 3DGS rasterleştirici | **ATLA** | 6.1K | Apache-2.0 | CUDA gerekli; lisansı temiz olduğu için bulutta tercih edilir |
+| [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects) | Tek görselden 3B nesne | **REF** | 7.9K | SAM License (özel) | Özel lisans, NVIDIA GPU hedefli; Mac'te denenmedi |
+| [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | Tek görselden hızlı mesh | **REF** | 7.7K | MIT | MIT; kalite yeni modellerin gerisinde |
+| [MrForExample/ComfyUI-3D-Pack](https://github.com/MrForExample/ComfyUI-3D-Pack) | ComfyUI 3B düğümleri | **ATLA** | 4.0K | MIT | CUDA derlemeleri; son commit Ara 2025 |
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) | Rust ECS oyun motoru | **ATLA** | 50.6K | Apache-2.0 | Motor uyumsuz (Unity/three.js kullanılıyor) |
+| [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Piksel karakter sprite skill'i + CC0 mankenler | **REF** | 1.2K | ikili: varlıklar CC0, kod ayrı | Üretim Nano Banana 3 ister; CC0 manken sayfaları tek başına kullanılabilir |
+| [xikhar/terrabanana](https://github.com/xikhar/terrabanana) | Boyanan plandan 3B arazi | **ATLA** | 198 | YOK | Ücretli fal anahtarı; lisans yok |
+| [mapeditor/tiled](https://github.com/mapeditor/tiled) | 2B karo harita düzenleyici | **REF** | 13.2K | GPL (uygulama) | 2B oyun gerekirse standart araç |
+| [deepnight/ldtk](https://github.com/deepnight/ldtk) | Modern 2B seviye düzenleyici | **REF** | 5.2K | MIT | Tiled'a göre daha sade |
+| [chr15m/jsfxr](https://github.com/chr15m/jsfxr) | 8-bit ses efekti üretici (JS) | **REF** | 510 | Unlicense | Retro sesler için; genel efektlerde sfx-kit daha iyi |
+| [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) | AI oyun geliştirme araçları listesi | **REF** | 1.4K | MIT | Dizin |
+| [ellisonleao/magictools](https://github.com/ellisonleao/magictools) | Oyun geliştirme kaynakları listesi | **REF** | 18.1K | MIT | Dizin |
+| [devanshutak25/3d-resources](https://github.com/devanshutak25/3d-resources) | 4.800+ 3B/VFX/oyun kaynağı, aranabilir | **REF** | 1.1K | CC0-1.0 | Dizin CC0; listelenen varlıkların lisansı ayrıca kontrol edilmeli |
+| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | Özgür yazılım/varlık listesi | **REF** | 3.3K | CC-BY-SA-4.0 | Ticari kullanıma uygun varlık ararken iyi başlangıç |

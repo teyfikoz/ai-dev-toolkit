@@ -131,3 +131,18 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — kurulu kopya 8db3633, upstream'den 58 commit geride — **REF: güncelle** (`git -C ~/.claude/skills/ui-ux-pro-max pull --ff-only`). ⭐164.940 · MIT
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — kurulu v4.13.16 = upstream — **güncel**. ⭐127.709 · Apache-2.0
 - Doğrulandı (yeniden eklenmedi): heygen-com/hyperframes ⭐109.558 Apache-2.0 · LottieFiles/motion-design-skill ⭐4.672 MIT · DavidHDev/react-bits ⭐54.440 MIT+Commons Clause · magicuidesign/magicui ⭐24.280 MIT · 21st-dev/magic-mcp ⭐7.099 ISC · greensock/GSAP ⭐32.446 GSAP Standard (ücretsiz)
+
+## 18 Aralık 2026 — Kullanıcı listesi: kodla animasyon kütüphaneleri
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [pmndrs/drei](https://github.com/pmndrs/drei) | react-three-fiber yardımcıları (kamera, ortam, metin) | **REF** | 10.3K | MIT | R3F projesinde ilk eklenecek paket |
+| [konvajs/konva](https://github.com/konvajs/konva) | 2B canvas sahne grafiği, sürükle-bırak, dönüşüm | **REF** | 15.4K | MIT | Editör/tuval arayüzü gerekirse ilk aday |
+| [jonobr1/two.js](https://github.com/jonobr1/two.js) | SVG/Canvas/WebGL'e çizen 2B API | **REF** | 9.1K | MIT | Motion graphics için hafif seçenek |
+| [franciscop/ola](https://github.com/franciscop/ola) | Sayı interpolasyonu için küçük kütüphane | **REF** | 2.2K | MIT | Motorların kendi easing'i varken ek değeri az |
+| [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | TypeScript tween motoru | **REF** | 1.9K | MIT | GSAP/anime.js ile örtüşür |
+| [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) | Eski tween kütüphanesi | **ATLA** | 3.8K | MIT | Son commit Ara 2023 |
+| [lume/lume](https://github.com/lume/lume) | HTML etiketleriyle WebGL 3B | **REF** | 1.9K | MIT | Küçük topluluk; three.js/R3F yeterli |
+| [mattdesl/gifenc](https://github.com/mattdesl/gifenc) | Hızlı tarayıcı içi GIF kodlayıcı | **REF** | 639 | MIT | Son commit Eyl 2024; küçük ve bitmiş bir kütüphane. ffmpeg çoğu işi görür |
+| [ThariqS/html-effectiveness](https://github.com/ThariqS/html-effectiveness) | Tek dosyalık HTML çıktı örnekleri (rapor, plan, editör) | **REF** | 745 | Apache-2.0 | 20 örnek; bakım yapılmıyor. Rapor/panel biçimi için iyi ilham |
+| [nroadley/Creating-Oneshot-Hero-Landing-Pages](https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages) | Video kaydırmalı hero sayfası skill'i | **ATLA** | 145 | MIT | Omni video üretimi için Gemini API anahtarı ister |

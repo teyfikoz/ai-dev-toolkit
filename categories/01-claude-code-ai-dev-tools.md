@@ -475,3 +475,22 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | 16.1K | Apache-2.0 | 15 Ara | **KUR** skill + `npm i -g @playwright/cli@0.1.26` | Chrome yasak → `--browser webkit` ile kullan |
 | [delphi-ai/animate-skill](https://github.com/delphi-ai/animate-skill) | 209 | **YOK** | Oca 2026 | **ATLA** | Lisans dosyası yok (yeniden kullanım hakkı yok); aynı kaynak (Emil Kowalski) `emil-design-eng` zaten kurulu |
 | [garrytan/gstack](https://github.com/garrytan/gstack) ETHOS.md | 144.6K | MIT | 17 Ara | **REF** | "Boil the Ocean" ilkesi hafızaya ve CLAUDE.md/GEMINI.md'ye işlendi |
+
+## 18 Aralık 2026 — Kullanıcı listesi: Codex/Claude ajan araçları
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [openai/plugins](https://github.com/openai/plugins) | Codex eklentileri; `data-analytics` (15 skill) ve `build-web-apps/frontend-app-builder` dahil | **REF** | 11.9K | depo geneli lisans yok | `frontend-app-builder` Codex Image Gen'e bağlı; veri skill'leri kurulu olanlarla örtüşüyor |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI örnekleri. İncelenen: `examples/codex/using_goals_in_codex.ipynb`, `Build_iterative_repair_loops_with_Codex.ipynb` | **REF** | 78.5K | MIT | Yöntem: ölçülebilir hedef + kanıt + kapsam + durma koşulu; üret→doğrula→onar döngüsü. Onarım defteri `OPENAI_API_KEY` (ücretli) ister |
+| [openai/codex-action](https://github.com/openai/codex-action) | Codex için GitHub Action | **ATLA** | 1.3K | Apache-2.0 | API anahtarı (ücretli) ister |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | AGENTS.md biçim standardı | **REF** | 26.1K | MIT | Zaten kullanılan biçim |
+| [steipete/agent-scripts](https://github.com/steipete/agent-scripts) | Kişisel ajan kuralları ve skill'leri | **REF** | 7.7K | MIT | Sahibinin makinesine özel; tek tek fikir alınabilir (skill doğrulama betiği) |
+| [openclaw/agent-skills](https://github.com/openclaw/agent-skills) | OpenClaw ortak skill'leri (`autoreview`, `behavior-validator`) | **REF** | 1.1K | MIT | `behavior-validator`: kaynağı görmeden davranış sınama fikri iyi; inceleme skill'leri zaten kurulu |
+| [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template) | Codex için kişisel bağlam deposu şablonu | **ATLA** | 584 | YOK | Lisans yok; mevcut bellek düzeniyle aynı iş |
+| [gemini-cli-extensions/ralph](https://github.com/gemini-cli-extensions/ralph) | Gemini CLI için Ralph döngüsü | **ATLA** | 338 | Apache-2.0 | Çıkışı kesen `AfterAgent` hook'u; son commit Şub 2026 |
+| [rominirani/antigravity-skills](https://github.com/rominirani/antigravity-skills) | Antigravity skill öğretici örnekleri | **REF** | 648 | YOK | Eğitim amaçlı, lisans yok |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust masaüstü kontrolü + MCP | **ATLA** | 3.1K | Apache-2.0 | Kod temiz (telemetri yok beyanı, SHA256 doğrulamalı kurulum), ama Ekran Kaydı + Erişilebilirlik izniyle tüm masaüstünü modele açar; macOS ikilisi için Gatekeeper karantinası elle kaldırılıyor. Mevcut Safari/cihaz araçları yeterli |
+
+- [openai/codex `sdk/typescript`](https://github.com/openai/codex/tree/main/sdk/typescript) — `codex` CLI'ını saran TypeScript SDK (thread, akış, devam ettirme) — **REF**: betikten Codex sürmek gerekirse; şimdilik `codex-delegate` yeterli. Apache-2.0
+- [openai/skills](https://github.com/openai/skills) `define-goal`, `figma-create-design-system-rules`, `figma-implement-design` — depo **kullanımdan kaldırıldı**, yerini openai/plugins aldı — **REF**. `define-goal` Codex'in hedef aracına bağlı; Figma skill'lerinin eşdeğeri kurulu.
+- Yöntem notu (GPT-6.3 Astra istem rehberi, X makalesi; içinde repo yok): tekrar eden işi bir normal + bir istisnalı ekran kaydıyla anlat; uzun işte ilerleme dosyası tut ve her "geçti" satırını açılabilir bir kanıta bağla; oturum sonunda kararları içeren devir notu yaz. Makaledeki kıyas puanları doğrulanmadı.

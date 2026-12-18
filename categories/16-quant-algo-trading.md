@@ -217,3 +217,7 @@ with SystemOneAdapterClient(
 - **Ne Yapar:** Hedge fund grade data (point-in-time fundamentals, 1998'den delisted dahil, FRED macro, kripto) + cloud backtesting + 175 strateji kütüphanesi + runner (Alpaca üzerinden 24/7 live). MCP ile Claude/ChatGPT/Gemini/Cursor'a bağlanıyor.
 - **Fiyat:** $49-$149/ay | **Kullanım:** Astra için backtesting altyapısı — BTC 15m sinyal validasyonu + out-of-sample split. Survivorship bias ve look-ahead bias düzeltilmiş veri.
 - **Astra Önerisi:** QuantGPT Pro MCP bağlantısı ile Gate 2 backtestleri burada çalıştırmak → kendi laptop/Hetzner'da hesaplamak yerine cloud compute kullanmak. OKX yerine Alpaca — US stocks/ETF için.
+
+## 18 Aralık 2026 — Kronos yeniden değerlendirme (kod okundu)
+
+- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — OHLCV mumları için temel model (mini 4,1M / small 24,7M / base 102M parametre açık; large kapalı), MPS desteği kodda var — **REF, canlı sinyalde kullanma**. ⭐50.1K · MIT. Son commit Nis 2026, small ağırlıkları Eyl 2025. README'nin kendi uyarısı: örnek hat üretime hazır değil, basit top-K backtest gösterim amaçlı; işlem maliyeti, kayma ve risk nötrleme kullanıcıya kalıyor.
