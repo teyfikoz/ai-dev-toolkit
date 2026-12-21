@@ -159,3 +159,8 @@ Chrome DevTools MCP — 52K★ AI agent Chrome kontrolü. OCC browser otomasyon 
 | 36 | **nanobrowser** | 5,000 | Kendi gerçek tarayıcını kullanan açık kaynak AI web ajanı — kimlik doğrulama gerektiren sitelerde çalışır | [link](https://github.com/nanobrowser/nanobrowser) |
 | 37 | **EasySpider** | 26,000 | Kodsuz görsel web kazıyıcı — web sitelerini sürükle-bırak ile tarar, Chrome uzantısı olarak çalışır | [link](https://github.com/NaiboWang/EasySpider) |
 | 38 | **web-api-mcp** | 800 | Oxylabs Web API için self-hostable MCP sunucusu — LLM ajanlarına gerçek zamanlı web verisi sağlar | [link](https://github.com/oxylabs/web-api-mcp) |
+
+
+### [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · 21 Aralık 2026
+
+Yalıtılmış hedef makinelerde masaüstü, tarayıcı ve terminal iş akışlarını yürüten deneysel ajan ve CLI. AeroTrain sentetik demo testi için aday. OpenShell ajanı sınırlar ancak hedef makine ayrı olmalı. Kişisel oturum ve gerçek müşteri verisi kullanma.

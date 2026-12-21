@@ -174,3 +174,8 @@ Kaynak: sosyal medya listeleri + GitHub/HF API ile doğrulama. Karar: **KUR** = 
 | [ellisonleao/magictools](https://github.com/ellisonleao/magictools) | Oyun geliştirme kaynakları listesi | **REF** | 18.1K | MIT | Dizin |
 | [devanshutak25/3d-resources](https://github.com/devanshutak25/3d-resources) | 4.800+ 3B/VFX/oyun kaynağı, aranabilir | **REF** | 1.1K | CC0-1.0 | Dizin CC0; listelenen varlıkların lisansı ayrıca kontrol edilmeli |
 | [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | Özgür yazılım/varlık listesi | **REF** | 3.3K | CC-BY-SA-4.0 | Ticari kullanıma uygun varlık ararken iyi başlangıç |
+
+
+### [google/GNM](https://github.com/google/GNM) · 21 Aralık 2026
+
+Parametrik üç boyutlu baş, yüz geometrisi ve ifade modelleri. VR karakterleri için sentetik yüz ve OpenXR görselleştirme denemesi. Cihaz performansı ve model koşulları doğrulanmalı.

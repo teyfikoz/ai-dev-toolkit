@@ -297,3 +297,13 @@ RTX 3090 üzerinde yerelde Jev çalıştırma — açık kaynak Jev alternatifi.
 | [hhyqhh/inno-agent](https://github.com/hhyqhh/inno-agent) | Üç katmanlı bellekli kişisel öğrenme ajanı | **REF** | 1.8K | MIT | Tek kullanıcılık uygulama, arayüz Çince/İngilizce. Öğrenen profili + wiki + oturum belleği ayrımı iyi bir tasarım örneği |
 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Yerel masaüstü AI çalışanı + harness SDK (onay kapıları, kalıcı oturum) | **REF** | 23.9K | MIT | Yeniden değerlendirildi: olgunlaşmış, MIT, dışa telemetri yalnız yapılandırılırsa. Mevcut Claude Code düzeniyle örtüşüyor |
 | [openai/symphony](https://github.com/openai/symphony) | İş panosundan otonom uygulama koşuları | **REF** | 28.5K | Apache-2.0 | Kendi uyarısı: güvenilir ortam için mühendislik önizlemesi; Linear panosu örneği |
+
+
+### [ECNU-ICALK/AutoSkill](https://github.com/ECNU-ICALK/AutoSkill) · 21 Aralık 2026
+
+Çalışma geçmişinden düzenlenebilir ajan becerileri türetir. Kimliksiz test sonuçlarından yerel kalite kontrol yönergeleri çıkar. Özel konuşmaları ve sırları aktarma.
+
+
+### [google-research/harness2](https://github.com/google-research/harness2) · 21 Aralık 2026
+
+Ajanın komut, araç ve beceri düzenini ölçümlü denemelerle iyileştiren araştırma projesi. Aynı sentetik görevi iki sürümde karşılaştır. Yayın eşiklerini ve yetki kurallarını sabit tut.
