@@ -875,3 +875,11 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 |---|---|---|---|---|---|
 | [KinGao294/awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos) | Claude Opus 5.6 ile üretilmiş viral videolar ve prompt/yeniden üretim tariflerinden oluşan kürasyon listesi. | **REF** | 119 | MIT | MIT · aktif (2026-12); kodla video prompt referansı |
 | [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | Sohbet tabanlı, ajan odaklı açık kaynak hareket (motion) tasarımı ve animasyon katmanı. | **REF** | 1,213 | Apache-2.0 | Apache-2.0 · aktif (2026-12) |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [Yusuke710/manim-skill](https://github.com/Yusuke710/manim-skill) | Manim ile matematik ve bilim animasyonu yazdıran skill | **REF** | 252 | MIT | Manim kurulu; mevcut kodla video becerileriyle örtüşüyor |
+| [elevenlabs/skills](https://github.com/elevenlabs/skills) | ElevenLabs ses ürünleri için skill koleksiyonu | **ATLA** | 654 | MIT | Ücretli servis; sıfır bütçe kuralına aykırı |
+| [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Tek fotoğraftan portre canlandırma | **ATLA** | 19,896 | MIT + InsightFace (ticari olmayan) | InsightFace modelleri ticari kullanıma kapalı; Apple Silicon üzerinde RTX 4090'dan yaklaşık 20 kat yavaş; gerçek kişi yüzü riskli |

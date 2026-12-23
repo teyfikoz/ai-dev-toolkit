@@ -149,3 +149,10 @@ Finansal veri MCP server — hisse, gelir, bilanço. StockPulse + TSA FundPilot 
 | [plotly/plotly.js](https://github.com/plotly/plotly.js) | Plotly ve Dash'in arkasındaki 2D/3D bilimsel ve istatistiksel grafik (volatilite yüzeyi vb.) JS kütüphanesi. | **REF** | 18.4K | MIT | MIT · aktif (2026-12); 3D yüzey ve istatistiksel grafikler için |
 | [leeoniya/uPlot](https://github.com/leeoniya/uPlot) | Zaman serisi, OHLC, çubuk ve tick verileri için son derece küçük ve hızlı Canvas grafik kütüphanesi. | **REF** | 10.8K | MIT | MIT · aktif (2026-12); yüksek frekanslı veri çizimi için ideal |
 | [vasturiano/3d-force-graph](https://github.com/vasturiano/3d-force-graph) | Three.js/WebGL tabanlı, cüzdan ve ilişki ağlarını 3D gösteren kuvvet yönlendirmeli grafik bileşeni. | **REF** | 6,710 | MIT | MIT · aktif (2026-12); ağ ve grafik görselleştirmeleri için |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [anthropics/financial-services](https://github.com/anthropics/financial-services) | Finans analizi, değerleme ve sunum için Anthropic skill ve ajanları | **REF** | 42,194 | Apache-2.0 | Eski adı financial-services-plugins. pitch-agent ve meeting-prep-agent kurulu |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | Analist ve ajanlar için açık finans verisi platformu | **REF** | 76,874 | Apache-2.0 | OpenBB-finance/OpenBB kaydının yeni adresi |

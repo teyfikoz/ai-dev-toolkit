@@ -314,3 +314,10 @@ Ajanın komut, araç ve beceri düzenini ölçümlü denemelerle iyileştiren ar
 |---|---|---|---|---|---|
 | [pydantic/monty](https://github.com/pydantic/monty) | Rust ile yazılmış güvenli Python yorumlayıcısı; ajanın yazdığı kodu dosya ve ağ erişimi olmadan çalıştırır | **KUR** | 9.7K | MIT | `pydantic-monty` 1.7.0, macOS arm64. Süre sınırının adı `max_feed_duration_secs`; `max_duration_secs` hata verir. Üçüncü taraf paket çalıştırmaz |
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Kod ajanı skill'leri | **REF** | 21K | MIT | İhtiyaç doğunca seçerek |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [aws/neptune-memory](https://github.com/aws/neptune-memory) | Ajanlar için Amazon Neptune üzerinde grafik tabanlı bellek | **ATLA** | 164 | Apache-2.0 | Çalıştığı sürece AWS ücreti yazar; veri bulutta durur. Nexus yerel bellek kullanıyor |
+| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | Ajanın arayüz tarif ettiği, uygulamanın kendi bileşenleriyle çizdiği açık protokol | **REF** | 20,188 | Apache-2.0 | TechSync ajanları için en güçlü aday: React çizicisi var, ajan kod çalıştıramıyor |

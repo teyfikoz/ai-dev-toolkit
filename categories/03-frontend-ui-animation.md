@@ -158,3 +158,9 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 | [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) | Yalnızca CSS kurallarıyla üretken desenler ve görsel sanat oluşturmayı sağlayan web bileşeni. | **REF** | 6,143 | MPL-2.0 | MPL-2.0 · aktif (2026-12) |
 | [pqoqubbw/icons](https://github.com/pqoqubbw/icons) | Motion ve Lucide tabanlı, kopyala-yapıştır kullanıma hazır etkileşimli animasyonlu ikon koleksiyonu. | **REF** | 8,412 | MIT | MIT · aktif (2026-12); React/shadcn uyumlu |
 | [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) | Microsoft'un 3D, düz ve tek renkli SVG/PNG biçimlerinde açık kaynak modern emoji koleksiyonu. | **REF** | 10.3K | MIT | MIT · 2026-08; UI ve medya içeriklerinde güvenli varlık kütüphanesi |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [motiondivision/motion-vue](https://github.com/motiondivision/motion-vue) | Motion animasyon kütüphanesinin Vue sürümü | **ATLA** | 2,240 | MIT | Portföyde Vue projesi yok |

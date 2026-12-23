@@ -198,3 +198,9 @@ Parametrik üç boyutlu baş, yüz geometrisi ve ifade modelleri. VR karakterler
 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Öğrenme konularını etkileşimli tarayıcı oyunlarına dönüştüren ajan-odaklı oyun platformu (HKU). | **REF** | 9,142 | MIT | MIT · aktif (2026-12); eğitici oyun ve etkileşimli demo fikirleri için |
 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Cursor, Claude Code ve Codex için MCP destekli 94 uzman Blender 3D üretim skill'i. | **REF** | 9,219 | MIT | MIT · aktif (2026-12); yerelde EL4CTEO/blender-skills kurulu, karşılaştırma için REF |
 | [NotHGM/save-garage](https://github.com/NotHGM/save-garage) | GTA VI hikâye modu için açık kaynak kayıt (save) dosyası düzenleyici (PS5 vb.). | **ATLA** | 949 | GPL-3.0 | ATLA — GTA VI kayıt editörü, portföy kapsamı dışı (GPL-3.0) |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [rive-app/rive-runtime](https://github.com/rive-app/rive-runtime) | Rive etkileşimli 2D/3D animasyonlarını çalıştıran C++ çekirdeği | **REF** | 1,298 | MIT | Mobil arayüz animasyonu gerekirse hazır paketleri kullan, çekirdeği değil |

@@ -505,3 +505,9 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Süreç ve projeleri yorumlanabilir klasör/adım hiyerarşili ICM ajan çalışma alanına dönüştüren skill. | **REF** | 14.9K | MIT | MIT · 2026-10; klasör tabanlı ajan mimarisi referansı |
 | [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | Skill dosyalarını değerlendirme→iyileştirme→test→tut/geri al döngüsüyle evrimleştiren otonom optimizasyon sistemi. | **REF** | 7,430 | MIT | MIT · aktif (2026-12); skill değerlendirme döngüsü referansı (kurulmadı) |
 | [obra/superpowers](https://github.com/obra/superpowers) | TDD, sistematik hata ayıklama, beyin fırtınası ve alt ajan inceleme disiplinlerini içeren ajan skill çatısı. | **REF** | 342.8K | MIT | MIT · aktif (2026-12); güçlü mühendislik metodolojisi referansı |
+
+## 23 Aralık 2026 — kullanıcının gönderdiği liste (eksik kalanlar)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | YouTube kancası, başlık, bölüm ve izleyici kaybı için 11 skill ve küçük Python araçları | **KUR** | 11,207 | MIT | yt-* olarak kuruldu; ağ ve anahtar yok. Yayın kuralı yine youtube-agent |
