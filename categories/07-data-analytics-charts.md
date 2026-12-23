@@ -137,3 +137,15 @@ Finansal veri MCP server — hisse, gelir, bilanço. StockPulse + TSA FundPilot 
 - [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) — keyset pagination için ek kütüphane gerekmez: `(created_at,id) < ($ts,$id)` + bileşik index — **REF (pattern)**. ⭐36.566 · Apache-2.0
 - [kysely-org/kysely](https://github.com/kysely-org/kysely) — **ATLA** (Drizzle varken ikinci katman). ⭐14.437 · MIT
 - [akopytov/sysbench](https://github.com/akopytov/sysbench) **ATLA** (pgbench yeterli, GPL-2.0) · [citusdata/citus](https://github.com/citusdata/citus) **ATLA** (1M kullanıcı tek node'da yeter, AGPL-3.0)
+
+## 23 Aralık 2026 — X paylaşımları ve haftalık öne çıkan skill'ler
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [binance/binance-public-data](https://github.com/binance/binance-public-data) | Binance'in tarihsel spot/vadeli piyasa verilerini (kline, aggTrades, trades) indirme rehberi ve betikleri. | **REF** | 2,660 | YOK | Lisans belirtilmemiş · aktif (2026-12); backtest verisi kaynağı (yalnızca araştırma) |
+| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | TradingView'un HTML5 Canvas tabanlı, hafif ve yüksek performanslı finansal grafik kütüphanesi. | **REF** | 18.5K | Apache-2.0 | Apache-2.0 · aktif (2026-12); mum/alan/çizgi finansal grafikler için standart |
+| [klinecharts/KLineChart](https://github.com/klinecharts/KLineChart) | Sıfır bağımlılıklı, yüksek özelleştirilebilir, teknik indikatör destekli hafif finansal K-line grafik kütüphanesi. | **REF** | 4,443 | Apache-2.0 | Apache-2.0 · aktif (2026-12); özel indikatör ve çizim araçları için |
+| [apache/echarts](https://github.com/apache/echarts) | Apache'nin etkileşimli, ısı haritası ve büyük veri görselleştirme destekli açık kaynak JS grafik kütüphanesi. | **REF** | 68.0K | Apache-2.0 | Apache-2.0 · aktif (2026-12); dashboard ve likidite ısı haritaları için |
+| [plotly/plotly.js](https://github.com/plotly/plotly.js) | Plotly ve Dash'in arkasındaki 2D/3D bilimsel ve istatistiksel grafik (volatilite yüzeyi vb.) JS kütüphanesi. | **REF** | 18.4K | MIT | MIT · aktif (2026-12); 3D yüzey ve istatistiksel grafikler için |
+| [leeoniya/uPlot](https://github.com/leeoniya/uPlot) | Zaman serisi, OHLC, çubuk ve tick verileri için son derece küçük ve hızlı Canvas grafik kütüphanesi. | **REF** | 10.8K | MIT | MIT · aktif (2026-12); yüksek frekanslı veri çizimi için ideal |
+| [vasturiano/3d-force-graph](https://github.com/vasturiano/3d-force-graph) | Three.js/WebGL tabanlı, cüzdan ve ilişki ağlarını 3D gösteren kuvvet yönlendirmeli grafik bileşeni. | **REF** | 6,710 | MIT | MIT · aktif (2026-12); ağ ve grafik görselleştirmeleri için |

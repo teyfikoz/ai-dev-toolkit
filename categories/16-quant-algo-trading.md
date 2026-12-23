@@ -229,3 +229,16 @@ with SystemOneAdapterClient(
 |---|---|---|---|---|---|
 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Olasılıksal ve düzeltilmiş Sharpe, Kelly gibi formüller | **REF** | 4.2K | MIT | Az işlemli bir sonucun şanstan ayırt edilip edilmediğini sınamak için |
 | [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) | Tahmin piyasası ajanı | **REF** | 643 | Apache-2.0 | Yalnız tasarım okuması; gerçek emir yetkisi verilmez |
+
+## 23 Aralık 2026 — X paylaşımları ve haftalık öne çıkan skill'ler
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | Monad blok zincirinde Kuru MON-USDC emir defteri için blok başına karar veren Jev tabanlı piyasa yapıcı bot. | **REF** | 3,183 | MIT | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-10) |
+| [anthropics/financial-services](https://github.com/anthropics/financial-services) | Anthropic'in finansal araştırma, bilanço/değerleme analizi ve MCP bağlayıcıları içeren açık kaynak eklenti paketi. | **REF** | 42.2K | Apache-2.0 | REF — yalnızca araştırma/analiz amaçlı; gerçek emir yetkisi verilmez (Apache-2.0 · 2026-11) |
+| [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) | Finansal piyasalar için Claude Code benzeri araştırma, analiz ve aracı kurum entegrasyonlu AI ajan çatısı. | **REF** | 2,436 | Apache-2.0 | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (Apache-2.0 · 2026-12) |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | Microsoft'un faktör ve trading sinyallerini otomatik türetip sınayan AR-GE otomasyon çatısı. | **REF** | 15.9K | MIT | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-12) |
+| [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | Kraken'ın hesapsız canlı fiyatlı paper-trade ve yerleşik MCP sunuculu terminal CLI aracı. | **REF** | 1,155 | MIT | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-12) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | SEC EDGAR bildirimlerini (10-K, 8-K, XBRL, içeriden alım-satım) Python'da ücretsiz okuma kütüphanesi. | **REF** | 3,015 | MIT | REF — yalnızca araştırma/veri analizi (MIT · 2026-12) |
+| [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | Alpaca'nın hisse, ETF, kripto ve opsiyon işlemleri ile piyasa verisi erişimi sağlayan resmi MCP sunucusu. | **REF** | 1,219 | MIT | REF — yalnızca araştırma/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-11) |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | İstatistiksel doğrulama ve backtest odaklı, Python ile yazılmış gelişmiş kripto trading bot çatısı. | **REF** | 8,941 | MIT | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-12) |

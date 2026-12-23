@@ -494,3 +494,14 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 - [openai/codex `sdk/typescript`](https://github.com/openai/codex/tree/main/sdk/typescript) — `codex` CLI'ını saran TypeScript SDK (thread, akış, devam ettirme) — **REF**: betikten Codex sürmek gerekirse; şimdilik `codex-delegate` yeterli. Apache-2.0
 - [openai/skills](https://github.com/openai/skills) `define-goal`, `figma-create-design-system-rules`, `figma-implement-design` — depo **kullanımdan kaldırıldı**, yerini openai/plugins aldı — **REF**. `define-goal` Codex'in hedef aracına bağlı; Figma skill'lerinin eşdeğeri kurulu.
 - Yöntem notu (GPT-6.3 Astra istem rehberi, X makalesi; içinde repo yok): tekrar eden işi bir normal + bir istisnalı ekran kaydıyla anlat; uzun işte ilerleme dosyası tut ve her "geçti" satırını açılabilir bir kanıta bağla; oturum sonunda kararları içeren devir notu yaz. Makaledeki kıyas puanları doğrulanmadı.
+
+## 23 Aralık 2026 — X paylaşımları ve haftalık öne çıkan skill'ler
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [zanwei/design-dna](https://github.com/zanwei/design-dna) | Referans UI görsellerini veya URL'lerini nicelleştirilmiş Design DNA JSON formatına dönüştüren ajan skill'i. | **REF** | 2,319 | MIT | MIT · 2026-08; UI tasarım token'ı çıkarma ve yeniden üretim için |
+| [51bodila/CLAUDE.md-for-Opus-Sonnet-5.6](https://github.com/51bodila/CLAUDE.md-for-Opus-Sonnet-5.6) | Anthropic'in resmi rehberlerine dayalı Claude Opus 5.6 / Sonnet 5.6 CLAUDE.md şablonu ve 12 hazır skill. | **REF** | 47 | MIT | MIT · aktif (2026-12); yeni kural dosyasını doğrudan kopyalamadan önce içerik/izin denetimi gerekir |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | Web tasarım sistemleri, yerel bilgi erişimi ve görsel/sunum üretimine odaklanan açık kaynak ajan skill koleksiyonu. | **REF** | 17.1K | MIT | MIT · aktif (2026-12); seçerek uyarla, hook/telemetri kontrolü yap |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Süreç ve projeleri yorumlanabilir klasör/adım hiyerarşili ICM ajan çalışma alanına dönüştüren skill. | **REF** | 14.9K | MIT | MIT · 2026-10; klasör tabanlı ajan mimarisi referansı |
+| [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | Skill dosyalarını değerlendirme→iyileştirme→test→tut/geri al döngüsüyle evrimleştiren otonom optimizasyon sistemi. | **REF** | 7,430 | MIT | MIT · aktif (2026-12); skill değerlendirme döngüsü referansı (kurulmadı) |
+| [obra/superpowers](https://github.com/obra/superpowers) | TDD, sistematik hata ayıklama, beyin fırtınası ve alt ajan inceleme disiplinlerini içeren ajan skill çatısı. | **REF** | 342.8K | MIT | MIT · aktif (2026-12); güçlü mühendislik metodolojisi referansı |

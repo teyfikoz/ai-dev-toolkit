@@ -179,3 +179,22 @@ Kaynak: sosyal medya listeleri + GitHub/HF API ile doğrulama. Karar: **KUR** = 
 ### [google/GNM](https://github.com/google/GNM) · 21 Aralık 2026
 
 Parametrik üç boyutlu baş, yüz geometrisi ve ifade modelleri. VR karakterleri için sentetik yüz ve OpenXR görselleştirme denemesi. Cihaz performansı ve model koşulları doğrulanmalı.
+
+## 23 Aralık 2026 — X paylaşımları ve haftalık öne çıkan skill'ler
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Saf Rust ile yazılmış, yerel STEP dışa aktarım ve MCP otomasyonlu açık kaynak parametrik 3D CAD uygulaması. | **REF** | 22.7K | Apache-2.0 | Apache-2.0 · aktif (2026-12); ajan destekli CAD otomasyonu için güçlü aday |
+| [voyager-so/vork](https://github.com/voyager-so/vork) | AI ajanları için Vulkan ve Metal üzerinde Rust ile yazılmış 3D, VFX ve motion graphics motoru. | **REF** | 2,800 | Özel/NOASSERTION | NOASSERTION (lisans dosyası kontrol edilmeli) · aktif (2026-12); Apple Silicon Metal desteği |
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Terminalden betiklenebilir, açık kaynaklı çok platformlu parametrik 3D CAD ve mühendislik çalışma tezgâhı. | **REF** | 36.9K | LGPL-2.1 | LGPL-2.1 · aktif (2026-12); endüstriyel/mekanik CAD standardı |
+| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | OpenCASCADE (OCCT) tabanlı, kod öncelikli Python parametrik CAD betikleme çatısı. | **REF** | 6,396 | Özel/NOASSERTION | NOASSERTION (Apache-2.0/LGPL bileşenleri kontrol edilmeli) · aktif (2026-12) |
+| [build123d/build123d](https://github.com/build123d/build123d) | Kesin STEP montajları ve parametrik mekanik parçalar yazmak için Python CAD programlama kütüphanesi. | **REF** | 4,260 | Apache-2.0 | Apache-2.0 · aktif (2026-12); kodla CAD için modern seçenek |
+| [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | Robotik ve embodied AI için GPU tabanlı çoklu fizik (katı cisim, akışkan) simülasyon platformu. | **REF** | 30.5K | Apache-2.0 | Apache-2.0 · aktif (2026-12); eski adres Genesis-Embodied-AI/Genesis yönlendirmesi |
+| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | Google DeepMind'ın temas ağırlıklı çok eklemli genel amaçlı fizik simülatörü. | **REF** | 19.2K | Apache-2.0 | Apache-2.0 · aktif (2026-12); robotik ve mekanik doğrulama standardı |
+| [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 3D yazıcılar (Bambu, Prusa, Voron, Creality vb.) için açık kaynak G-code ve 3MF dilimleyici. | **REF** | 17.0K | AGPL-3.0 | AGPL-3.0 · aktif (2026-12); CLI/headless dilimleme destekli |
+| [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush) | WebGPU ve Burn ile CUDA gerektirmeden macOS/Apple Silicon dahil çalışan 3D Gaussian Splatting motoru. | **REF** | 5,596 | Apache-2.0 | Apache-2.0 · aktif (2026-12); MacBook'ta yerel 3D rekonstrüksiyon için uygun |
+| [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | Godot motoru üzerine kurulu, düğüm tabanlı prosedürel PBR doku ve 3D model boyama aracı. | **REF** | 6,662 | MIT | MIT · aktif (2026-12); açık kaynak Substance Designer alternatifi |
+| [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) | Apple Silicon ve NVIDIA'da yerel çalışan, dokulu/rig'li/animasyonlu 3D varlık üreten AssetFurnace hattı. | **REF** | 1,515 | Apache-2.0 | Apache-2.0 · aktif (2026-12); model ağırlık lisansları ayrıca kontrol edilmeli |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Öğrenme konularını etkileşimli tarayıcı oyunlarına dönüştüren ajan-odaklı oyun platformu (HKU). | **REF** | 9,142 | MIT | MIT · aktif (2026-12); eğitici oyun ve etkileşimli demo fikirleri için |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Cursor, Claude Code ve Codex için MCP destekli 94 uzman Blender 3D üretim skill'i. | **REF** | 9,219 | MIT | MIT · aktif (2026-12); yerelde EL4CTEO/blender-skills kurulu, karşılaştırma için REF |
+| [NotHGM/save-garage](https://github.com/NotHGM/save-garage) | GTA VI hikâye modu için açık kaynak kayıt (save) dosyası düzenleyici (PS5 vb.). | **ATLA** | 949 | GPL-3.0 | ATLA — GTA VI kayıt editörü, portföy kapsamı dışı (GPL-3.0) |

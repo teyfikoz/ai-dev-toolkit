@@ -868,3 +868,10 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 |---|---|---|---|---|---|
 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Kodla video üretimi (`nano-code2video` skill'i) | **KUR** | 2.1K | Apache-2.0 | Hook yok, ağ yalnız 127.0.0.1 |
 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | Shader yazım skill'leri | **REF** | 1.5K | MIT | Mevcut three.js skill'leriyle kısmen örtüşüyor |
+
+## 23 Aralık 2026 — X paylaşımları ve haftalık öne çıkan skill'ler
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [KinGao294/awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos) | Claude Opus 5.6 ile üretilmiş viral videolar ve prompt/yeniden üretim tariflerinden oluşan kürasyon listesi. | **REF** | 119 | MIT | MIT · aktif (2026-12); kodla video prompt referansı |
+| [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | Sohbet tabanlı, ajan odaklı açık kaynak hareket (motion) tasarımı ve animasyon katmanı. | **REF** | 1,213 | Apache-2.0 | Apache-2.0 · aktif (2026-12) |
