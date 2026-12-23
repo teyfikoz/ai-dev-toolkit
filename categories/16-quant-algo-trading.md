@@ -222,3 +222,10 @@ with SystemOneAdapterClient(
 
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — OHLCV mumları için temel model (mini 4,1M / small 24,7M / base 102M parametre açık; large kapalı), MPS desteği kodda var — **REF, canlı sinyalde kullanma**. ⭐50.1K · MIT. Son commit Nis 2026, small ağırlıkları Eyl 2025. README'nin kendi uyarısı: örnek hat üretime hazır değil, basit top-K backtest gösterim amaçlı; işlem maliyeti, kayma ve risk nötrleme kullanıcıya kalıyor.
   - **Yerel deneme (Kronos-small, BTCUSDT 1s mum, Mar–Ara 2026, 400 mum bağlam → 24 saat, 5 örnek ortalaması, 137 pencere):** 24. saat hatası %3,03; "fiyat değişmez" tahmini %1,67. Yön isabeti %48,2 (±8,4), korelasyon −0,11. 35 pencerelik CPU denemesinde de hata naif tahminden kötü (%2,73 / %1,70), yani sonuç MPS hatasına bağlı görünmüyor. Tek varlık, tek ayar, ince ayarsız; model ailesinin tümü için hüküm değil.
+
+## 23 Aralık 2026 — X'te paylaşılan repolar: incelendi
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Olasılıksal ve düzeltilmiş Sharpe, Kelly gibi formüller | **REF** | 4.2K | MIT | Az işlemli bir sonucun şanstan ayırt edilip edilmediğini sınamak için |
+| [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) | Tahmin piyasası ajanı | **REF** | 643 | Apache-2.0 | Yalnız tasarım okuması; gerçek emir yetkisi verilmez |

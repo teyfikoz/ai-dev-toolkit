@@ -821,6 +821,29 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) | SDXL/SVD referans kodu | **ATLA** | 27.4K | MIT | Son commit Ara 2025; daha yeni yerel modeller kullanılıyor |
 | [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | ComfyUI için Wan düğümleri | **REF** | 6.9K | Apache-2.0 | ComfyUI + CUDA kurulumunda değerli; MLX yolunda gereksiz |
 
+## 23 Aralık 2026 — Kullanıcı listesi: C++ 3D, SFX, kodla video & eklenti taraması
+
+| Repo / Araç | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 deterministik C++ 3D stil + 15 film tarifi (`code-to-video-cpp` skill) | **KUR** | 2,832 | MIT | `sparse-checkout` ile `~/Projects/tools/cpp-3d-styles` (100 MB). `clang++ -O3` ile `wet-enamel` derlendi, `test.cpp` OK, 2 kare görsel doğrulandı (`lamp_36/143.jpg`). Hook/telemetri yok |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Blender 5.2/5.3 için 28 skill + 45 headless araç | **ZATEN KURULU** | — | MIT | `~/Projects/tools/blender-skills` + **Blender 5.3.0** (`BLENDER_OK 5.3.0` doğrulandı). Hook/telemetri yok |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | CPU-only metinden SFX sentezi ve ses analizi | **ZATEN KURULU** | — | MIT | `~/Projects/tools/earshot` v1.0.0. Smoke test: `whoosh/soft` (48 kHz/24-bit, -14 LUFS) OK |
+| [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) | 320 stüdyo SFX (48 kHz/24-bit WAV) + `sync.at` | **ZATEN KURULU** | — | CC0-1.0 | `~/Projects/tools/sfx-kit` (320 WAV + `sounds.json` doğrulandı) |
+| [owoevan-dev/sfx-skill](https://github.com/owoevan-dev/sfx-skill) | Katmanlı prosedürel SFX sentezi + oyun motoru export (`sound-effects` skill) | **KUR** | 111 | MIT | `~/Projects/tools/sfx-skill` (4.9 MB) + `~/.{claude,agents}/skills/sound-effects`. FSD50K indirilmedi; `sfx.py --help` OK. Hook/telemetri yok |
+| [m4bwav/sfxwright](https://github.com/m4bwav/sfxwright) | Stdlib Python SFX planlama, sentez ve ölçüm (`sfxwright` skill) | **KUR** | 24 | MIT | `~/Projects/tools/sfxwright` (3.3 MB) + `~/.{claude,agents}/skills/sfxwright`. `synth --ask "soft whoosh"` OK. ElevenLabs yalnız `bool` kontrolü, ücretli çağrı yapmaz |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Kodla video stilleri (`lemo-opuscar` skill) | **KUR** | 32,215 | Kod: MIT · Doküman: CC BY-NC 4.0 (+ ticari film izni) | `sparse-checkout` ile `~/Projects/tools/lemo-opuscar` (214 MB) + `~/.{claude,agents}/skills/lemo-opuscar`. Dokümanlar dağıtılmaz; Clawd/3. taraf markalar/Edge TTS demoları hariç |
+| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | El çizimi p5.js karakter animasyon kiti | **KUR (REF/WebKit port gerekli)** | 3,772 | MIT | `~/Projects/tools/ClaudeAnimationBase` (89 MB). `render.mjs` Chrome/Puppeteer arıyor; Chrome kurulmadı (kullanım öncesi Playwright WebKit portu gerekir) |
+| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | Kesintisiz kamera geçişli video aracı | **RED** | — | Non-Commercial | Ticari olmayan kullanım kısıtı; AdSense/gelir hedefli kanallarda kullanılamaz |
+| [pyang5166/gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) | Gazete kupürü / kâğıt kolaj B-roll | **ATLA** | — | MIT | Gemini API anahtarı tüketiyor; ücretsiz Gemini kotası `publish_gate.py` hakeminde zaten 429 sınırında |
+| [usestrix/strix](https://github.com/usestrix/strix) | Otonom penetrasyon testi / exploit aracı | **RED** | — | Karma (MIT/Apache + Elastic 2.0) | Ofansif güvenlik aracı (yalnız savunma/Blue-Team sınırı dışı) |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Ücretsiz LLM kota router/proxy | **ATLA** | — | MIT | Prompt/kod verilerini 3. taraf ücretsiz proxy'lerden geçirme riski; yerel Nexus router mevcut |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Oturumlar arası otomatik Claude Code hafızası | **ATLA** | — | Apache-2.0 | Geniş lifecycle hook + "1 Oturum = 1 Kanal (bağlam karışmasın)" kuralıyla mimari çakışma |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | İnternet/YouTube/Reddit/GitHub okuma aracı | **REF/ATLA** | — | MIT | Mevcut `search_web`, `gh`, `yt-dlp`, `safari` MCP araçlarıyla örtüşüyor |
+| Claude Code Setup | Proje tarayıp skill/hook/MCP önerisi | **REF/ATLA** | — | — | Mevcut `CLAUDE.md`, `GATE.md` ve `repo-skill-scout` altyapısı zaten kurulu |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML/GSAP → MP4 render motoru | **REF** | — | Apache-2.0 | İhtiyaçta `HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1 npx hyperframes` (PostHog kapalı) |
+| Openverse API | CC0 ses arama REST API | **REF (eklenti gerekmez)** | — | CC0 filtreli | Yerelde zaten 320 CC0 WAV (`sfx-kit`) + `earshot` mevcut |
+| [NVlabs/Sana](https://github.com/NVlabs/Sana) / [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) / [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | CUDA odaklı video, ASR/TTS, full-duplex sesli AI | **ATLA** | — | Apache-2.0 / MIT + NVIDIA Open Model | Upstream CUDA odaklı (36 GB RAM sınırı; yerelde MLX LTX-2.3 Q4 + Kokoro v1.0 + Whisper aktif) |
+
 ## 23 Aralık 2026 — Kullanıcı listesi: kodla video, ses efekti, ajan eklentileri (denetlendi, kurulanlar denendi)
 
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
@@ -838,3 +861,10 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Oturumlar arası hafıza | **ATLA** | 124K | Apache-2.0 | Her araç çağrısında hook; analitik varsayılan açık; kendini günceller. Yerleşik hafıza yeterli |
 | [usestrix/strix](https://github.com/usestrix/strix) | Yapay zekâ ile sızma testi | **ATLA (şimdilik)** | 82K | Apache-2.0 | Çalışan Docker ve LLM anahtarı ister. Yalnız yetkili hedefte |
 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Ücretsiz LLM katmanlarını tek API'de toplar | **ATLA** | 68K | MIT | README: yalnız kişisel deneme, üretim için değil. İstemler çok sayıda üçüncü tarafa gider |
+
+## 23 Aralık 2026 (2) — X'te paylaşılan repolar: incelendi
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Kodla video üretimi (`nano-code2video` skill'i) | **KUR** | 2.1K | Apache-2.0 | Hook yok, ağ yalnız 127.0.0.1 |
+| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | Shader yazım skill'leri | **REF** | 1.5K | MIT | Mevcut three.js skill'leriyle kısmen örtüşüyor |

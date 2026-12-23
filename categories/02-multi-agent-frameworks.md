@@ -307,3 +307,10 @@ RTX 3090 üzerinde yerelde Jev çalıştırma — açık kaynak Jev alternatifi.
 ### [google-research/harness2](https://github.com/google-research/harness2) · 21 Aralık 2026
 
 Ajanın komut, araç ve beceri düzenini ölçümlü denemelerle iyileştiren araştırma projesi. Aynı sentetik görevi iki sürümde karşılaştır. Yayın eşiklerini ve yetki kurallarını sabit tut.
+
+## 23 Aralık 2026 — X'te paylaşılan repolar: incelendi
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [pydantic/monty](https://github.com/pydantic/monty) | Rust ile yazılmış güvenli Python yorumlayıcısı; ajanın yazdığı kodu dosya ve ağ erişimi olmadan çalıştırır | **KUR** | 9.7K | MIT | `pydantic-monty` 1.7.0, macOS arm64. Süre sınırının adı `max_feed_duration_secs`; `max_duration_secs` hata verir. Üçüncü taraf paket çalıştırmaz |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Kod ajanı skill'leri | **REF** | 21K | MIT | İhtiyaç doğunca seçerek |
