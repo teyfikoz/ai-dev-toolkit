@@ -820,3 +820,21 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | Açık T2V eğitim/çıkarım projesi | **ATLA** | 12.2K | MIT | Eğitim ölçeğinde CUDA/NPU işi |
 | [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) | SDXL/SVD referans kodu | **ATLA** | 27.4K | MIT | Son commit Ara 2025; daha yeni yerel modeller kullanılıyor |
 | [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | ComfyUI için Wan düğümleri | **REF** | 6.9K | Apache-2.0 | ComfyUI + CUDA kurulumunda değerli; MLX yolunda gereksiz |
+
+## 23 Aralık 2026 — Kullanıcı listesi: kodla video, ses efekti, ajan eklentileri (denetlendi, kurulanlar denendi)
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ animasyon stili + 15 uzun film; `code-to-video-cpp` skill'i | **KUR** | 2.8K | MIT | Yalnız clang++ ve ffmpeg ister. 503 numaralı stil derlendi, kare ≈4 sn'de çıktı (M4 Max) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML'den MP4 | **KUR** | 112K | Apache-2.0 | 10 sn 1080p boş sahne 4,1 sn'de render edildi. CLI telemetrisi varsayılan açık: `hyperframes telemetry disable` |
+| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | p5.brush ile elle boyanmış karakter animasyonu | **KUR** | 3.8K | MIT | `CHROME_PATH` ile Playwright Chromium kullanıldı, Chrome gerekmedi. Clawd Anthropic'in maskotu; markalı içerikte kendi karakterini koy |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 922 tasarımdan CPU ile ses efekti üretimi ve ölçümü | **KUR** | 7.7K | MIT | `[mcp,measure]` kuruldu; dinleme modelleri (`[listen]`, torch) disk yeri için kurulmadı |
+| [m4bwav/sfxwright](https://github.com/m4bwav/sfxwright) | Ses listesi, prosedürel tarif, dosya başına lisans kaydı | **KUR** | 24 | MIT | Telemetri yok. Çok yeni ve küçük proje |
+| [WordPress/openverse](https://github.com/WordPress/openverse) | Açık lisanslı medya araması | **API** | 1.3K | MIT | Eklenti değil. CC0/PDM filtreli küçük betikle kullanılıyor |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | GitHub, YouTube, sosyal ağ okuma CLI'ı | **KUR (yalnız herkese açık)** | 123K | MIT | `setup/add/login` kullanılmıyor: site çerezini Chrome'dan kopyalayabiliyor ve CloakBrowser kuruyor. PyPI'daki aynı adlı paket başka bir proje |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 99 film stili | **KURULU** | 32K | Kod MIT, belgeler CC BY-NC 4.0 | Güncel |
+| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | Kesintisiz kamera filmi | **KURULU, ticari kullanma** | 5.3K | PolyForm Noncommercial 1.0.0 | Gelir amaçlı kanal veya ürün tanıtımında kullanılamaz |
+| [pyang5166/gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) | Kâğıt kolaj B-roll | **ATLA** | 2.2K | MIT | Kullandıkça ücretli Gemini video modeli ve Codex `image_gen` ister |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Oturumlar arası hafıza | **ATLA** | 124K | Apache-2.0 | Her araç çağrısında hook; analitik varsayılan açık; kendini günceller. Yerleşik hafıza yeterli |
+| [usestrix/strix](https://github.com/usestrix/strix) | Yapay zekâ ile sızma testi | **ATLA (şimdilik)** | 82K | Apache-2.0 | Çalışan Docker ve LLM anahtarı ister. Yalnız yetkili hedefte |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Ücretsiz LLM katmanlarını tek API'de toplar | **ATLA** | 68K | MIT | README: yalnız kişisel deneme, üretim için değil. İstemler çok sayıda üçüncü tarafa gider |
