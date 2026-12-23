@@ -16,3 +16,14 @@ NVIDIA'nın AI model deployment, inference ve retrieval altyapısı.
 | 6 | **NeMo-Retriever** | 320 | NVIDIA NeMo tabanlı retrieval sistemi — dense + sparse hibrit arama, reranking | [link](https://github.com/NVIDIA/NeMo-Retriever) |
 | 7 | **TensorRT-LLM** | 14151 | TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way. | [link](https://github.com/NVIDIA/TensorRT-LLM) |
 | 8 | **PersonaPlex** | ~400 | NVIDIA PersonaPlex — büyük ölçekli yapay persona simülasyonu; kullanıcı davranış modeli, A/B test ve ürün araştırması. **Kullanım:** PersonaLite kullanıcı segment analizi, RoboCheckIn ICP modelleme. | [link](https://github.com/NVIDIA/personaplex) |
+
+## 23 Aralık 2026 — NVIDIA Train/GPU & Science Tarama Notu (Apple M4 Max)
+
+GitHub API doğrulaması (2026-12-23). Mevcut geliştirme makinesi Apple M4 Max (36 GB) olduğu için CUDA gerektiren aşağıdaki araçlar yerelde **Nexus eğitiminde kullanılmaz**; eğitim için Apple Silicon yerel `mlx-lm` veya `peft` + MPS tercih edilir.
+
+| Repo | Stars | Son Push | Lisans | Karar | Gerekçe |
+|---|---|---|---|---|---|
+| [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 18,865 | 2026-12-23 | `NOASSERTION` (özel BSD-3 türevi) | **ATLA (M4 Max)** / **REF** | Çoklu NVIDIA GPU kümelerinde (CUDA/NCCL) dağıtık eğitim içindir. |
+| [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) | 10,867 | 2026-12-22 | `NOASSERTION` (BSD-3 + EULA Python DSL) | **ATLA (M4 Max)** / **REF** | CUDA matris çekirdeği/C++ kernel mühendisliği; eğitim aracı değil. |
+| [NVIDIA/TensorRT](https://github.com/NVIDIA/TensorRT) | 13,542 | 2026-12-22 | `Apache-2.0` | **ATLA (M4 Max)** / **REF** | Derin öğrenme çıkarım SDK'sı; yalnız NVIDIA GPU sunucular içindir. |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,417 | 2026-12-23 | `Apache-2.0` | **ATLA (ürünler)** / **REF** | Fizik-AI vekil modelleri (CUDA). ScuPlan (deterministik dalış standartları) ve AeroTrain için uygun değil. |
