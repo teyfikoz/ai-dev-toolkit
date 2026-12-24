@@ -164,3 +164,12 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [motiondivision/motion-vue](https://github.com/motiondivision/motion-vue) | Motion animasyon kütüphanesinin Vue sürümü | **ATLA** | 2,240 | MIT | Portföyde Vue projesi yok |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Güncel web platformu özellikleri için ajan rehberi | **KUR** | 31,506 | Apache-2.0 | OCC İçerik Ajansı ekranı yerel dialog, progress ve dvh ile bu rehbere göre yazıldı |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | Tasarım sistemini ajanların okuyacağı tek dosyada tarif biçimi | **KUR** | 30,231 | Apache-2.0 | OCC deposuna DESIGN.md yazıldı |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Stitch tasarımından koda beceriler | **REF** | 18,919 | Apache-2.0 | Kayıtlı; yeni ekran taslağında kullanılabilir |
+| [meta/astryx](https://github.com/meta/astryx) | Meta tasarım sistemi bileşenleri | **REF** | 37,241 | MIT | OCC kendi değişkenlerini kullanıyor; ikinci sistem eklenmedi |

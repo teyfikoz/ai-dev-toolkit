@@ -242,3 +242,9 @@ with SystemOneAdapterClient(
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | SEC EDGAR bildirimlerini (10-K, 8-K, XBRL, içeriden alım-satım) Python'da ücretsiz okuma kütüphanesi. | **REF** | 3,015 | MIT | REF — yalnızca araştırma/veri analizi (MIT · 2026-12) |
 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | Alpaca'nın hisse, ETF, kripto ve opsiyon işlemleri ile piyasa verisi erişimi sağlayan resmi MCP sunucusu. | **REF** | 1,219 | MIT | REF — yalnızca araştırma/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-11) |
 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | İstatistiksel doğrulama ve backtest odaklı, Python ile yazılmış gelişmiş kripto trading bot çatısı. | **REF** | 8,941 | MIT | REF — yalnızca araştırma/backtest/paper-trade; gerçek emir yetkisi verilmez (MIT · 2026-12) |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | TensorFlow ile finans hesapları | **ATLA** | 5,680 | Apache-2.0 | Opsiyon fiyatlama işimiz yok |

@@ -156,3 +156,9 @@ Finansal veri MCP server — hisse, gelir, bilanço. StockPulse + TSA FundPilot 
 |---|---|---|---|---|---|
 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | Finans analizi, değerleme ve sunum için Anthropic skill ve ajanları | **REF** | 42,194 | Apache-2.0 | Eski adı financial-services-plugins. pitch-agent ve meeting-prep-agent kurulu |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | Analist ve ajanlar için açık finans verisi platformu | **REF** | 76,874 | Apache-2.0 | OpenBB-finance/OpenBB kaydının yeni adresi |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google/langextract](https://github.com/google/langextract) | Metinden kaynağı işaretli yapılandırılmış bilgi çıkarma | **REF** | 39,777 | Apache-2.0 | B2BLife raporlarında alıntı doğrulama adayı |

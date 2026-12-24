@@ -204,3 +204,10 @@ Parametrik üç boyutlu baş, yüz geometrisi ve ifade modelleri. VR karakterler
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [rive-app/rive-runtime](https://github.com/rive-app/rive-runtime) | Rive etkileşimli 2D/3D animasyonlarını çalıştıran C++ çekirdeği | **REF** | 1,298 | MIT | Mobil arayüz animasyonu gerekirse hazır paketleri kullan, çekirdeği değil |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | Cihaz içi modelleri deneyen örnek uygulama | **REF** | 25,882 | Apache-2.0 | LiteRT-LM denemesinde örnek alınacak |
+| [google/artemis](https://github.com/google/artemis) | Android cihazı kullanan test ajanı | **KUR** | 19,491 | Apache-2.0 | Kurulu ve mobil testlerde kullanılıyor |

@@ -117,3 +117,9 @@ WiFi ağlarını tarayıp gizli kamera ve gözetim cihazlarını tespit eder (ot
 | 29 | **ohmygame** | — | WhiteTowerAI oyun AI aracı. | [link](https://github.com/WhiteTowerAI/ohmygame) |
 
 **CorpBridge entegrasyon notu:** reverse-api-engineer + mitmproxy2swagger + CorpBridge network_intel = kurumsal undocumented API'leri tam tersine mühendislik zinciri.
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google/magika](https://github.com/google/magika) | Dosya türünü içeriğinden tanıma | **REF** | 18,946 | Apache-2.0 | Stüdyo yüklemelerinde aynı koruma ffprobe ve Pillow ile yapıldı; genel dosya kabul eden üründe kurulacak |

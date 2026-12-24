@@ -883,3 +883,11 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [Yusuke710/manim-skill](https://github.com/Yusuke710/manim-skill) | Manim ile matematik ve bilim animasyonu yazdıran skill | **REF** | 252 | MIT | Manim kurulu; mevcut kodla video becerileriyle örtüşüyor |
 | [elevenlabs/skills](https://github.com/elevenlabs/skills) | ElevenLabs ses ürünleri için skill koleksiyonu | **ATLA** | 654 | MIT | Ücretli servis; sıfır bütçe kuralına aykırı |
 | [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Tek fotoğraftan portre canlandırma | **ATLA** | 19,896 | MIT + InsightFace (ticari olmayan) | InsightFace modelleri ticari kullanıma kapalı; Apple Silicon üzerinde RTX 4090'dan yaklaşık 20 kat yavaş; gerçek kişi yüzü riskli |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | Kodla hareketli grafik üretme becerisi | **REF** | 3,850 | MIT | Stüdyo kamera hareketleri için örnek |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | TypeScript ile açıklayıcı animasyon | **KUR** | 21,613 | MIT | motion-canvas-animator becerisi kurulu |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Remotion için ajan becerileri | **KUR** | 10,177 | yok | Kurulu; şirket kullanımında Remotion lisans koşuluna bak |

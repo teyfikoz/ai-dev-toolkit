@@ -164,3 +164,9 @@ Chrome DevTools MCP — 52K★ AI agent Chrome kontrolü. OCC browser otomasyon 
 ### [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · 21 Aralık 2026
 
 Yalıtılmış hedef makinelerde masaüstü, tarayıcı ve terminal iş akışlarını yürüten deneysel ajan ve CLI. AeroTrain sentetik demo testi için aday. OpenShell ajanı sınırlar ancak hedef makine ayrı olmalı. Kişisel oturum ve gerçek müşteri verisi kullanma.
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools denetimini ajana açan MCP | **REF** | 64,548 | BSD-3-Clause | Kullanıcı Safari tercih ediyor; Lighthouse/iz kaydı gerektiğinde |

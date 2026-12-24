@@ -322,3 +322,9 @@ Mixture-of-Experts modellerini dizüstü bilgisayarda çalıştırma; düşük b
 
 - [shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB](https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB) — 2-bit MoE, seyrek uzmanlar diskten okunur — **ATLA**. İddia yalnız tepe RAM için doğru görünüyor; bedeli: diskte **18,56 GB**, NVIDIA H100'de bile **3,06 token/sn**, yazarın kendi testinde doğruluk %85,2 (19,1 GB sürüm %90,1; hızlı kip %74,9). Kart bu sürümü "earlier build" diye işaretliyor, lisans etiketi yok.
 - Yazarın sitesindeki güncel sürümler (M5 Max, kendi ölçümü): 3,5 GB bölünmüş sürüm 9,8 token/sn; 11,8 GB sürüm 43,5 token/sn. RAM'i yeten makinede bölünmüş sürümün anlamı yok — **REF**. Hiçbiri indirilip ölçülmedi.
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | Telefonda ve masaüstünde yerel LLM çalıştırma | **REF** | 7,255 | Apache-2.0 | SmartBlock ve Selfix için cihaz içi öneri adayı; uygulama boyutu ölçülmeden eklenmez |

@@ -321,3 +321,10 @@ Ajanın komut, araç ve beceri düzenini ölçümlü denemelerle iyileştiren ar
 |---|---|---|---|---|---|
 | [aws/neptune-memory](https://github.com/aws/neptune-memory) | Ajanlar için Amazon Neptune üzerinde grafik tabanlı bellek | **ATLA** | 164 | Apache-2.0 | Çalıştığı sürece AWS ücreti yazar; veri bulutta durur. Nexus yerel bellek kullanıyor |
 | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | Ajanın arayüz tarif ettiği, uygulamanın kendi bileşenleriyle çizdiği açık protokol | **REF** | 20,188 | Apache-2.0 | TechSync ajanları için en güçlü aday: React çizicisi var, ajan kod çalıştıramıyor |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | Yapay zekâ ile yazılım yaşam döngüsü akışları | **REF** | 7,281 | MIT-0 | Mevcut superpowers akışı aynı işi görüyor |
+| [google/ax](https://github.com/google/ax) | Ajan çalıştırma altyapısı | **REF** | 15,411 | Apache-2.0 | Şu anki tek makine düzeni için fazla ağır |

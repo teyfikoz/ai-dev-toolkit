@@ -54,3 +54,9 @@ Thunderbird e-posta MCP. GlobalKariyerim iş başvuru e-posta takibi.
 - [LinkedIn-Easy-Apply-Bot](https://github.com/nicolomantini/LinkedIn-Easy-Apply-Bot) — Automate the application process on LinkedIn ⭐1162
 
 - [OpenComputers](https://github.com/MightyPirates/OpenComputers) — Home of the OpenComputers mod for Minecraft. ⭐1743
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | Google Workspace komut satırı | **REF** | 32,920 | Apache-2.0 | Yazma yetkisi gerektirir; Drive ve Gmail bağlantıları zaten var |

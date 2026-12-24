@@ -511,3 +511,10 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | YouTube kancası, başlık, bölüm ve izleyici kaybı için 11 skill ve küçük Python araçları | **KUR** | 11,207 | MIT | yt-* olarak kuruldu; ağ ve anahtar yok. Yayın kuralı yine youtube-agent |
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [MengTo/Skills](https://github.com/MengTo/Skills) | Arayüz, 3B ve hareket tasarımı becerileri | **REF** | 13,871 | MIT | Kurulu tasarım becerileriyle örtüşüyor |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Taze bağlamla metin denetimi yöntemi | **KUR** | 28,172 | Apache-2.0 | elephant-goldfish-critique becerisi kurulu; stüdyodaki ikinci göz düzeltmesi aynı fikre dayanıyor |

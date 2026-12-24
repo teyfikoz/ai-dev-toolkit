@@ -89,3 +89,9 @@
 ## 8 Aralık 2026 — Bilgisayarlı Görü Temel Kütüphanesi
 
 - [opencv/opencv](https://github.com/opencv/opencv) — Endüstri standardı açık kaynak bilgisayarlı görü ve görüntü işleme kütüphanesi (2500+ gerçek zamanlı algoritma, C++ ve Python arayüzü). (Lisans: `Apache-2.0`) ⭐91906 · **Kullanım:** Robotik kamera algısı, video kare analizi ve YouTube Shorts görsel kalite doğrulama boru hatları (Apache-2.0).
+
+## 24 Aralık 2026: OCC ve uygulamalar için değerlendirilen liste
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp) | Tek fotoğraftan 3B Gauss sahnesi | **ATLA** | 9,675 | NOASSERTION | Model ağırlıkları ticari kullanıma kapalı; ajans işinde kullanılamaz |
