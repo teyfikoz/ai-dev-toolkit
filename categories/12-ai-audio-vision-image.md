@@ -95,3 +95,13 @@
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp) | Tek fotoğraftan 3B Gauss sahnesi | **ATLA** | 9,675 | NOASSERTION | Model ağırlıkları ticari kullanıma kapalı; ajans işinde kullanılamaz |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR) | Videodan 3B insan hareketi çıkarma | **ATLA** | 2,425 | özel ya da belirsiz | Standart açık lisans değil; ticari kullanım koşulu doğrulanmadı |
+| [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | Söz ve üsluptan tam şarkı üretme | **REF** | 14,166 | Apache-2.0 | Ağırlık lisansı ve Mac hızı ölçülmeden kanala girmez |
+| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | Sese göre dudak eşleme | **ATLA** | 7,355 | MIT | Gerçek kişi yüzü riski; bizde kullanım yeri yok |

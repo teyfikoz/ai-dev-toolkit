@@ -60,3 +60,12 @@ Thunderbird e-posta MCP. GlobalKariyerim iş başvuru e-posta takibi.
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [googleworkspace/cli](https://github.com/googleworkspace/cli) | Google Workspace komut satırı | **REF** | 32,920 | Apache-2.0 | Yazma yetkisi gerektirir; Drive ve Gmail bağlantıları zaten var |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | 32 SEO becerisi | **REF** | 2,700 | MIT | Kurulu seo becerileriyle örtüşüyor |
+| [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | Belge ve sohbetleri yerel Markdown bilgi tabanına derleme | **REF** | 506 | Apache-2.0 | NotebookLM’e yerel seçenek; hassas belge içeren klasörde önce ağ denetimi |

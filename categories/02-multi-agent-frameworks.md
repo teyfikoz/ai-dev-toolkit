@@ -328,3 +328,14 @@ Ajanın komut, araç ve beceri düzenini ölçümlü denemelerle iyileştiren ar
 |---|---|---|---|---|---|
 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | Yapay zekâ ile yazılım yaşam döngüsü akışları | **REF** | 7,281 | MIT-0 | Mevcut superpowers akışı aynı işi görüyor |
 | [google/ax](https://github.com/google/ax) | Ajan çalıştırma altyapısı | **REF** | 15,411 | Apache-2.0 | Şu anki tek makine düzeni için fazla ağır |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Antigravity için hız eklentisi | **REF** | 6,341 | MIT | Hız iddiası bizde ölçülmedi; kurmadan önce MCP izinleri denetlenecek |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Kodlama ajanları için ortak iş panosu | **REF** | 61,795 | özel ya da belirsiz | Lisans özel koşullu; tek kişilik düzende OCC yeterli |
+| [happier-dev/happier](https://github.com/happier-dev/happier) | Kod ajanları için web, masaüstü ve mobil istemci | **ATLA** | 2,895 | MIT | Uzaktan oturum erişimi açar; Claude uygulaması ihtiyacı karşılıyor |
+| [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) | Ajanları Slack, Teams ve Telegram’a bağlama | **ATLA** | 5,534 | özel ya da belirsiz | Lisans standart değil ve sohbet kanalından komut yüzeyi açar |

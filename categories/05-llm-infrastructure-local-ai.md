@@ -328,3 +328,12 @@ Mixture-of-Experts modellerini dizüstü bilgisayarda çalıştırma; düşük b
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | Telefonda ve masaüstünde yerel LLM çalıştırma | **REF** | 7,255 | Apache-2.0 | SmartBlock ve Selfix için cihaz içi öneri adayı; uygulama boyutu ölçülmeden eklenmez |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | Gemma modelleriyle geliştirme becerileri | **REF** | 1,155 | Apache-2.0 | Cihaz içi Gemma denemesinde başvurulacak |
+| [microsoft/Olive](https://github.com/microsoft/Olive) | Yerel model sıkıştırma ve ONNX dönüştürme | **REF** | 23 | MIT | Mobil modelleri küçültmek için aday |

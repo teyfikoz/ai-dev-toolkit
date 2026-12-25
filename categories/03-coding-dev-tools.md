@@ -112,3 +112,11 @@ Aşağıdaki 15 repo Claude Fable 5.2 / Opus 5.5 ile "fikir → uygulama" akış
 - [lycheeverse/lychee](https://github.com/lycheeverse/lychee) — tarayıcısız kırık link tarayıcı — **REF**. ⭐4.214 · Apache-2.0
 - [html-validate/html-validate](https://github.com/html-validate/html-validate) — build çıktısı HTML/a11y lint — **REF**. ⭐20 (GitLab aynası) · MIT
 - GoogleChrome/lighthouse ⭐31.389, harlan-zw/unlighthouse ⭐5.004, pa11y/pa11y ⭐4.615, IBMa/equal-access ⭐790 — **ATLA** (Chrome/Chromium zorunlu → yasak)
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) | MCP, OpenAPI ve GraphQL sunucularını komut satırına çevirme | **REF** | 2,471 | MIT | CorpBridge’deki isteğe bağlı araç keşfi için yöntem kaynağı |

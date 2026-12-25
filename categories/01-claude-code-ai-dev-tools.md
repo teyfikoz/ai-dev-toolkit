@@ -518,3 +518,14 @@ Claude kullanım izleme — token tüketimi ve maliyet analizi.
 |---|---|---|---|---|---|
 | [MengTo/Skills](https://github.com/MengTo/Skills) | Arayüz, 3B ve hareket tasarımı becerileri | **REF** | 13,871 | MIT | Kurulu tasarım becerileriyle örtüşüyor |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Taze bağlamla metin denetimi yöntemi | **KUR** | 28,172 | Apache-2.0 | elephant-goldfish-critique becerisi kurulu; stüdyodaki ikinci göz düzeltmesi aynı fikre dayanıyor |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Kodu gezilebilir bilgi grafiğine çevirme | **KUR** | 97,643 | MIT | understand-anything eklentisi bu makinede kurulu |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3.900’den fazla ajan becerisi kataloğu | **REF** | 55,048 | MIT | Toplu kurulmaz; tek tek denetleyip seç |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Yerel ajan jeton ve maliyet takibi | **REF** | 12,187 | MIT | Denemeye uygun; oturum kayıtlarını okur, önce ağ davranışı denetlenecek |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | Disiplinli yazılım geliştirme becerileri | **REF** | 9,274 | MIT | Kurulu superpowers ve agent-skills ile örtüşüyor |

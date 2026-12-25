@@ -891,3 +891,17 @@ Blender 3D'yi LLM ile kontrol — 28K★. How2TakeOff uçak 3D görseli + içeri
 | [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | Kodla hareketli grafik üretme becerisi | **REF** | 3,850 | MIT | Stüdyo kamera hareketleri için örnek |
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | TypeScript ile açıklayıcı animasyon | **KUR** | 21,613 | MIT | motion-canvas-animator becerisi kurulu |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Remotion için ajan becerileri | **KUR** | 10,177 | yok | Kurulu; şirket kullanımında Remotion lisans koşuluna bak |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | Tamamen kodla anlatımlı sinematik film becerisi | **REF** | 2,283 | MIT | Kamera ve ritim örneği; ses için kendi miksaj standardımız geçerli |
+| [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | Metinden çöp adam animasyonlu video becerisi | **REF** | 13,991 | MIT | Kurmadan önce ses ve görsel kaynakları denetlenecek |
+| [nikopueringer/CorridorKey](https://github.com/nikopueringer/CorridorKey) | Yeşil perde ayırma | **REF** | 15,071 | özel ya da belirsiz | Standart açık lisans değil; bizde yeşil perde çekimi yok |
+| [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs) | VHS ve analog video görünümü | **REF** | 2,810 | özel ya da belirsiz | Lisansı parçalı; eski kayıt görünümü gerekirse ayrı araç olarak kullanılabilir |
+| [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Altyazı bölme, çeviri ve dublaj hattı | **REF** | 19,813 | Apache-2.0 | Altyazı bölme yöntemi örnek; başkasının videosunu dublajlamak yasak |
+| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | Açık kaynak video düzenleyici | **REF** | 101,078 | MIT | Elle kurgu gerekirse; bizim hat kodla çalışıyor |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) | Scenario üzerinden görsel, video, ses ve 3B üretme becerileri | **REF** | 6,097 | MIT | Üretim kısmı ücretli hizmet ister; ücretsiz yönergeleri kurulu |

@@ -170,3 +170,12 @@ Yalıtılmış hedef makinelerde masaüstü, tarayıcı ve terminal iş akışla
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools denetimini ajana açan MCP | **REF** | 64,548 | BSD-3-Clause | Kullanıcı Safari tercih ediyor; Lighthouse/iz kaydı gerektiğinde |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [microsoft/CUAWright](https://github.com/microsoft/CUAWright) | Tarayıcı ve masaüstü işlerini betiğe çeviren ajan | **REF** | 6,129 | MIT | Playwright düzenimizle karşılaştırılacak |
+| [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | Sitelerin iç isteklerini öğrenip API gibi sunma | **REF** | 4,697 | MIT | Yalnız kendi sitelerimizde; başka sitelerin koşulları ihlal edilebilir |

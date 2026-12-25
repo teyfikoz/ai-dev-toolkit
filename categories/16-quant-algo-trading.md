@@ -248,3 +248,25 @@ with SystemOneAdapterClient(
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | TensorFlow ile finans hesapları | **ATLA** | 5,680 | Apache-2.0 | Opsiyon fiyatlama işimiz yok |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [gloom-sh/gloomberb](https://github.com/gloom-sh/gloomberb) | Terminalde açık kaynak piyasa araştırma ekranı | **REF** | 2,963 | MIT | Astra için veri ekranı örneği; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [Mathieu2301/TickWire](https://github.com/Mathieu2301/TickWire) | TypeScript piyasa verisi, gösterge ve geriye dönük test araçları | **REF** | 6,200 | ISC | yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [LuxAlgo/PineTS](https://github.com/LuxAlgo/PineTS) | Pine Script göstergelerini Node.js ve tarayıcıda çalıştırma | **REF** | 1,089 | AGPL-3.0 | AGPL-3.0: kapalı kaynak ürüne giremez; yalnız yerel gösterge denemesi |
+| [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) | Piyasa fiyatlarından makro görünüm çıkaran MCP sunucusu | **REF** | 1,119 | MIT | yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [brndnmtthws/thetagang](https://github.com/brndnmtthws/thetagang) | Interactive Brokers opsiyon botu | **ATLA** | 2,783 | AGPL-3.0 | Gerçek hesapta emir verir; AGPL-3.0 |
+| [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | Ticaret ajanları için karar kaydı ve hafıza | **REF** | 1,486 | MIT | Karar günlüğü fikri Astra kâğıt denemesine uygun; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [11charts/11charts-app](https://github.com/11charts/11charts-app) | Kripto için emir akışı ekranı | **ATLA** | 1,531 | özel ya da belirsiz | Standart açık lisans görünmüyor, masaüstü ikili dosyası; kaynak denetlenemeden kurulmaz |
+| [fasiondog/hikyuu](https://github.com/fasiondog/hikyuu) | C++ ve Python ile hızlı strateji geriye dönük testi | **REF** | 3,887 | Apache-2.0 | yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | Panelli Binance alım satım botu | **ATLA** | 5,646 | Apache-2.0 | Gerçek hesapta emir verir; borsa anahtarı ister |
+| [OpenSourceRisk/Engine](https://github.com/OpenSourceRisk/Engine) | QuantLib tabanlı risk ve fiyatlama motoru | **ATLA** | 858 | özel ya da belirsiz | Kurumsal türev riski; bizde kullanım yeri yok |
+| [visualHFT/VisualHFT](https://github.com/visualHFT/VisualHFT) | Emir defteri ve mikro yapı izleme ekranı | **ATLA** | 1,240 | Apache-2.0 | Windows/.NET ağırlıklı; Mac düzenimize uymuyor |
+| [c9s/bbgo](https://github.com/c9s/bbgo) | Go ile kripto alım satım botu çatısı | **ATLA** | 1,688 | AGPL-3.0 | AGPL-3.0 ve gerçek emir odaklı |
+| [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | Çok borsalı Go alım satım çatısı | **REF** | 3,470 | MIT | Borsa bağdaştırıcısı örneği; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [pmxt-dev/pmxt](https://github.com/pmxt-dev/pmxt) | Tahmin piyasaları için ortak API | **REF** | 2,250 | MIT | Salt okunur veri için incelenebilir; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
+| [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) | OKX resmî MCP sunucusu | **ATLA** | 546 | MIT | Ajanı gerçek emir verebilen hesaba bağlar |

@@ -211,3 +211,18 @@ Parametrik üç boyutlu baş, yüz geometrisi ve ifade modelleri. VR karakterler
 |---|---|---|---|---|---|
 | [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | Cihaz içi modelleri deneyen örnek uygulama | **REF** | 25,882 | Apache-2.0 | LiteRT-LM denemesinde örnek alınacak |
 | [google/artemis](https://github.com/google/artemis) | Android cihazı kullanan test ajanı | **KUR** | 19,491 | Apache-2.0 | Kurulu ve mobil testlerde kullanılıyor |
+
+## 25 Aralık 2026: Antigravity araştırmasından gelen liste
+
+Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denetlenmedi.
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [newton-physics/newton](https://github.com/newton-physics/newton) | NVIDIA Warp tabanlı fizik benzetimi | **ATLA** | 6,257 | Apache-2.0 | GPU yolu CUDA ister; Apple Silicon düzenimize uymuyor |
+| [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) | Blender’da kodla üretilmiş Manhattan filmi ve kaynağı | **REF** | 556 | MIT | Şehir sahnesi ve kamera için örnek kaynak |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | Ajanlar için tek dosyalık 3B modelleme ve çizim motoru | **REF** | 4,047 | MIT | Blender açmadan hızlı 3B taslak için denenebilir |
+| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Görselden kodla Three.js modeli üretme | **REF** | 23,801 | Apache-2.0 | VR ve web modelleri için denenebilir; yalnız kendi görselimizle |
+| [lightningpixel/modly](https://github.com/lightningpixel/modly) | Görselden yerel 3B model üreten masaüstü uygulaması | **REF** | 9,213 | MIT | Apple Silicon desteği doğrulanmadan kurulmaz |
+| [achimala/dream-loop](https://github.com/achimala/dream-loop) | 3B sahneyi hedef görselle karşılaştırıp iyileştirme döngüsü | **REF** | 2,888 | MIT | Karşılaştır ve düzelt yöntemi VR sahnelerine uygun |
+| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | Three.js, kaydırmalı film ve saydam video becerileri | **REF** | 865 | MIT | Kurulu threejs becerileriyle büyük ölçüde örtüşüyor |
+| [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Telefon videosundan ölçülü Blender sahnesi | **REF** | 2,346 | MIT | HomeLab VR için gerçek oda ölçüsü fikri; kendi çekimimizle denenebilir |
