@@ -905,3 +905,4 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Altyazı bölme, çeviri ve dublaj hattı | **REF** | 19,813 | Apache-2.0 | Altyazı bölme yöntemi örnek; başkasının videosunu dublajlamak yasak |
 | [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | Açık kaynak video düzenleyici | **REF** | 101,078 | MIT | Elle kurgu gerekirse; bizim hat kodla çalışıyor |
 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Scenario üzerinden görsel, video, ses ve 3B üretme becerileri | **REF** | 6,097 | MIT | Üretim kısmı ücretli hizmet ister; ücretsiz yönergeleri kurulu |
+| [jasonc00person/claude-copy-style](https://github.com/jasonc00person/claude-copy-style) | Bir videonun kurgu biçimini ölçüp aynı tarzda özgün örnek üretme | **KUR** | 287 | MIT | 26.12.2026 kuruldu ve denendi; telemetrisi kapalı; yalnız ilk 60 sn, örnek en çok 20 sn |

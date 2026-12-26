@@ -226,3 +226,4 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [achimala/dream-loop](https://github.com/achimala/dream-loop) | 3B sahneyi hedef görselle karşılaştırıp iyileştirme döngüsü | **REF** | 2,888 | MIT | Karşılaştır ve düzelt yöntemi VR sahnelerine uygun |
 | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | Three.js, kaydırmalı film ve saydam video becerileri | **REF** | 865 | MIT | Kurulu threejs becerileriyle büyük ölçüde örtüşüyor |
 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Telefon videosundan ölçülü Blender sahnesi | **REF** | 2,346 | MIT | HomeLab VR için gerçek oda ölçüsü fikri; kendi çekimimizle denenebilir |
+| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Gerçek ölçülü, fizik bilgili 3B nesneler (USD) | **REF** | 2,710 beğeni | CC-BY-4.0 | VR oyunları ve HomeLab VR için; atıf zorunlu, hastane yatağı 1,27 GB, Quest için sadeleştirme şart |
