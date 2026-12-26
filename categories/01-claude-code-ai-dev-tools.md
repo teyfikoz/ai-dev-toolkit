@@ -539,3 +539,12 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | pi-engine/pi-dynamic-workflows | Dinamik iş akışı motoru | **ATLA** | — | — | Adres artık 404; bağımlılıksız küçük bir yardımcıyla karşılandı |
 | [obra/superpowers](https://github.com/obra/superpowers) | Geliştirme disiplinleri | **KUR** | — | MIT | Eklenti olarak kurulu (7.1.0) |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Güvenlik denetimi becerisi | **KUR** | — | MIT | Beceri olarak kurulu |
+
+### 26 Aralık 2026: arayüz kalitesi ve repo özeti
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | Arayüz denetimi ve düzeltme komutları (/ui-craft:audit, adapt, typeset, polish…) | **KUR** | 537 | MIT | Yerel kopya kuruldu; her düzenlemede çalışan kanca ve npx MCP sunucusu çıkarıldı |
+| [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) | Repoyu tek metne çevirir | **KUR** | 16,423 | MIT | `uv tool` ile yerel; özel repolar siteye verilmez |
+| [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | Repo mimarisini etkileşimli çizer | **REF** | 20,694 | MIT | Yalnız herkese açık repolarda, siteden |
+| [filiksyos/gitreverse](https://github.com/filiksyos/gitreverse) | Repodan istem üretir | **ATLA** | 2,134 | MITNC-1.0 | Lisans Claude ile kullanımı yasaklıyor |
