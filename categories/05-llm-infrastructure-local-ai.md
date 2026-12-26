@@ -337,3 +337,4 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 |---|---|---|---|---|---|
 | [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | Gemma modelleriyle geliştirme becerileri | **REF** | 1,155 | Apache-2.0 | Cihaz içi Gemma denemesinde başvurulacak |
 | [microsoft/Olive](https://github.com/microsoft/Olive) | Yerel model sıkıştırma ve ONNX dönüştürme | **REF** | 23 | MIT | Mobil modelleri küçültmek için aday |
+| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | Kod yazan ajanlar için 30B MoE model | **REF** | 1,109 beğeni | OpenMDW-1.1 | 4 bit MLX 17,8 GB; kod işinde yerel yedek adayı, henüz denenmedi |
