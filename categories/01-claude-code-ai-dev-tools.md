@@ -529,3 +529,13 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3.900’den fazla ajan becerisi kataloğu | **REF** | 55,048 | MIT | Toplu kurulmaz; tek tek denetleyip seç |
 | [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Yerel ajan jeton ve maliyet takibi | **REF** | 12,187 | MIT | Denemeye uygun; oturum kayıtlarını okur, önce ağ davranışı denetlenecek |
 | [backnotprop/pstack](https://github.com/backnotprop/pstack) | Disiplinli yazılım geliştirme becerileri | **REF** | 9,274 | MIT | Kurulu superpowers ve agent-skills ile örtüşüyor |
+
+### 26 Aralık 2026: gece çalışması ve iş akışı araçları
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Sıradaki işi gece ajanla yapan yerel koşucu | **KUR** | 2,751 | MIT | 1.1.0; kanca ve telemetri yok. Yalnız kum havuzu, ağ vekili ve beyaz listeyle çalıştır |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Kod bilgi grafiği | **REF** | 81,000+ | MIT | 403 MB, telemetri varsayılan açık |
+| pi-engine/pi-dynamic-workflows | Dinamik iş akışı motoru | **ATLA** | — | — | Adres artık 404; bağımlılıksız küçük bir yardımcıyla karşılandı |
+| [obra/superpowers](https://github.com/obra/superpowers) | Geliştirme disiplinleri | **KUR** | — | MIT | Eklenti olarak kurulu (7.1.0) |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Güvenlik denetimi becerisi | **KUR** | — | MIT | Beceri olarak kurulu |
