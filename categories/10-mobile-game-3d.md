@@ -227,3 +227,6 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | Three.js, kaydırmalı film ve saydam video becerileri | **REF** | 865 | MIT | Kurulu threejs becerileriyle büyük ölçüde örtüşüyor |
 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Telefon videosundan ölçülü Blender sahnesi | **REF** | 2,346 | MIT | HomeLab VR için gerçek oda ölçüsü fikri; kendi çekimimizle denenebilir |
 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Gerçek ölçülü, fizik bilgili 3B nesneler (USD) | **REF** | 2,710 beğeni | CC-BY-4.0 | VR oyunları ve HomeLab VR için; atıf zorunlu, hastane yatağı 1,27 GB, Quest için sadeleştirme şart |
+
+## 27 Aralık 2026
+- [google/filament](https://github.com/google/filament) — Gerçek zamanlı PBR render motoru; web (WebGL2/WebGPU), Android, iOS, masaüstü. glTF 2.0, HDR ışık, gölge, bloom. ⭐21195 · Apache-2.0 · **REF** · Web wasm ~1,8 MB gz (three.js'in ~4 katı); 3B ürün/konfigüratör vitrinleri için ağır ama yüksek kalite. Projelerimizde hafif 3B için three.js yeterli; Filament yalnız fotogerçekçi ürün vitrini gerekince. npm paketi (1.53.4) eski — resmi GitHub web sürümü kullanılmalı.
