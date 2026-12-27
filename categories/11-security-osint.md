@@ -123,3 +123,13 @@ WiFi ağlarını tarayıp gizli kamera ve gözetim cihazlarını tespit eder (ot
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [google/magika](https://github.com/google/magika) | Dosya türünü içeriğinden tanıma | **REF** | 18,946 | Apache-2.0 | Stüdyo yüklemelerinde aynı koruma ffprobe ve Pillow ile yapıldı; genel dosya kabul eden üründe kurulacak |
+
+## 27 Aralık 2026 — Haftanın öne çıkan siber güvenlik repoları
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Son Commit | Not |
+|---|---|---|---|---|---|---|
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Otonom LLM tabanlı çok-ajanlı sızma testi çerçevesi (Go + Next.js + PostgreSQL) | **REF** | 54,563 | AGPL-3.0 | 2026-12-27 | Orijinal Autumn-27/ARTEX'in ana topluluk devamı; YALNIZ izinli lab, yerel Ollama önerilir, hazır 3. parti Docker imajlarından kaçın |
+| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | ARTEX'in çok dilli global sürümü (varsayılan İngilizce + KO/ZH/ES/JA) | **REF** | 6,901 | AGPL-3.0 | 2026-11-19 | İngilizce arayüzlü ARTEX çatallaması; YALNIZ izinli lab, kaynak koddan derle |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Hibrit çok-ajanlı otonom red-team çerçevesi (LangGraph + LiteLLM + Neo4j + izole sandbox) | **REF** | 25,362 | Apache-2.0 | 2026-12-27 | Recon/Exploit/AD/Cloud/Reverser alt ajanları + 5 aşamalı zafiyet doğrulama hattı; YALNIZ yetkili hedef, yüksek LLM maliyeti |
+| [usestrix/strix](https://github.com/usestrix/strix) | AI destekli uygulama sızma testi ve PoC doğrulama aracı | **REF (mevcut)** | 82,586 | Apache-2.0 | 2026-12-24 | Excel `#1606` satırında zaten kayıtlıydı; yıldız sayısı güncellendi. YALNIZ kendi/izinli sistemlerde |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | Açık kaynak secret, sertifika, PAM ve AI ajan kimlik bilgisi yönetim platformu | **REF / KRİTİK (mevcut)** | 34,513 | NOASSERTION (MIT çekirdek + ticari ee/) | 2026-12-26 | Excel `#605` satırında zaten kayıtlıydı (eksik yıldız sayısı dolduruldu); `.env` yerine self-hosted secret vault |
