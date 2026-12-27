@@ -270,3 +270,53 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | Çok borsalı Go alım satım çatısı | **REF** | 3,470 | MIT | Borsa bağdaştırıcısı örneği; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
 | [pmxt-dev/pmxt](https://github.com/pmxt-dev/pmxt) | Tahmin piyasaları için ortak API | **REF** | 2,250 | MIT | Salt okunur veri için incelenebilir; yalnız araştırma ve kâğıt üstünde deneme; gerçek emir yetkisi verilmez |
 | [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) | OKX resmî MCP sunucusu | **ATLA** | 546 | MIT | Ajanı gerçek emir verebilen hesaba bağlar |
+
+## 27 Aralık 2026 — Kripto Trading Bot, Skill ve Hugging Face Taraması
+
+Yıldız, son push tarihi ve lisans bilgileri 27 Ara 2026'da GitHub ve Hugging Face API'leri üzerinden doğrulandı. Hiçbir repo/skill canlı Astra botuna veya `~/.claude/skills` dizinine otomatik kurulmadı.
+
+### Tablo 1: GitHub Kripto Botları, Backtest & Quant Kütüphaneleri
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Son Push | Not |
+|---|---|---|---|---|---|---|
+| [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Rust çekirdekli, Python API'li kurumsal event-driven kripto/Polymarket trading ve backtest motoru | **REF** | 32,880 | LGPL-3.0 | 2026-12-27 | Excel'de kayıtlı; yalnız araştırma/backtest, gerçek emir yok |
+| [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | NumPy/Numba tabanlı çok hızlı vektörel strateji backtest motoru | **REF** | 10,328 | Commons Clause v1.0 | 2026-12-24 | Ticari satış kısıtı var; yalnız kişisel araştırma/backtest |
+| [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | Hafif Python strateji backtest kütüphanesi | **REF** | 9,528 | AGPL-3.0 | 2026-08-05 | AGPL-3.0: kapalı ürüne kopyalanmaz, yalnız yerel deney |
+| [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | Grid/DCA/AI destekli modüler açık kaynak Python kripto botu | **REF** | 7,077 | GPL-3.0 | 2026-12-22 | GPL-3.0: kod kopyalanmaz, yalnız mimari/paper incelemesi |
+| [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | Görsel strateji tasarımı, veri madenciliği ve paper-trade platformu | **REF** | 5,875 | Apache-2.0 | 2026-12-24 | Yalnız araştırma/paper-trade |
+| [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | L2/L3 emir defteri, kuyruk pozisyonu ve gecikme simülasyonlu kripto HFT/MM backtest motoru | **REF** | 5,282 | MIT | 2025-12-23 | Kayma/kuyruk gerçekçiliği için güçlü referans (son commit ~12 ay) |
+| [pmorissette/bt](https://github.com/pmorissette/bt) | Ağaç yapılı modüler Python backtest ve çoklu strateji birleştirme kütüphanesi | **REF** | 3,075 | MIT | 2026-12-26 | `quant_desk.py` yanında çoklu varlık backtest kıyaslaması için |
+| [skfolio/skfolio](https://github.com/skfolio/skfolio) | Scikit-learn uyumlu portföy risk optimizasyonu (CVaR, risk-parity, nested CV) | **KUR ADAYI** | 2,831 | BSD-3-Clause | 2026-12-26 | Multi-asset desk (BTC/ETH/XRP/SOL) ve RWA sepeti boyutlandırması için |
+| [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | Finansal metin duygu analizi (BERT) | **REF** | 2,326 | Apache-2.0 (kod) / CC-BY-NC-SA-4.0 (HF) | 2026-10-12 | HF ağırlıkları NC (ticari kısıtlı); yalnız araştırma |
+| [enarjord/passivbot](https://github.com/enarjord/passivbot) | Gate.io, OKX, Binance, Bybit, Hyperliquid destekli grid/DCA/MM botu ve optimize edici | **REF** | 2,222 | Unlicense | 2026-12-24 | Gate.io desteği mevcut; yalnız backtest/mimari okuması, gerçek emir yetkisi verilmez |
+| [mortada/fredapi](https://github.com/mortada/fredapi) | Ücretsiz FRED makro ekonomik veri Python istemcisi | **KUR ADAYI** | 1,713 | Apache-2.0 | 2026-01-28 | `crypto_regime_analyzer` yanına ABD likidite/faiz makro sinyali için |
+| [warproxxx/poly-maker](https://github.com/warproxxx/poly-maker) | Polymarket iki yönlü market-making, volatilite/toksisite ve dry-run botu | **REF** | 1,559 | MIT | 2026-07-09 | Polymarket spread/toksisite ve dry-run tasarım okuması; gerçek emir yok |
+
+### Tablo 2: Agent Skill Paketleri & Kripto MCP Sunucuları
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Son Push | Güvenlik / Hook Notu |
+|---|---|---|---|---|---|---|
+| [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 68 kripto, DeFi, quant ve prediction-market `SKILL.md` paketi (`prediction-market-strategy`, `exit-strategies`, `cointegration-analysis`, `correlation-analysis`, `feature-engineering`) | **REF / Seçili KUR adayı** | 659 | MIT | 2026-09-03 | `.claude-plugin` temiz (bash hook yok); DEX swap ve ücretli API (Birdeye/Helius) scriptleri dışlanarak yalnız salt-okunur analiz skill'leri seçilmeli |
+| [Polymarket/agent-skills](https://github.com/Polymarket/agent-skills) | Polymarket resmi agent skill dokümantasyonu (`SKILL.md`, `order-patterns`, `market-data`, `websocket`, `ctf-operations`) | **REF** | 213 | Belirtilmemiş | 2026-02-19 | Saf Markdown (script/hook yok); lisans dosyası eksik olduğu için kopyalamadan referans |
+| [byttrade-org/bytx-skills](https://github.com/byttrade-org/bytx-skills) | Kripto scanner, funding/OI, entry/exit, 10K Time Machine, risk kapısı skill seti (varsayılan paper) | **REF** | 81 | MIT | 2026-12-16 | `.claude-plugin` temiz (hook yok); `bytx` broker bağımlılığı incelenmeden kurulmaz |
+| [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) | Kripto haber akışı MCP sunucusu | **REF** | 75 | MIT | 2025-12-09 | CryptoPanic API anahtarı/ücretsiz katman limiti gerekir |
+| [narekgevorgyan/crypto-mcp-servers](https://github.com/narekgevorgyan/crypto-mcp-servers) | 100+ kripto, on-chain ve borsa MCP sunucusu dizini | **REF** | 15 | MIT | 2026-10-14 | Dizin referansı |
+
+### Tablo 3: Hugging Face Modelleri (Yerel / Ücretsiz Deneme)
+
+| Model | Görev | Karar | İndirme / Beğeni | Lisans | Not |
+|---|---|---|---|---|---|
+| [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) | Time-series forecasting | **REF** | 9.32M / 529 | Apache-2.0 | Zero-shot zaman serisi temel modeli; BTC/ETH/XRP volatilite ve aralık tahmini (Kronos alternatifi) |
+| [autogluon/chronos-bolt-small](https://huggingface.co/autogluon/chronos-bolt-small) | Time-series forecasting | **REF** | 4.47M / 38 | Apache-2.0 | Hafif ve hızlı zero-shot model; Mac/CPU yerel backtest dostu |
+| [google/timesfm-2.5-200m-pytorch](https://huggingface.co/google/timesfm-2.5-200m-pytorch) | Time-series forecasting | **REF** | 1.54M / 284 | Apache-2.0 | 200M parametreli açık model (`timesfm-3.0` lisansı `other` olduğu için 2.5 tercih edilir) |
+| [ElKulako/cryptobert](https://huggingface.co/ElKulako/cryptobert) | Text classification | **KUR ADAYI** | 239K / 201 | MIT | Kripto haber/sosyal metin duygu modeli (bullish/bearish/neutral); ücretsiz lokal çalışır |
+| [mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis](https://huggingface.co/mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis) | Text classification | **KUR ADAYI** | 62K / 481 | Apache-2.0 | `ProsusAI/finbert`'in CC-BY-NC-SA-4.0 kısıtına ticari kullanıma açık Apache-2.0 alternatif |
+| [ProsusAI/finbert](https://huggingface.co/ProsusAI/finbert) | Text classification | **REF** | 2.50M / 1,318 | CC-BY-NC-SA-4.0 | Ticari olmayan araştırma; canlı/ticari ürüne girmez |
+
+### Tablo 4: Elenen / Reddedilen Repolar (ATLA — Güvenlik / Arşiv / Ölü Bakım)
+
+- `radioman/polymarket-arbitrage-trading-bot` (⭐673) — **ATLA (GÜVENLİK RİSKİ):** 2016'da `WebRtc.NET` olarak açılmış, "FLAT EARTH LICENSE" taşıyan ele geçirilmiş/dönüştürülmüş repo.
+- `Polymarket/agents` (⭐3,818) ve `Polymarket/py-clob-client` (⭐1,226) — **ATLA:** Resmen arşivlenmiş (`archived=True`).
+- `Polymarket/poly-market-maker` (⭐336) — **ATLA:** Son commit `2024-07-05` (>24 ay bakımsız).
+- `matplotlib/mplfinance` (⭐4,497) — **ATLA:** Son commit `2024-08-08` (>24 ay bakımsız, `NOASSERTION`).
+- `tarpboi/Prediction-Markets-Trading-Bot-Toolkits` (⭐573) ve `dexorynlabs/polymarket-trading-bots` (⭐318) — **ATLA:** Doğrulanmamış canlı cüzdan özel anahtarı isteyen execution botları.
