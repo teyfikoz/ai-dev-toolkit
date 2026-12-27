@@ -911,3 +911,13 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Kendi sunucuna kurulan sosyal medya planlayıcı | **REF** | 44,537 | AGPL-3.0 | Resmî API; her platformda geliştirici uygulaması onayı ister |
 | [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | Xiaohongshu MCP sunucusu | **ATLA** | 17,984 | Apache-2.0 | Yalnız Çin platformu |
 | [ToDieOrNot/xiaohongshu-mcp-nodejs](https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs) | Xiaohongshu çoklu hesap sürümü | **ATLA** | 85 | lisans yok | Platform denetiminden kaçınma özelliği |
+
+## 27 Aralık 2026 (öğleden önce) — kurulan ve denenen araçlar
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Kaydırmalı 3B tanıtım sayfası ve film üretme becerisi | **KUR** | 2,045 | NOASSERTION | Beceri kuruldu; hazır kütüphane sayfaları yeniden dağıtılamaz |
+| [kuraneko1/anime-pseudo-3d](https://github.com/kuraneko1/anime-pseudo-3d) | Katmanlı piksel resimle sahte 3B karakter ve oynatıcı | **KUR** | 2 | MIT | Beceri kuruldu; denetim betiği geçti |
+| [cth9191/blender-to-web](https://github.com/cth9191/blender-to-web) | Blender sahnesini web için hazırlama | **KUR** | 537 | MIT | Beceri kuruldu; 3B web sayfaları için |
+
+Denendi: `rea-video` 27 saniyelik videoyu 11 saniyede 6 plana ayırdı. Görme modeli bağlı değilken üretim türü hükmü güvenilmez: kodla çizilmiş videoya yapay zekâ dedi. `line-art-animation` WebKit ile 45 kare hatasız çekildi.

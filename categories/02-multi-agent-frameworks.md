@@ -339,3 +339,9 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [multica-ai/multica](https://github.com/multica-ai/multica) | Kodlama ajanları için ortak iş panosu | **REF** | 61,795 | özel ya da belirsiz | Lisans özel koşullu; tek kişilik düzende OCC yeterli |
 | [happier-dev/happier](https://github.com/happier-dev/happier) | Kod ajanları için web, masaüstü ve mobil istemci | **ATLA** | 2,895 | MIT | Uzaktan oturum erişimi açar; Claude uygulaması ihtiyacı karşılıyor |
 | [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) | Ajanları Slack, Teams ve Telegram’a bağlama | **ATLA** | 5,534 | özel ya da belirsiz | Lisans standart değil ve sohbet kanalından komut yüzeyi açar |
+
+## 27 Aralık 2026 (öğleden önce) — kurulan ve denenen araçlar
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [QuintinShaw/pi-dynamic-workflows](https://github.com/QuintinShaw/pi-dynamic-workflows) | Pi için dinamik iş akışı: alt ajan, sürdürme, maliyet takibi | **REF** | 626 | MIT | Pi aracına özgü; bizde aynı işi dynamic-workflow becerisi görüyor |

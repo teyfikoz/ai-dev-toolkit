@@ -179,3 +179,5 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 |---|---|---|---|---|---|
 | [microsoft/CUAWright](https://github.com/microsoft/CUAWright) | Tarayıcı ve masaüstü işlerini betiğe çeviren ajan | **REF** | 6,129 | MIT | Playwright düzenimizle karşılaştırılacak |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | Sitelerin iç isteklerini öğrenip API gibi sunma | **REF** | 4,697 | MIT | Yalnız kendi sitelerimizde; başka sitelerin koşulları ihlal edilebilir |
+
+**27 Aralık 2026:** `mobile-next/mobile-mcp` 1.0.24 (Apache-2.0) kuruldu ve cihazları listeledi. Telemetri `MOBILEMCP_DISABLE_TELEMETRY=1` ile kapalı.

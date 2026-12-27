@@ -173,3 +173,9 @@ Cal.com'un açık kaynak design system'i — React + Tailwind bileşen kütüpha
 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | Tasarım sistemini ajanların okuyacağı tek dosyada tarif biçimi | **KUR** | 30,231 | Apache-2.0 | OCC deposuna DESIGN.md yazıldı |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Stitch tasarımından koda beceriler | **REF** | 18,919 | Apache-2.0 | Kayıtlı; yeni ekran taslağında kullanılabilir |
 | [meta/astryx](https://github.com/meta/astryx) | Meta tasarım sistemi bileşenleri | **REF** | 37,241 | MIT | OCC kendi değişkenlerini kullanıyor; ikinci sistem eklenmedi |
+
+## 27 Aralık 2026 (öğleden önce) — kurulan ve denenen araçlar
+
+| Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
+|---|---|---|---|---|---|
+| [flohoeller/affectui](https://github.com/flohoeller/affectui) | Ajan arayüzleri için React bileşenleri: ajan ağacı, araç çağrısı, onay ekranları | **KUR** | 2,662 | MIT | Beceri kuruldu; OCC paneli ve AeroTrain onay ekranları için |
