@@ -164,3 +164,5 @@ LAN üzerinden P2P Voice/Video çağrı uygulaması — sunucu gerektirmez, inte
 - [motionbricks](https://github.com/NVlabs/motionbricks) — Official implementation of MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives (SIGGRAPH 2026) ⭐1501
 
 - [vega-ai](https://github.com/benidevo/vega-ai) — Vega AI is an intelligent job application tracking system that transforms how job seekers manage their search. Job seekers can track every opportunity,  instantly see their match score for each role, and generate AI-powered resumes and cover letters tailored to specific job requirements. ⭐11
+
+- [tinytuya](https://github.com/jasonacox/tinytuya) — Tuya tabanlı ev cihazlarını bulut olmadan yerel ağdan yönetir (Python). ⭐1853 · MIT · **KUR** · **Kullanım:** robot süpürge ve akıllı priz; cihazın yerel anahtarı gerekir
