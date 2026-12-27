@@ -338,3 +338,10 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | Gemma modelleriyle geliştirme becerileri | **REF** | 1,155 | Apache-2.0 | Cihaz içi Gemma denemesinde başvurulacak |
 | [microsoft/Olive](https://github.com/microsoft/Olive) | Yerel model sıkıştırma ve ONNX dönüştürme | **REF** | 23 | MIT | Mobil modelleri küçültmek için aday |
 | [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | Kod yazan ajanlar için 30B MoE model | **REF** | 1,109 beğeni | OpenMDW-1.1 | 4 bit MLX 17,8 GB; kod işinde yerel yedek adayı, henüz denenmedi |
+
+## 27 Aralık 2026: yerel model denemesi (Ollama, 36 GB bellek)
+
+| Model | Ne işe yarar | Karar | Lisans | Not |
+|---|---|---|---|---|
+| [DeepSeek-V4.1-Flash damıtılmış Qwen 9B abliterated](https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF) | Bilim soruları, adım adım düşünme, araç çağırma | **KUR** | Model kartına bak | 5,9 GB (Q4_K_M); 4 bilim sorusunun 4'ü doğru, soru başına 7–24 sn |
+| [Ministral-3-14B-Reasoning heretic](https://huggingface.co/coder3101/Ministral-3-14B-Reasoning-2512-heretic-GGUF) | Akıl yürütme ve görüntü | **DENEYSEL** | Apache-2.0 | 9,1 GB; varsayılan ayarda uzun ve dağınık düşünüyor, düşünmesi kapatılınca karbon-14 sorusunu yanlış yanıtladı |
