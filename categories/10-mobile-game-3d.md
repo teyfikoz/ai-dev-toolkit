@@ -230,3 +230,20 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 
 ## 27 Aralık 2026
 - [google/filament](https://github.com/google/filament) — Gerçek zamanlı PBR render motoru; web (WebGL2/WebGPU), Android, iOS, masaüstü. glTF 2.0, HDR ışık, gölge, bloom. ⭐21195 · Apache-2.0 · **REF** · Web wasm ~1,8 MB gz (three.js'in ~4 katı); 3B ürün/konfigüratör vitrinleri için ağır ama yüksek kalite. Projelerimizde hafif 3B için three.js yeterli; Filament yalnız fotogerçekçi ürün vitrini gerekince. npm paketi (1.53.4) eski — resmi GitHub web sürümü kullanılmalı.
+
+## Mobil, Unity ve VR becerileri taraması — 28 Aralık 2026
+
+| Repo | Karar | ⭐ · Lisans | Ne işe yarar | Gerekçe |
+|---|---|---|---|---|
+| [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) | KUR | 6,835 · MIT | SwiftUI kodunu güncel API, erişilebilirlik ve performans için inceler | Yalnız metin, betik yok. Yeni native iOS ekranları için |
+| [android/skills](https://github.com/android/skills) | KUR (6 beceri) | 11,196 · Apache-2.0 | Google'ın resmî Android becerileri: izin ve intent güvenliği, Play politika taraması, R8, edge-to-edge | android-permissions-security, android-intent-security, play-policy-insights, r8-analyzer, edge-to-edge, play-billing-library-version-upgrade kuruldu |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | REF | 1,198 · Apache-2.0 | JetBrains'in Kotlin geçiş becerileri (AGP 9, Swift Export, SPM) | Native Kotlin projesi tek (TV tarayıcısı); AGP 9 geçişi gerektiğinde kurulur |
+| [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | KUR (3 beceri) | 1,438 · Unity Companion | Unity'nin resmî becerileri: Project Auditor, ses, profil çözümleme | project-auditor-fixes, optimize-audio, analyze-profiler-captures kuruldu. Lisans: Unity Companion, yalnız Unity projelerinde |
+| [Unity-Technologies/unity-agent-plugin](https://github.com/Unity-Technologies/unity-agent-plugin) | REF | 771 · Unity Companion | Unity editör bağlantısı için ajan eklentisi | Mevcut betikler editörü zaten komut satırından çalıştırıyor |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | ATLA | 36,440 · yok | React ve Next.js becerileri | react-best-practices Vercel eklentisiyle zaten kurulu; depoda lisans dosyası yok |
+| [AlterLab-IEU/AlterLab_GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) | ATLA | 70 · MIT | Oyun stüdyosu iş akışı, 41 beceri | Kendi hook'larını kuruyor ve elimizdeki oyun becerilerini tekrarlıyor |
+| [Serion89/gamedev](https://github.com/Serion89/gamedev) | REF | 196 · MIT | Oyun grafiği, animasyon ve oyun hissi rehberi | Kurulu game-feel ve threejs becerileriyle örtüşüyor |
+| [grndctrl/godot-skills](https://github.com/grndctrl/godot-skills) | ATLA | 7 · MIT | Godot 4 becerileri | Dokuz Godot becerisi zaten kurulu |
+| [ThiagoFdaSLopes/game-dev-skills](https://github.com/ThiagoFdaSLopes/game-dev-skills) | ATLA | 5 · MIT | Oyun planlama ve test becerileri | 5 yıldız, kurulu olanları tekrarlıyor |
+| [GodotVR/godot-xr-tools](https://github.com/GodotVR/godot-xr-tools) | REF | 761 · MIT | Godot için VR el, tutma ve hareket bileşenleri | VR oyunlarımız Unity'de; Godot VR projesi açılırsa |
+| [getsentry/XcodeBuildMCP](https://github.com/getsentry/XcodeBuildMCP) | ATLA | 6,695 · MIT | Xcode derleme ve simülatör MCP'si | xcodebuild ve yerleşik simülatör aracı bu işi görüyor |
