@@ -120,3 +120,15 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | Repo | Ne işe yarar | Karar | ⭐ | Lisans | Not |
 |---|---|---|---|---|---|
 | [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) | MCP, OpenAPI ve GraphQL sunucularını komut satırına çevirme | **REF** | 2,471 | MIT | CorpBridge’deki isteğe bağlı araç keşfi için yöntem kaynağı |
+
+## 1 Ocak 2027: kendi Python kütüphanelerimiz
+
+MIT, 0.1.0, Python 3.10–3.14. Hepsi MCP sunucusu olarak da çalışır.
+
+- [darkpatternhunter](https://github.com/teyfikoz/darkpatternhunter): HTML içinde 12 tür aldatıcı tasarımı bulur. **KULLAN:** kendi ödeme ve çerez sayfalarımızı denetlemek için.
+- [datasynesthesia](https://github.com/teyfikoz/datasynesthesia): sayı dizisini sese çevirir, aykırı değeri duyurur. **KULLAN:** veri videoları.
+- [stylometryghost](https://github.com/teyfikoz/stylometryghost): iki metnin yazı biçimini karşılaştırır. Kanıt sayılmaz.
+- [bitrotoracle](https://github.com/teyfikoz/bitrotoracle): eskiyen Python kodunu sıralar, kaldırılmış API'leri bulur. **KULLAN:** sürüm yükseltme öncesi tarama.
+- [memeticvirus](https://github.com/teyfikoz/memeticvirus): başlıkları kelime kurallarıyla puanlar. İzlenme tahmini değildir.
+- [bluffradar](https://github.com/teyfikoz/bluffradar): kurumsal dilde kaçamak ifadeyi bulur. **KULLAN:** kendi satış metinlerimiz.
+- [biofocusmcp](https://github.com/teyfikoz/biofocusmcp): uyku ve mesai bilgisine göre yayın uyarısı verir. Tıbbi tavsiye değildir.
