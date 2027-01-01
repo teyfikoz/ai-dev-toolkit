@@ -132,3 +132,12 @@ MIT, 0.1.0, Python 3.10–3.14. Hepsi MCP sunucusu olarak da çalışır.
 - [memeticvirus](https://github.com/teyfikoz/memeticvirus): başlıkları kelime kurallarıyla puanlar. İzlenme tahmini değildir.
 - [bluffradar](https://github.com/teyfikoz/bluffradar): kurumsal dilde kaçamak ifadeyi bulur. **KULLAN:** kendi satış metinlerimiz.
 - [biofocusmcp](https://github.com/teyfikoz/biofocusmcp): uyku ve mesai bilgisine göre yayın uyarısı verir. Tıbbi tavsiye değildir.
+
+## Kendi kütüphanelerimiz: prompt ve skill araçları (2 Ocak 2027)
+
+MIT, 1.0.0, Python 3.10–3.14. Hepsi yerelde çalışır, model çağırmaz ve MCP sunucusu olarak da açılır.
+
+- [promptlintci](https://github.com/teyfikoz/promptlintci): prompt dosyalarını sabit kurallarla denetler, SARIF çıktısı verir. **KULLAN:** prompt içeren depoların CI adımı.
+- [prompttranspiler](https://github.com/teyfikoz/prompttranspiler): bir prompt'u Claude, GPT, Gemini, akıl yürüten ve açık ağırlıklı modellerin düzenine çevirir.
+- [skillbridge](https://github.com/teyfikoz/skillbridge): skill dosyalarını beş ajan biçimi arasında çevirir ve güvenlik için tarar. **KULLAN:** dışarıdan skill kurmadan önce ilk tarama.
+- [skillrouter](https://github.com/teyfikoz/skillrouter): sorguya göre skill sıralar, çakışan ve hiç eşleşmeyen skill'leri bulur.
