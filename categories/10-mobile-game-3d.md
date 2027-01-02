@@ -247,3 +247,9 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [ThiagoFdaSLopes/game-dev-skills](https://github.com/ThiagoFdaSLopes/game-dev-skills) | ATLA | 5 · MIT | Oyun planlama ve test becerileri | 5 yıldız, kurulu olanları tekrarlıyor |
 | [GodotVR/godot-xr-tools](https://github.com/GodotVR/godot-xr-tools) | REF | 761 · MIT | Godot için VR el, tutma ve hareket bileşenleri | VR oyunlarımız Unity'de; Godot VR projesi açılırsa |
 | [getsentry/XcodeBuildMCP](https://github.com/getsentry/XcodeBuildMCP) | ATLA | 6,695 · MIT | Xcode derleme ve simülatör MCP'si | xcodebuild ve yerleşik simülatör aracı bu işi görüyor |
+
+## Beceri taraması: 2 Ocak 2027
+
+- [danielcanton/webxr-dev-skill](https://github.com/danielcanton/webxr-dev-skill): WebXR geliştirme becerisi; `webxr-dev` olarak kuruldu. **KUR** · ⭐37 · MIT
+- [phaserjs/skills](https://github.com/phaserjs/skills): Phaser becerileri; Phaser projemiz yok. **REF** · ⭐8 · MIT
+- [meta/immersive-web-sdk](https://github.com/meta/immersive-web-sdk): Quest için WebXR SDK; kurulu `hz-iwsdk-webxr` becerisi kapsıyor. **REF** · ⭐368 · MIT

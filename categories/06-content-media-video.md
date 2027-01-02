@@ -921,3 +921,9 @@ Yıldız ve lisans GitHub’dan okundu; KUR yazmayanlar kurulmadı ve kodu denet
 | [cth9191/blender-to-web](https://github.com/cth9191/blender-to-web) | Blender sahnesini web için hazırlama | **KUR** | 537 | MIT | Beceri kuruldu; 3B web sayfaları için |
 
 Denendi: `rea-video` 27 saniyelik videoyu 11 saniyede 6 plana ayırdı. Görme modeli bağlı değilken üretim türü hükmü güvenilmez: kodla çizilmiş videoya yapay zekâ dedi. `line-art-animation` WebKit ile 45 kare hatasız çekildi.
+
+## Beceri taraması: 2 Ocak 2027
+
+- [pedrambuilds/linkedin-agent-skill](https://github.com/pedrambuilds/linkedin-agent-skill): LinkedIn profil puanlama ve denetim; `li-profile` ve `li-audit` kuruldu. **KUR** · ⭐61 · MIT
+- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills): LinkedIn becerileri; ücretli dış servislere bağlı. **ATLA** · ⭐10004 · MIT
+- [Podawaa/linkedin-claude-skills](https://github.com/Podawaa/linkedin-claude-skills): Ücretli dış servis gerektiriyor. **ATLA** · ⭐0 · MIT

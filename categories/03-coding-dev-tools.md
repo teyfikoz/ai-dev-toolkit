@@ -141,3 +141,10 @@ MIT, 1.0.0, Python 3.10–3.14. Hepsi yerelde çalışır, model çağırmaz ve 
 - [prompttranspiler](https://github.com/teyfikoz/prompttranspiler): bir prompt'u Claude, GPT, Gemini, akıl yürüten ve açık ağırlıklı modellerin düzenine çevirir.
 - [skillbridge](https://github.com/teyfikoz/skillbridge): skill dosyalarını beş ajan biçimi arasında çevirir ve güvenlik için tarar. **KULLAN:** dışarıdan skill kurmadan önce ilk tarama.
 - [skillrouter](https://github.com/teyfikoz/skillrouter): sorguya göre skill sıralar, çakışan ve hiç eşleşmeyen skill'leri bulur.
+
+## Beceri taraması: 2 Ocak 2027
+
+- [tiran/agent-skills](https://github.com/tiran/agent-skills): Güvenli Python yayın hattı; `secure-python-release-pipeline` kuruldu. **KUR** · ⭐6 · Apache-2.0
+- [Paldom/python-skills](https://github.com/Paldom/python-skills): Python paket becerileri; kendi test becerimiz kapsıyor. **REF** · ⭐6 · MIT
+- [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins): uv, ruff ve ty eklentileri; ihtiyaç olursa kurulur. **REF** · ⭐331 · Apache-2.0
+- [Naareman/python-package-development](https://github.com/Naareman/python-package-development): Küçük ve kapsamı elimizde olan bir beceri. **ATLA** · ⭐2 · MIT
